@@ -1,0 +1,537 @@
+"original_row","virus_name","genbank_accession","accession_without_version","viral_group","reservoir","original_model_role","fasta_match"
+1,"Allpahuayo virus","NC_010253.1","NC_010253","Arenavirus","Rodent","primary_training",TRUE
+2,"Amapari virus","NC_010247.1","NC_010247","Arenavirus","Rodent","primary_training",TRUE
+3,"Arenavirus H0030026","GQ903697.1","GQ903697","Arenavirus","Rodent","primary_training",TRUE
+4,"Bear canyon virus","NC_010256.1","NC_010256","Arenavirus","Rodent","primary_training",TRUE
+5,"Big brushy tank virus","EF619036.1","EF619036","Arenavirus","Rodent","primary_training",TRUE
+6,"Boa arenavirus","NC_023761.1","NC_023761","Arenavirus","Reptile","rare_host_prediction",TRUE
+7,"Cardamones virus","KC669694.1","KC669694","Arenavirus","Rodent","primary_training",TRUE
+8,"CAS virus","NC_018481.1","NC_018481","Arenavirus","Reptile","rare_host_prediction",TRUE
+9,"Catarina virus","DQ865245.1","DQ865245","Arenavirus","Rodent","primary_training",TRUE
+10,"Chapare virus","NC_010562.1","NC_010562","Arenavirus","Rodent","primary_training",TRUE
+11,"Cupixi virus","NC_010254.1","NC_010254","Arenavirus","Rodent","primary_training",TRUE
+12,"Dandenong virus","EU136038.1","EU136038","Arenavirus","Rodent","primary_training",TRUE
+13,"Flexal virus","NC_010757.1","NC_010757","Arenavirus","Rodent","primary_training",TRUE
+14,"Gairo virus","NC_026246.1","NC_026246","Arenavirus","Rodent","primary_training",TRUE
+15,"Gbagroube virus","GU830848.1","GU830848","Arenavirus","Rodent","primary_training",TRUE
+16,"Golden Gate virus","NC_018483.1","NC_018483","Arenavirus","Reptile","rare_host_prediction",TRUE
+17,"Guanarito virus","NC_005077.1","NC_005077","Arenavirus","Rodent","primary_training",TRUE
+18,"Ippy virus","NC_007905.1","NC_007905","Arenavirus","Rodent","primary_training",TRUE
+19,"Junin arenavirus","NC_005081.1","NC_005081","Arenavirus","Rodent","primary_training",TRUE
+20,"Lassa virus","NC_004296.1","NC_004296","Arenavirus","Rodent","primary_training",TRUE
+21,"Latino virus","NC_010758.1","NC_010758","Arenavirus","Rodent","primary_training",TRUE
+22,"Loie River virus","KC669698.1","KC669698","Arenavirus","Rodent","primary_training",TRUE
+23,"Lujo virus","NC_012776.1","NC_012776","Arenavirus","Rodent","primary_training",TRUE
+24,"Luna virus","NC_016152.1","NC_016152","Arenavirus","Rodent","primary_training",TRUE
+25,"Lunk virus NKS-1","NC_018710.1","NC_018710","Arenavirus","Rodent","primary_training",TRUE
+26,"Lymphocytic choriomeningitis virus","NC_004294.1","NC_004294","Arenavirus","Rodent","primary_training",TRUE
+27,"Machupo virus","NC_005078.1","NC_005078","Arenavirus","Rodent","primary_training",TRUE
+28,"Menekre virus","GU830862.1","GU830862","Arenavirus","Rodent","primary_training",TRUE
+29,"Merino Walk virus","NC_023764.1","NC_023764","Arenavirus","Rodent","primary_training",TRUE
+30,"Mobala virus","NC_007903.1","NC_007903","Arenavirus","Rodent","primary_training",TRUE
+31,"Mopeia virus","NC_006575.1","NC_006575","Arenavirus","Rodent","primary_training",TRUE
+32,"Morogoro virus","NC_013057.1","NC_013057","Arenavirus","Rodent","primary_training",TRUE
+33,"Ocozocoautla de Espinosa virus","JN897398.1","JN897398","Arenavirus","Rodent","primary_training",TRUE
+34,"Oliveros virus","NC_010248.1","NC_010248","Arenavirus","Rodent","primary_training",TRUE
+35,"Parana virus","NC_010756.1","NC_010756","Arenavirus","Rodent","primary_training",TRUE
+36,"Pichinde arenavirus","NC_006447.1","NC_006447","Arenavirus","Rodent","primary_training",TRUE
+37,"Pirital virus","NC_005894.1","NC_005894","Arenavirus","Rodent","primary_training",TRUE
+38,"Sabia virus","NC_006317.1","NC_006317","Arenavirus","Rodent","primary_training",TRUE
+39,"Skinner Tank virus","EU123328.1","EU123328","Arenavirus","Rodent","primary_training",TRUE
+40,"Tacaribe virus","NC_004293.1","NC_004293","Arenavirus","Vespbat","primary_training",TRUE
+41,"Tamiami virus","NC_010701.1","NC_010701","Arenavirus","Rodent","primary_training",TRUE
+42,"Tonto creek virus","EF619034.1","EF619034","Arenavirus","Rodent","primary_training",TRUE
+43,"University of Helsinki virus","NC_023766.1","NC_023766","Arenavirus","Reptile","rare_host_prediction",TRUE
+44,"Wenzhou virus","KM386660.1","KM386660","Arenavirus","Rodent","primary_training",TRUE
+45,"Whitewater arroyo virus","NC_010700.1","NC_010700","Arenavirus","Rodent","primary_training",TRUE
+46,"Andes virus","NC_003466.1","NC_003466","Bunyavirus","Rodent","primary_training",TRUE
+47,"Dobrava-Belgrade virus","NC_005233.1","NC_005233","Bunyavirus","Rodent","primary_training",TRUE
+48,"Hantaan virus","NC_005218.1","NC_005218","Bunyavirus","Rodent","primary_training",TRUE
+49,"Puumala virus","KJ994776.1","KJ994776","Bunyavirus","Rodent","primary_training",TRUE
+50,"Seoul virus","NC_005236.1","NC_005236","Bunyavirus","Rodent","primary_training",TRUE
+51,"Sin Nombre virus","NC_005216.1","NC_005216","Bunyavirus","Rodent","primary_training",TRUE
+52,"Thottapalayam virus","NC_010704.1","NC_010704","Bunyavirus","Soricomorph","rare_host_prediction",TRUE
+53,"Tula virus","NC_005227.2","NC_005227","Bunyavirus","Rodent","primary_training",TRUE
+54,"Crimean-Congo hemorrhagic fever virus","NC_005302.1","NC_005302","Bunyavirus","Orphan","orphan_prediction",TRUE
+55,"Dugbe virus","NC_004157.1","NC_004157","Bunyavirus","Artiodactyl","primary_training",TRUE
+56,"Leopards Hill virus","NC_025833.1","NC_025833","Bunyavirus","Pterobat","primary_training",TRUE
+57,"Akabane virus","NC_009896.1","NC_009896","Bunyavirus","Artiodactyl","primary_training",TRUE
+58,"Oropouche virus","NC_005777.1","NC_005777","Bunyavirus","Orphan","orphan_prediction",TRUE
+59,"Bunyamwera virus","NC_001927.1","NC_001927","Bunyavirus","Orphan","orphan_prediction",TRUE
+60,"La Crosse Virus","NC_004110.1","NC_004110","Bunyavirus","Rodent","primary_training",TRUE
+61,"Brazoran virus","NC_022037.1","NC_022037","Bunyavirus","Orphan","orphan_prediction",TRUE
+62,"Murrumbidgee virus","NC_022597.1","NC_022597","Bunyavirus","Orphan","orphan_prediction",TRUE
+63,"Rift Valley fever virus","NC_014395.1","NC_014395","Bunyavirus","Artiodactyl","primary_training",TRUE
+64,"Sandfly fever Naples virus","NC_006318.1","NC_006318","Bunyavirus","Orphan","orphan_prediction",TRUE
+65,"Uukuniemi virus","NC_005221.1","NC_005221","Bunyavirus","Orphan","orphan_prediction",TRUE
+66,"Candiru virus","NC_015375.1","NC_015375","Bunyavirus","Orphan","orphan_prediction",TRUE
+67,"Arumowot virus","NC_023634.1","NC_023634","Bunyavirus","Rodent","primary_training",TRUE
+68,"Aguacate virus","NC_015452.1","NC_015452","Bunyavirus","Orphan","orphan_prediction",TRUE
+69,"Sandfly fever Sicilian virus","NC_015413.1","NC_015413","Bunyavirus","Primate","primary_training",TRUE
+70,"Heartland virus","NC_024496.1","NC_024496","Bunyavirus","Orphan","orphan_prediction",TRUE
+71,"Severe fever with thrombocytopenia syndrome virus","NC_018137.1","NC_018137","Bunyavirus","Orphan","orphan_prediction",TRUE
+72,"Bean necrotic mosaic virus","NC_018071.1","NC_018071","Bunyavirus","Plant","primary_training",TRUE
+73,"Capsicum chlorosis virus","NC_008301.1","NC_008301","Bunyavirus","Plant","primary_training",TRUE
+74,"Groundnut bud necrosis virus","NC_003619.1","NC_003619","Bunyavirus","Plant","primary_training",TRUE
+75,"Impatiens necrotic spot virus","NC_003624.1","NC_003624","Bunyavirus","Plant","primary_training",TRUE
+76,"Melon yellow spot virus","NC_008300.1","NC_008300","Bunyavirus","Plant","primary_training",TRUE
+77,"Tomato spotted wilt virus","NC_002051.1","NC_002051","Bunyavirus","Plant","primary_training",TRUE
+78,"Tomato zonate spot virus","NC_010489.1","NC_010489","Bunyavirus","Plant","primary_training",TRUE
+79,"Watermelon silver mottle virus","NC_003843.1","NC_003843","Bunyavirus","Plant","primary_training",TRUE
+80,"Maprik virus","NC_026282.1","NC_026282","Bunyavirus","Orphan","orphan_prediction",TRUE
+81,"Mulberry vein banding virus","NC_026619.1","NC_026619","Bunyavirus","Plant","primary_training",TRUE
+82,"Lone Star virus","NC_021244.1","NC_021244","Bunyavirus","Orphan","orphan_prediction",TRUE
+83,"Malsoor virus","KF186496.1","KF186496","Bunyavirus","Pterobat","primary_training",TRUE
+84,"Ferak virus","KP710267.1","KP710267","Bunyavirus","Insect","primary_training",TRUE
+85,"Gouleako virus","HQ541736.1","HQ541736","Bunyavirus","Insect","primary_training",TRUE
+86,"Herbert virus","KF590584.1","KF590584","Bunyavirus","Insect","primary_training",TRUE
+87,"Jonchet virus","KP710243.1","KP710243","Bunyavirus","Insect","primary_training",TRUE
+88,"Bat sapovirus TLC58 HK","NC_017936.1","NC_017936","Calicivirus","Pterobat","primary_training",TRUE
+89,"Calicivirus isolate TCG","NC_006875.1","NC_006875","Calicivirus","Artiodactyl","primary_training",TRUE
+90,"Norovirus GIII","NC_029645.1","NC_029645","Calicivirus","Artiodactyl","primary_training",TRUE
+91,"Newbury-1 virus","NC_007916.1","NC_007916","Calicivirus","Artiodactyl","primary_training",TRUE
+92,"San Miguel sea lion virus 1","U15301.2","U15301","Calicivirus","Carnivore","primary_training",TRUE
+93,"Canine calicivirus","NC_004542.1","NC_004542","Calicivirus","Carnivore","primary_training",TRUE
+94,"Walrus calicivirus","NC_004541.1","NC_004541","Calicivirus","Carnivore","primary_training",TRUE
+95,"Mink calicivirus","NC_019712.1","NC_019712","Calicivirus","Carnivore","primary_training",TRUE
+96,"Steller sea lion vesivirus","NC_011050.1","NC_011050","Calicivirus","Carnivore","primary_training",TRUE
+97,"Norovirus GIV.1","JQ613567.1","JQ613567","Calicivirus","Carnivore","primary_training",TRUE
+98,"San Miguel sea lion virus 8","NC_025676.1","NC_025676","Calicivirus","Carnivore","primary_training",TRUE
+99,"Vesivirus ferret badger","NC_027122.1","NC_027122","Calicivirus","Carnivore","primary_training",TRUE
+100,"Feline calicivirus","NC_001481.2","NC_001481","Calicivirus","Carnivore","primary_training",TRUE
+101,"Norovirus GIV.2","JF781268.1","JF781268","Calicivirus","Carnivore","primary_training",TRUE
+102,"Atlantic salmon calicivirus","NC_024031.1","NC_024031","Calicivirus","Fish","primary_training",TRUE
+103,"Turkey calicivirus","JQ347522.1","JQ347522","Calicivirus","Galloanserae","primary_training",TRUE
+104,"Chicken calicivirus","KM254171.1","KM254171","Calicivirus","Galloanserae","primary_training",TRUE
+105,"Goose calicivirus","NC_024078.1","NC_024078","Calicivirus","Galloanserae","primary_training",TRUE
+106,"Rabbit hemorrhagic disease virus","NC_001543.1","NC_001543","Calicivirus","Lagomorph","rare_host_prediction",TRUE
+107,"European brown hare syndrome virus","NC_002615.1","NC_002615","Calicivirus","Lagomorph","rare_host_prediction",TRUE
+108,"Rabbit vesivirus","NC_008580.1","NC_008580","Calicivirus","Lagomorph","rare_host_prediction",TRUE
+109,"Rabbit calicivirus","NC_011704.1","NC_011704","Calicivirus","Lagomorph","rare_host_prediction",TRUE
+110,"Norwalk virus","AF504671.2","AF504671","Calicivirus","Primate","primary_training",TRUE
+111,"Norovirus GI","NC_001959.2","NC_001959","Calicivirus","Primate","primary_training",TRUE
+112,"Norovirus GII","NC_029646.1","NC_029646","Calicivirus","Primate","primary_training",TRUE
+113,"Tulane virus","EU391643.1","EU391643","Calicivirus","Primate","primary_training",TRUE
+114,"Sapovirus GII","NC_006554.1","NC_006554","Calicivirus","Primate","primary_training",TRUE
+115,"Sapovirus GIV","AJ786349.2","AJ786349","Calicivirus","Primate","primary_training",TRUE
+116,"Sapovirus GV","KX000383.1","KX000383","Calicivirus","Primate","primary_training",TRUE
+117,"Reptile vesivirus","JX047864.1","JX047864","Calicivirus","Reptile","rare_host_prediction",TRUE
+118,"Murine norovirus","JF320650.1","JF320650","Calicivirus","Rodent","primary_training",TRUE
+119,"Norovirus GV","NC_008311.1","NC_008311","Calicivirus","Rodent","primary_training",TRUE
+120,"Vesicular exanthema of swine virus","NC_002551.1","NC_002551","Calicivirus","Artiodactyl","primary_training",TRUE
+121,"Porcine enteric calicivirus","NC_000940.1","NC_000940","Calicivirus","Artiodactyl","primary_training",TRUE
+122,"Calicivirus pig AB90","NC_012699.1","NC_012699","Calicivirus","Artiodactyl","primary_training",TRUE
+123,"St. Valerien swine virus","AB863586.1","AB863586","Calicivirus","Artiodactyl","primary_training",TRUE
+124,"Human SARS coronavirus","NC_004718.3","NC_004718","Coronavirus","Pterobat","primary_training",TRUE
+125,"Bat coronavirus 133","DQ648794.1","DQ648794","Coronavirus","Vespbat","primary_training",TRUE
+126,"Bat coronavirus 1A","NC_010437.1","NC_010437","Coronavirus","Vespbat","primary_training",TRUE
+127,"Bat coronavirus 1B","EU420137.1","EU420137","Coronavirus","Vespbat","primary_training",TRUE
+128,"Rhinolophus bat coronavirus HKU2","NC_009988.1","NC_009988","Coronavirus","Pterobat","primary_training",TRUE
+129,"Bat coronavirus 512","NC_009657.1","NC_009657","Coronavirus","Vespbat","primary_training",TRUE
+130,"Miniopterus bat coronavirus HKU8","NC_010438.1","NC_010438","Coronavirus","Vespbat","primary_training",TRUE
+131,"Bat coronavirus HKU9","NC_009021.1","NC_009021","Coronavirus","Pterobat","primary_training",TRUE
+132,"Bat coronavirus HKU4","NC_009019.1","NC_009019","Coronavirus","Vespbat","primary_training",TRUE
+133,"Bat coronavirus HKU5","NC_009020.1","NC_009020","Coronavirus","Vespbat","primary_training",TRUE
+134,"Bat coronavirus BM48-31","NC_014470.1","NC_014470","Coronavirus","Pterobat","primary_training",TRUE
+135,"Bat coronavirus HKU10","NC_018871.1","NC_018871","Coronavirus","Pterobat","primary_training",TRUE
+136,"Bat coronavirus CDPHE15","NC_022103.1","NC_022103","Coronavirus","Vespbat","primary_training",TRUE
+137,"Bovine enteritic coronavirus","NC_003045.1","NC_003045","Coronavirus","Artiodactyl","primary_training",TRUE
+138,"Breda virus","NC_007447.1","NC_007447","Coronavirus","Artiodactyl","primary_training",TRUE
+139,"Bovine respiratory coronavirus AH187","FJ938065.1","FJ938065","Coronavirus","Artiodactyl","primary_training",TRUE
+140,"Canine coronavirus","KC175340.1","KC175340","Coronavirus","Carnivore","primary_training",TRUE
+141,"Alphacoronavirus 2","HM245926.1","HM245926","Coronavirus","Carnivore","primary_training",TRUE
+142,"Feline coronavirus","NC_002306.3","NC_002306","Coronavirus","Carnivore","primary_training",TRUE
+143,"Betacoronavirus Erinaceus","NC_022643.1","NC_022643","Coronavirus","Erinaceidae","rare_host_prediction",TRUE
+144,"White bream virus","NC_008516.1","NC_008516","Coronavirus","Fish","primary_training",TRUE
+145,"Infectious bronchitis virus","NC_001451.1","NC_001451","Coronavirus","Galloanserae","primary_training",TRUE
+146,"Turkey enteric coronavirus","NC_010800.1","NC_010800","Coronavirus","Galloanserae","primary_training",TRUE
+147,"Wigeon coronavirus HKU20","NC_016995.1","NC_016995","Coronavirus","Galloanserae","primary_training",TRUE
+148,"Rabbit coronavirus HKU14","NC_017083.1","NC_017083","Coronavirus","Lagomorph","rare_host_prediction",TRUE
+149,"Common-moorhen coronavirus HKU21","NC_016996.1","NC_016996","Coronavirus","Neoaves","primary_training",TRUE
+150,"Magpie-robin coronavirus HKU18","NC_016993.1","NC_016993","Coronavirus","Neoaves","primary_training",TRUE
+151,"Night-heron coronavirus HKU19","NC_016994.1","NC_016994","Coronavirus","Neoaves","primary_training",TRUE
+152,"Sparrow coronavirus HKU17","NC_016992.1","NC_016992","Coronavirus","Neoaves","primary_training",TRUE
+153,"White-eye coronavirus HKU16","NC_016991.1","NC_016991","Coronavirus","Neoaves","primary_training",TRUE
+154,"Munia coronavirus HKU13","NC_011550.1","NC_011550","Coronavirus","Neoaves","primary_training",TRUE
+155,"Thrush coronavirus HKU12","NC_011549.1","NC_011549","Coronavirus","Neoaves","primary_training",TRUE
+156,"Human enteric coronavirus strain 4408","FJ938067.1","FJ938067","Coronavirus","Orphan","orphan_prediction",TRUE
+157,"Beluga Whale coronavirus SW1","NC_010646.1","NC_010646","Coronavirus","Orphan","orphan_prediction",TRUE
+158,"Bat Hp-betacoronavirus","NC_025217.1","NC_025217","Coronavirus","Orphan","orphan_prediction",TRUE
+159,"Equine coronavirus","LC061274.1","LC061274","Coronavirus","Perissodactyla","rare_host_prediction",TRUE
+160,"Human coronavirus 229E","NC_002645.1","NC_002645","Coronavirus","Primate","primary_training",TRUE
+161,"Human coronavirus OC43","KX344031.1","KX344031","Coronavirus","Primate","primary_training",TRUE
+162,"Human coronavirus NL63","NC_005831.2","NC_005831","Coronavirus","Primate","primary_training",TRUE
+163,"Human coronavirus HKU1","NC_006577.2","NC_006577","Coronavirus","Primate","primary_training",TRUE
+164,"Murine hepatitis virus","NC_001846.1","NC_001846","Coronavirus","Rodent","primary_training",TRUE
+165,"Rat coronavirus","NC_012936.1","NC_012936","Coronavirus","Rodent","primary_training",TRUE
+166,"Betacoronavirus HKU24","NC_026011.1","NC_026011","Coronavirus","Rodent","primary_training",TRUE
+167,"Porcine epidemic diarrhea virus","NC_003436.1","NC_003436","Coronavirus","Artiodactyl","primary_training",TRUE
+168,"Porcine hemagglutinating encephalomyelitis virus","DQ011855.1","DQ011855","Coronavirus","Artiodactyl","primary_training",TRUE
+169,"Porcine torovirus","NC_022787.1","NC_022787","Coronavirus","Artiodactyl","primary_training",TRUE
+170,"Porcine coronavirus HKU15","NC_016990.2","NC_016990","Coronavirus","Artiodactyl","primary_training",TRUE
+171,"Marburg marburgvirus","NC_001608.3","NC_001608","Filovirus","Pterobat","primary_training",TRUE
+172,"Zaire ebolavirus","NC_002549.1","NC_002549","Filovirus","Pterobat","primary_training",TRUE
+173,"Reston ebolavirus","NC_004161.1","NC_004161","Filovirus","Orphan","orphan_prediction",TRUE
+174,"Sudan ebolavirus","NC_006432.1","NC_006432","Filovirus","Orphan","orphan_prediction",TRUE
+175,"Tai Forest ebolavirus","NC_014372.1","NC_014372","Filovirus","Orphan","orphan_prediction",TRUE
+176,"Bundibugyo virus","NC_014373.1","NC_014373","Filovirus","Orphan","orphan_prediction",TRUE
+177,"Lloviu cuevavirus","NC_016144.1","NC_016144","Filovirus","Vespbat","primary_training",TRUE
+178,"Pronghorn antelope pestivirus","NC_024018.2","NC_024018","Flavivirus","Artiodactyl","primary_training",TRUE
+179,"Entebbe bat virus","NC_008718.1","NC_008718","Flavivirus","Vespbat","primary_training",TRUE
+180,"Sokoluk virus","NC_026624.1","NC_026624","Flavivirus","Vespbat","primary_training",TRUE
+181,"Yokose virus","NC_005039.1","NC_005039","Flavivirus","Vespbat","primary_training",TRUE
+182,"Montana myotis leukoencephalitis virus","NC_004119.1","NC_004119","Flavivirus","Vespbat","primary_training",TRUE
+183,"Rio Bravo virus","NC_003675.1","NC_003675","Flavivirus","Vespbat","primary_training",TRUE
+184,"Tamana bat virus","NC_003996.1","NC_003996","Flavivirus","Vespbat","primary_training",TRUE
+185,"Pestivirus Burdur","KM408491.1","KM408491","Flavivirus","Artiodactyl","primary_training",TRUE
+186,"Sepik virus","NC_008719.1","NC_008719","Flavivirus","Artiodactyl","primary_training",TRUE
+187,"Louping ill virus","NC_001809.1","NC_001809","Flavivirus","Artiodactyl","primary_training",TRUE
+188,"Border disease virus","NC_003679.1","NC_003679","Flavivirus","Artiodactyl","primary_training",TRUE
+189,"Bovine hepacivirus","NC_026797.1","NC_026797","Flavivirus","Artiodactyl","primary_training",TRUE
+190,"Bovine viral diarrhea virus 1","NC_001461.1","NC_001461","Flavivirus","Artiodactyl","primary_training",TRUE
+191,"Bovine viral diarrhea virus 2","NC_002032.1","NC_002032","Flavivirus","Artiodactyl","primary_training",TRUE
+192,"Bovine viral diarrhea virus 3","NC_012812.1","NC_012812","Flavivirus","Artiodactyl","primary_training",TRUE
+193,"Pestivirus strain Aydin/04-TR","NC_018713.1","NC_018713","Flavivirus","Artiodactyl","primary_training",TRUE
+194,"Kokobera virus","NC_032088.1","NC_032088","Flavivirus","Diprotodontia","rare_host_prediction",TRUE
+195,"Bagaza virus","NC_012534.1","NC_012534","Flavivirus","Galloanserae","primary_training",TRUE
+196,"Pestivirus Giraffe-1","NC_003678.1","NC_003678","Flavivirus","Artiodactyl","primary_training",TRUE
+197,"Aedes flavivirus","NC_012932.1","NC_012932","Flavivirus","Insect","primary_training",TRUE
+198,"Cell fusing agent virus","NC_001564.2","NC_001564","Flavivirus","Insect","primary_training",TRUE
+199,"Chaoyang virus","NC_017086.1","NC_017086","Flavivirus","Insect","primary_training",TRUE
+200,"Culex flavivirus","NC_008604.2","NC_008604","Flavivirus","Insect","primary_training",TRUE
+201,"Donggang virus","NC_016997.1","NC_016997","Flavivirus","Insect","primary_training",TRUE
+202,"Kamiti River virus","NC_005064.1","NC_005064","Flavivirus","Insect","primary_training",TRUE
+203,"Mercadeo virus","NC_027819.1","NC_027819","Flavivirus","Insect","primary_training",TRUE
+204,"Mosquito flavivirus","NC_021069.1","NC_021069","Flavivirus","Insect","primary_training",TRUE
+205,"Parramatta River virus","NC_027817.1","NC_027817","Flavivirus","Insect","primary_training",TRUE
+206,"Quang Binh virus","NC_012671.1","NC_012671","Flavivirus","Insect","primary_training",TRUE
+207,"Paraiso Escondido virus","NC_027999.1","NC_027999","Flavivirus","Insect","primary_training",TRUE
+208,"Ilheus virus","NC_009028.2","NC_009028","Flavivirus","Neoaves","primary_training",TRUE
+209,"Japanese encephalitis virus","NC_001437.1","NC_001437","Flavivirus","Neoaves","primary_training",TRUE
+210,"Murray Valley encephalitis virus","NC_000943.1","NC_000943","Flavivirus","Neoaves","primary_training",TRUE
+211,"St. Louis encephalitis virus","NC_007580.2","NC_007580","Flavivirus","Neoaves","primary_training",TRUE
+212,"Usutu virus","NC_006551.1","NC_006551","Flavivirus","Neoaves","primary_training",TRUE
+213,"West Nile virus","NC_001563.2","NC_001563","Flavivirus","Neoaves","primary_training",TRUE
+214,"Kama virus","NC_023439.1","NC_023439","Flavivirus","Neoaves","primary_training",TRUE
+215,"Tyuleniy virus","NC_023424.1","NC_023424","Flavivirus","Neoaves","primary_training",TRUE
+216,"Alkhumra hemorrhagic fever virus","NC_004355.1","NC_004355","Flavivirus","Orphan","orphan_prediction",TRUE
+217,"Cacipacore virus","NC_026623.1","NC_026623","Flavivirus","Orphan","orphan_prediction",TRUE
+218,"Kedougou virus","NC_012533.1","NC_012533","Flavivirus","Orphan","orphan_prediction",TRUE
+219,"Ntaya virus","NC_018705.3","NC_018705","Flavivirus","Orphan","orphan_prediction",TRUE
+220,"Spondweni virus","NC_029055.1","NC_029055","Flavivirus","Orphan","orphan_prediction",TRUE
+221,"Tembusu virus","NC_015843.2","NC_015843","Flavivirus","Orphan","orphan_prediction",TRUE
+222,"Wesselsbron virus","NC_012735.1","NC_012735","Flavivirus","Orphan","orphan_prediction",TRUE
+223,"Zika virus","NC_012532.1","NC_012532","Flavivirus","Orphan","orphan_prediction",TRUE
+224,"Karshi virus","NC_006947.1","NC_006947","Flavivirus","Orphan","orphan_prediction",TRUE
+225,"Langat virus","NC_003690.1","NC_003690","Flavivirus","Orphan","orphan_prediction",TRUE
+226,"Royal Farm virus","DQ235149.1","DQ235149","Flavivirus","Orphan","orphan_prediction",TRUE
+227,"Spanish goat encephalitis virus","NC_027709.1","NC_027709","Flavivirus","Orphan","orphan_prediction",TRUE
+228,"Porcine pestivirus isolate Bungowannah","NC_023176.1","NC_023176","Flavivirus","Orphan","orphan_prediction",TRUE
+229,"Equine hepacivirus JPN3/JAPAN/2013","NC_024889.1","NC_024889","Flavivirus","Perissodactyla","rare_host_prediction",TRUE
+230,"Equine pegivirus 1","NC_020902.1","NC_020902","Flavivirus","Perissodactyla","rare_host_prediction",TRUE
+231,"Dengue virus 1","NC_001477.1","NC_001477","Flavivirus","Primate","primary_training",TRUE
+232,"Dengue virus 2","NC_001474.2","NC_001474","Flavivirus","Primate","primary_training",TRUE
+233,"Dengue virus 3","NC_001475.2","NC_001475","Flavivirus","Primate","primary_training",TRUE
+234,"Dengue virus 4","NC_002640.1","NC_002640","Flavivirus","Primate","primary_training",TRUE
+235,"Yellow fever virus","NC_002031.1","NC_002031","Flavivirus","Primate","primary_training",TRUE
+236,"Kyasanur forest disease virus","JF416960.1","JF416960","Flavivirus","Primate","primary_training",TRUE
+237,"GB virus C","NC_001710.1","NC_001710","Flavivirus","Primate","primary_training",TRUE
+238,"Hepatitis C virus","NC_004102.1","NC_004102","Flavivirus","Primate","primary_training",TRUE
+239,"Human pegivirus 2","NC_027998.2","NC_027998","Flavivirus","Primate","primary_training",TRUE
+240,"Pegivirus A","NC_001837.1","NC_001837","Flavivirus","Primate","primary_training",TRUE
+241,"Simian pegivirus","NC_024377.1","NC_024377","Flavivirus","Primate","primary_training",TRUE
+242,"Aroa virus","NC_009026.2","NC_009026","Flavivirus","Rodent","primary_training",TRUE
+243,"Omsk hemorrhagic fever virus","NC_005062.1","NC_005062","Flavivirus","Rodent","primary_training",TRUE
+244,"Powassan virus","NC_003687.1","NC_003687","Flavivirus","Rodent","primary_training",TRUE
+245,"Tick-borne encephalitis virus","NC_001672.1","NC_001672","Flavivirus","Rodent","primary_training",TRUE
+246,"Apoi virus","NC_003676.1","NC_003676","Flavivirus","Rodent","primary_training",TRUE
+247,"Jutiapa virus","NC_026620.1","NC_026620","Flavivirus","Rodent","primary_training",TRUE
+248,"Modoc virus","NC_003635.1","NC_003635","Flavivirus","Rodent","primary_training",TRUE
+249,"Norway rat hepacivirus 1","NC_025672.1","NC_025672","Flavivirus","Rodent","primary_training",TRUE
+250,"Norway rat hepacivirus 2","NC_025673.1","NC_025673","Flavivirus","Rodent","primary_training",TRUE
+251,"Norway rat pegivirus","NC_025679.1","NC_025679","Flavivirus","Rodent","primary_training",TRUE
+252,"Norway rat pestivirus","NC_025677.1","NC_025677","Flavivirus","Rodent","primary_training",TRUE
+253,"Rodent hepacivirus","NC_021153.1","NC_021153","Flavivirus","Rodent","primary_training",TRUE
+254,"Rodent pegivirus","NC_021154.1","NC_021154","Flavivirus","Rodent","primary_training",TRUE
+255,"Classical swine fever virus","NC_002657.1","NC_002657","Flavivirus","Artiodactyl","primary_training",TRUE
+256,"Hepatitis E virus, GT4","AB097811.1","AB097811","Hepevirus","Artiodactyl","primary_training",TRUE
+257,"Hepatitis E virus, GT3","EU375463.1","EU375463","Hepevirus","Artiodactyl","primary_training",TRUE
+258,"Hepatitis E virus, GT1","M73218.1","M73218","Hepevirus","Primate","primary_training",TRUE
+259,"Hepatitis E virus, GT2","M74506.1","M74506","Hepevirus","Primate","primary_training",TRUE
+260,"Avian hepatitis E virus","NC_023425.1","NC_023425","Hepevirus","Galloanserae","primary_training",TRUE
+261,"Cutthroat trout virus","NC_015521.1","NC_015521","Hepevirus","Fish","primary_training",TRUE
+262,"Bat hepevirus","NC_018382.1","NC_018382","Hepevirus","Vespbat","primary_training",TRUE
+263,"Achimota virus 1","NC_025403.1","NC_025403","Paramyxovirus","Pterobat","primary_training",TRUE
+264,"Achimota virus 2","NC_025404.1","NC_025404","Paramyxovirus","Pterobat","primary_training",TRUE
+265,"Bat Paramyxovirus Eid_hel","NC_025256.1","NC_025256","Paramyxovirus","Pterobat","primary_training",TRUE
+266,"Cedar virus","NC_025351.1","NC_025351","Paramyxovirus","Pterobat","primary_training",TRUE
+267,"Hendra virus","NC_001906.3","NC_001906","Paramyxovirus","Pterobat","primary_training",TRUE
+268,"Mapuera virus","NC_009489.1","NC_009489","Paramyxovirus","Vespbat","primary_training",TRUE
+269,"Menangle virus","NC_007620.1","NC_007620","Paramyxovirus","Pterobat","primary_training",TRUE
+270,"Nipah virus","NC_002728.1","NC_002728","Paramyxovirus","Pterobat","primary_training",TRUE
+271,"Sosuga virus","NC_025343.1","NC_025343","Paramyxovirus","Pterobat","primary_training",TRUE
+272,"Tioman virus","NC_004074.1","NC_004074","Paramyxovirus","Pterobat","primary_training",TRUE
+273,"Tuhoko virus 1","NC_025410.1","NC_025410","Paramyxovirus","Pterobat","primary_training",TRUE
+274,"Tuhoko virus 2","NC_025348.1","NC_025348","Paramyxovirus","Pterobat","primary_training",TRUE
+275,"Tuhoko virus 3","NC_025350.1","NC_025350","Paramyxovirus","Pterobat","primary_training",TRUE
+276,"Bovine parainfluenza virus 3","NC_002161.1","NC_002161","Paramyxovirus","Artiodactyl","primary_training",TRUE
+277,"Bovine respiratory syncytial virus","NC_001989.1","NC_001989","Paramyxovirus","Artiodactyl","primary_training",TRUE
+278,"Peste-des-petits-ruminants virus","NC_006383.2","NC_006383","Paramyxovirus","Artiodactyl","primary_training",TRUE
+279,"Rinderpest virus","NC_006296.2","NC_006296","Paramyxovirus","Artiodactyl","primary_training",TRUE
+280,"Canine distemper virus","NC_001921.1","NC_001921","Paramyxovirus","Carnivore","primary_training",TRUE
+281,"Canine pneumovirus","NC_025344.1","NC_025344","Paramyxovirus","Carnivore","primary_training",TRUE
+282,"Parainfluenza virus 5","NC_006430.1","NC_006430","Paramyxovirus","Carnivore","primary_training",TRUE
+283,"Phocine distemper virus","NC_028249.1","NC_028249","Paramyxovirus","Carnivore","primary_training",TRUE
+284,"Dolphin morbillivirus","NC_005283.1","NC_005283","Paramyxovirus","Cetacean","rare_host_prediction",TRUE
+285,"Feline morbillivirus","NC_025264.1","NC_025264","Paramyxovirus","Carnivore","primary_training",TRUE
+286,"Atlantic salmon paramyxovirus","NC_025360.1","NC_025360","Paramyxovirus","Fish","primary_training",TRUE
+287,"Avian metapneumovirus","NC_007652.1","NC_007652","Paramyxovirus","Galloanserae","primary_training",TRUE
+288,"Avian paramyxovirus 12","NC_025363.1","NC_025363","Paramyxovirus","Galloanserae","primary_training",TRUE
+289,"Avian paramyxovirus 3","NC_025373.1","NC_025373","Paramyxovirus","Galloanserae","primary_training",TRUE
+290,"Avian paramyxovirus 4","NC_019531.1","NC_019531","Paramyxovirus","Galloanserae","primary_training",TRUE
+291,"Avian paramyxovirus 6","NC_003043.1","NC_003043","Paramyxovirus","Galloanserae","primary_training",TRUE
+292,"Avian paramyxovirus 7","NC_025347.1","NC_025347","Paramyxovirus","Galloanserae","primary_training",TRUE
+293,"Avian paramyxovirus 8","NC_025374.1","NC_025374","Paramyxovirus","Galloanserae","primary_training",TRUE
+294,"Avian paramyxovirus 9","NC_025390.1","NC_025390","Paramyxovirus","Galloanserae","primary_training",TRUE
+295,"Goose paramyxovirus SF02","NC_005036.1","NC_005036","Paramyxovirus","Galloanserae","primary_training",TRUE
+296,"Avian paramyxovirus 11","NC_025407.1","NC_025407","Paramyxovirus","Neoaves","primary_training",TRUE
+297,"Avian paramyxovirus 5","NC_025361.1","NC_025361","Paramyxovirus","Neoaves","primary_training",TRUE
+298,"Avian paramyxovirus penguin","NC_025349.3","NC_025349","Paramyxovirus","Neoaves","primary_training",TRUE
+299,"Newcastle disease virus","NC_002617.1","NC_002617","Paramyxovirus","Neoaves","primary_training",TRUE
+300,"Salem virus","NC_025386.1","NC_025386","Paramyxovirus","Perissodactyla","rare_host_prediction",TRUE
+301,"Human metapneumovirus","NC_004148.2","NC_004148","Paramyxovirus","Primate","primary_training",TRUE
+302,"Human parainfluenza virus 1","NC_003461.1","NC_003461","Paramyxovirus","Primate","primary_training",TRUE
+303,"Human parainfluenza virus 2","NC_003443.1","NC_003443","Paramyxovirus","Primate","primary_training",TRUE
+304,"Human parainfluenza virus 3","NC_001796.2","NC_001796","Paramyxovirus","Primate","primary_training",TRUE
+305,"Human respiratory syncytial virus","NC_001781.1","NC_001781","Paramyxovirus","Primate","primary_training",TRUE
+306,"Measles virus","NC_001498.1","NC_001498","Paramyxovirus","Primate","primary_training",TRUE
+307,"Mumps virus","NC_002200.1","NC_002200","Paramyxovirus","Primate","primary_training",TRUE
+308,"Simian virus 41","NC_006428.1","NC_006428","Paramyxovirus","Primate","primary_training",TRUE
+309,"Fer-de-Lance paramyxovirus","NC_005084.2","NC_005084","Paramyxovirus","Reptile","rare_host_prediction",TRUE
+310,"Sunshine virus","NC_025345.1","NC_025345","Paramyxovirus","Reptile","rare_host_prediction",TRUE
+311,"Beilong virus","NC_007803.1","NC_007803","Paramyxovirus","Rodent","primary_training",TRUE
+312,"J-virus","NC_007454.1","NC_007454","Paramyxovirus","Rodent","primary_training",TRUE
+313,"Mojiang virus","NC_025352.1","NC_025352","Paramyxovirus","Rodent","primary_training",TRUE
+314,"Mossman virus","NC_005339.1","NC_005339","Paramyxovirus","Rodent","primary_training",TRUE
+315,"Murine pneumonia virus","NC_006579.1","NC_006579","Paramyxovirus","Rodent","primary_training",TRUE
+316,"Nariva virus","NC_017937.1","NC_017937","Paramyxovirus","Rodent","primary_training",TRUE
+317,"Sendai virus","NC_001552.1","NC_001552","Paramyxovirus","Rodent","primary_training",TRUE
+318,"Tailam virus","NC_025355.1","NC_025355","Paramyxovirus","Rodent","primary_training",TRUE
+319,"Tupaia paramyxovirus","NC_002199.1","NC_002199","Paramyxovirus","Scandentia","rare_host_prediction",TRUE
+320,"Porcine parainfluenza virus 1","NC_025402.1","NC_025402","Paramyxovirus","Artiodactyl","primary_training",TRUE
+321,"Porcine rubulavirus","NC_009640.1","NC_009640","Paramyxovirus","Artiodactyl","primary_training",TRUE
+322,"African bat icavirus A","NC_026470.1","NC_026470","Picornavirus","Pterobat","primary_training",TRUE
+323,"Bat hepatovirus","NC_028366.1","NC_028366","Picornavirus","Vespbat","primary_training",TRUE
+324,"Bat picornavirus 1","NC_015940.1","NC_015940","Picornavirus","Vespbat","primary_training",TRUE
+325,"Bat picornavirus 2","NC_015941.1","NC_015941","Picornavirus","Vespbat","primary_training",TRUE
+326,"Bat picornavirus 3","NC_015934.1","NC_015934","Picornavirus","Pterobat","primary_training",TRUE
+327,"Ia io picornavirus 1","JQ814852.1","JQ814852","Picornavirus","Vespbat","primary_training",TRUE
+328,"Miniopterus schreibersii picornavirus 1","JQ814851.1","JQ814851","Picornavirus","Vespbat","primary_training",TRUE
+329,"Foot-and-mouth disease virus - type A","NC_004004.1","NC_004004","Picornavirus","Artiodactyl","primary_training",TRUE
+330,"Canine kobuvirus 1","KM068050.1","KM068050","Picornavirus","Carnivore","primary_training",TRUE
+331,"Ferret kobuvirus","KF006985.1","KF006985","Picornavirus","Carnivore","primary_training",TRUE
+332,"Phopivirus","NC_027818.1","NC_027818","Picornavirus","Carnivore","primary_training",TRUE
+333,"Seal picornavirus type 1","NC_009891.1","NC_009891","Picornavirus","Carnivore","primary_training",TRUE
+334,"Feline kobuvirus","KJ958930.1","KJ958930","Picornavirus","Carnivore","primary_training",TRUE
+335,"Feline picornavirus","NC_016156.1","NC_016156","Picornavirus","Carnivore","primary_training",TRUE
+336,"Feline sakobuvirus A","NC_022802.1","NC_022802","Picornavirus","Carnivore","primary_training",TRUE
+337,"Fathead minnow picornavirus","NC_023437.1","NC_023437","Picornavirus","Fish","primary_training",TRUE
+338,"Avian encephalomyelitis virus","NC_003990.1","NC_003990","Picornavirus","Galloanserae","primary_training",TRUE
+339,"Avisivirus Pf-CHK1/AsV","NC_028970.1","NC_028970","Picornavirus","Galloanserae","primary_training",TRUE
+340,"Chicken gallivirus 1","NC_024770.1","NC_024770","Picornavirus","Galloanserae","primary_training",TRUE
+341,"Chicken megrivirus","NC_023857.1","NC_023857","Picornavirus","Galloanserae","primary_training",TRUE
+342,"Chicken orivirus 1","NC_025432.1","NC_025432","Picornavirus","Galloanserae","primary_training",TRUE
+343,"Chicken picornavirus 1","NC_024765.1","NC_024765","Picornavirus","Galloanserae","primary_training",TRUE
+344,"Chicken picornavirus 2","NC_024766.1","NC_024766","Picornavirus","Galloanserae","primary_training",TRUE
+345,"Chicken picornavirus 3","NC_024767.1","NC_024767","Picornavirus","Galloanserae","primary_training",TRUE
+346,"Chicken picornavirus 4","NC_024768.1","NC_024768","Picornavirus","Galloanserae","primary_training",TRUE
+347,"Chicken picornavirus 5","NC_024769.1","NC_024769","Picornavirus","Galloanserae","primary_training",TRUE
+348,"Chicken proventriculitis virus","KJ690629.1","KJ690629","Picornavirus","Galloanserae","primary_training",TRUE
+349,"Chicken sicinivirus JSY","NC_028380.1","NC_028380","Picornavirus","Galloanserae","primary_training",TRUE
+350,"Duck hepatitis A virus","NC_008250.2","NC_008250","Picornavirus","Galloanserae","primary_training",TRUE
+351,"Duck megrivirus","NC_024120.1","NC_024120","Picornavirus","Galloanserae","primary_training",TRUE
+352,"Duck picornavirus GL/12","NC_023985.1","NC_023985","Picornavirus","Galloanserae","primary_training",TRUE
+353,"Gallivirus Pf-CHK1/GV","NC_028964.1","NC_028964","Picornavirus","Galloanserae","primary_training",TRUE
+354,"Phacovirus Pf-CHK1/PhV","KT880670.1","KT880670","Picornavirus","Galloanserae","primary_training",TRUE
+355,"Sicinivirus A","NC_023861.1","NC_023861","Picornavirus","Galloanserae","primary_training",TRUE
+356,"Lesavirus 1","NC_026315.1","NC_026315","Picornavirus","Primate","primary_training",TRUE
+357,"Lesavirus 2","NC_026316.1","NC_026316","Picornavirus","Primate","primary_training",TRUE
+358,"Falcovirus A1","NC_026921.1","NC_026921","Picornavirus","Neoaves","primary_training",TRUE
+359,"Oscivirus A1","NC_014412.1","NC_014412","Picornavirus","Neoaves","primary_training",TRUE
+360,"Enterovirus A71","KU254596.1","KU254596","Picornavirus","Primate","primary_training",TRUE
+361,"Human enterovirus 107","AB426609.1","AB426609","Picornavirus","Primate","primary_training",TRUE
+362,"Human poliovirus 2","KJ170575.1","KJ170575","Picornavirus","Primate","primary_training",TRUE
+363,"Human rhinovirus B52","FJ445188.1","FJ445188","Picornavirus","Primate","primary_training",TRUE
+364,"Rhinovirus A","NC_001617.1","NC_001617","Picornavirus","Primate","primary_training",TRUE
+365,"Rhinovirus C","NC_009996.1","NC_009996","Picornavirus","Primate","primary_training",TRUE
+366,"Salivirus CH","JN379039.1","JN379039","Picornavirus","Primate","primary_training",TRUE
+367,"Tupaia hepatovirus A","NC_028981.1","NC_028981","Picornavirus","Scandentia","rare_host_prediction",TRUE
+368,"American bat vesiculovirus TFFN-2013","NC_022755.1","NC_022755","Rhabdovirus","Vespbat","primary_training",TRUE
+369,"Lagos bat virus","NC_020807.1","NC_020807","Rhabdovirus","Pterobat","primary_training",TRUE
+370,"Duvenhage virus","NC_020810.1","NC_020810","Rhabdovirus","Vespbat","primary_training",TRUE
+371,"European bat lyssavirus 1","NC_009527.1","NC_009527","Rhabdovirus","Vespbat","primary_training",TRUE
+372,"European bat lyssavirus 2","NC_009528.2","NC_009528","Rhabdovirus","Vespbat","primary_training",TRUE
+373,"Australian bat lyssavirus","NC_003243.1","NC_003243","Rhabdovirus",,"missing_label",TRUE
+374,"Aravan virus","NC_020808.1","NC_020808","Rhabdovirus","Vespbat","primary_training",TRUE
+375,"Khujand virus","NC_025385.1","NC_025385","Rhabdovirus","Vespbat","primary_training",TRUE
+376,"Irkut virus","NC_020809.1","NC_020809","Rhabdovirus","Vespbat","primary_training",TRUE
+377,"West Caucasian bat virus","NC_025377.1","NC_025377","Rhabdovirus","Vespbat","primary_training",TRUE
+378,"Lyssavirus Ozernoe","NC_025408.1","NC_025408","Rhabdovirus",,"missing_label",TRUE
+379,"Shimoni bat virus","NC_025365.1","NC_025365","Rhabdovirus","Pterobat","primary_training",TRUE
+380,"Bokeloh bat lyssavirus","NC_025251.1","NC_025251","Rhabdovirus","Vespbat","primary_training",TRUE
+381,"Fikirini bat rhabdovirus","NC_025341.1","NC_025341","Rhabdovirus","Pterobat","primary_training",TRUE
+382,"Tibrogargan virus","NC_020804.1","NC_020804","Rhabdovirus","Artiodactyl","primary_training",TRUE
+383,"Coastal Plains virus","NC_025397.1","NC_025397","Rhabdovirus","Artiodactyl","primary_training",TRUE
+384,"Bovine ephemeral fever virus","NC_002526.1","NC_002526","Rhabdovirus","Artiodactyl","primary_training",TRUE
+385,"Kimberley virus","NC_025396.1","NC_025396","Rhabdovirus","Artiodactyl","primary_training",TRUE
+386,"Vesicular stomatitis Indiana virus","NC_001560.1","NC_001560","Rhabdovirus","Artiodactyl","primary_training",TRUE
+387,"Vesicular stomatitis New Jersey virus","NC_024473.1","NC_024473","Rhabdovirus","Artiodactyl","primary_training",TRUE
+388,"Vesicular stomatitis Alagoas virus","NC_025353.1","NC_025353","Rhabdovirus","Artiodactyl","primary_training",TRUE
+389,"Berrimah virus","NC_025358.1","NC_025358","Rhabdovirus","Artiodactyl","primary_training",TRUE
+390,"Rabies virus isolate RAC, complete genome.","JQ685901.1","JQ685901","Rhabdovirus","Carnivore","primary_training",TRUE
+391,"Rabies virus isolate NC1234, complete genome.","JQ685967.1","JQ685967","Rhabdovirus","Carnivore","primary_training",TRUE
+392,"Rabies virus isolate A10-0512, complete genome.","JQ685968.1","JQ685968","Rhabdovirus","Carnivore","primary_training",TRUE
+393,"Rabies virus isolate CASK2, complete genome.","JQ685970.1","JQ685970","Rhabdovirus","Carnivore","primary_training",TRUE
+394,"Rabies virus isolate RV437, complete genome.","KF154997.1","KF154997","Rhabdovirus","Carnivore","primary_training",TRUE
+395,"Rabies virus isolate RV2772, complete genome.","KF155002.1","KF155002","Rhabdovirus","Carnivore","primary_training",TRUE
+396,"Rabies virus isolate R2013-01, complete genome.","KF620489.1","KF620489","Rhabdovirus","Carnivore","primary_training",TRUE
+397,"Rabies virus isolate IP 7841/09, complete genome.","KM594039.1","KM594039","Rhabdovirus","Carnivore","primary_training",TRUE
+398,"Rabies virus strain 148/lib01041, complete genome","LN879481.2","LN879481","Rhabdovirus","Carnivore","primary_training",TRUE
+399,"Rabies virus isolate 13N0473AFX, complete genome.","KU198477.1","KU198477","Rhabdovirus","Carnivore","primary_training",TRUE
+400,"Dolphin rhabdovirus","NC_025406.1","NC_025406","Rhabdovirus","Cetacean","rare_host_prediction",TRUE
+401,"Viral hemorrhagic septicemia virus","NC_000855.1","NC_000855","Rhabdovirus","Fish","primary_training",TRUE
+402,"Infectious hematopoietic necrosis virus","NC_001652.1","NC_001652","Rhabdovirus","Fish","primary_training",TRUE
+403,"Hirame rhabdovirus","NC_005093.1","NC_005093","Rhabdovirus","Fish","primary_training",TRUE
+404,"Snakehead virus","NC_000903.1","NC_000903","Rhabdovirus","Fish","primary_training",TRUE
+405,"Pike fry rhabdovirus","NC_025356.1","NC_025356","Rhabdovirus","Fish","primary_training",TRUE
+406,"Siniperca chuatsi rhabdovirus","NC_008514.1","NC_008514","Rhabdovirus","Fish","primary_training",TRUE
+407,"Eel virus European X","NC_022581.1","NC_022581","Rhabdovirus","Fish","primary_training",TRUE
+408,"Spring viraemia of carp virus","NC_002803.1","NC_002803","Rhabdovirus","Fish","primary_training",TRUE
+409,"Scophthalmus maximus rhabdovirus","NC_025387.1","NC_025387","Rhabdovirus","Fish","primary_training",TRUE
+410,"Perch rhabdovirus","NC_020803.1","NC_020803","Rhabdovirus","Fish","primary_training",TRUE
+411,"Tench rhabdovirus S64","NC_025371.1","NC_025371","Rhabdovirus","Fish","primary_training",TRUE
+412,"Grass carp rhabdovirus V76","NC_025376.1","NC_025376","Rhabdovirus","Fish","primary_training",TRUE
+413,"Hybrid snakehead virus","KP876483.1","KP876483","Rhabdovirus","Fish","primary_training",TRUE
+414,"Sunguru virus","NC_025401.1","NC_025401","Rhabdovirus","Galloanserae","primary_training",TRUE
+415,"Drosophila obscura sigmavirus","NC_022580.1","NC_022580","Rhabdovirus","Insect","primary_training",TRUE
+416,"Drosophila melanogaster sigmavirus","NC_013135.1","NC_013135","Rhabdovirus","Insect","primary_training",TRUE
+417,"Spodoptera frugiperda rhabdovirus","NC_025382.1","NC_025382","Rhabdovirus","Insect","primary_training",TRUE
+418,"Culex tritaeniorhynchus rhabdovirus","NC_025384.1","NC_025384","Rhabdovirus","Insect","primary_training",TRUE
+419,"Ngaingan virus","NC_013955.1","NC_013955","Rhabdovirus","Macropod","rare_host_prediction",TRUE
+420,"Farmington virus","NC_025253.1","NC_025253","Rhabdovirus","Neoaves","primary_training",TRUE
+421,"Bas-Congo virus","JX297815.1","JX297815","Rhabdovirus","Orphan","orphan_prediction",TRUE
+422,"Kotonkan virus","NC_017714.1","NC_017714","Rhabdovirus","Orphan","orphan_prediction",TRUE
+423,"Wongabel virus","NC_011639.1","NC_011639","Rhabdovirus","Orphan","orphan_prediction",TRUE
+424,"Curionopolis virus","NC_025354.1","NC_025354","Rhabdovirus","Orphan","orphan_prediction",TRUE
+425,"Perinet virus","NC_025394.1","NC_025394","Rhabdovirus","Orphan","orphan_prediction",TRUE
+426,"Oak-Vale virus","NC_025399.1","NC_025399","Rhabdovirus","Orphan","orphan_prediction",TRUE
+427,"Obodhiang virus","NC_017685.1","NC_017685","Rhabdovirus","Orphan","orphan_prediction",TRUE
+428,"Moussa virus","NC_025359.1","NC_025359","Rhabdovirus","Orphan","orphan_prediction",TRUE
+429,"Jurona virus","NC_025392.1","NC_025392","Rhabdovirus","Orphan","orphan_prediction",TRUE
+430,"Malpais Spring virus","NC_025364.1","NC_025364","Rhabdovirus","Orphan","orphan_prediction",TRUE
+431,"Malakal virus","NC_025400.1","NC_025400","Rhabdovirus","Orphan","orphan_prediction",TRUE
+432,"Xiburema virus","NC_025362.1","NC_025362","Rhabdovirus","Orphan","orphan_prediction",TRUE
+433,"Arboretum virus","NC_025393.1","NC_025393","Rhabdovirus","Orphan","orphan_prediction",TRUE
+434,"Puerto Almendras virus","NC_025395.1","NC_025395","Rhabdovirus","Orphan","orphan_prediction",TRUE
+435,"Chandipura virus","NC_020805.1","NC_020805","Rhabdovirus","Orphan","orphan_prediction",TRUE
+436,"Maraba virus","NC_025255.1","NC_025255","Rhabdovirus","Orphan","orphan_prediction",TRUE
+437,"Yug Bogdanovac virus","NC_025378.1","NC_025378","Rhabdovirus","Orphan","orphan_prediction",TRUE
+438,"Niakha virus","NC_025405.1","NC_025405","Rhabdovirus","Orphan","orphan_prediction",TRUE
+439,"Kolente virus","NC_025342.1","NC_025342","Rhabdovirus","Orphan","orphan_prediction",TRUE
+440,"Long Island tick rhabdovirus","NC_025340.1","NC_025340","Rhabdovirus","Orphan","orphan_prediction",TRUE
+441,"Mokola virus","NC_006429.1","NC_006429","Rhabdovirus","Orphan","orphan_prediction",TRUE
+442,"Ikoma lyssavirus","NC_018629.1","NC_018629","Rhabdovirus","Orphan","orphan_prediction",TRUE
+443,"Sonchus yellow net virus","NC_001615.3","NC_001615","Rhabdovirus","Plant","primary_training",TRUE
+444,"Lettuce necrotic yellows virus","NC_007642.1","NC_007642","Rhabdovirus","Plant","primary_training",TRUE
+445,"Rice yellow stunt virus","NC_003746.1","NC_003746","Rhabdovirus","Plant","primary_training",TRUE
+446,"Potato yellow dwarf virus","NC_016136.1","NC_016136","Rhabdovirus","Plant","primary_training",TRUE
+447,"Maize fine streak virus","NC_005974.1","NC_005974","Rhabdovirus","Plant","primary_training",TRUE
+448,"Eggplant mottled dwarf virus","NC_025389.1","NC_025389","Rhabdovirus","Plant","primary_training",TRUE
+449,"Northern cereal mosaic virus","NC_002251.1","NC_002251","Rhabdovirus","Plant","primary_training",TRUE
+450,"Maize mosaic virus","NC_005975.1","NC_005975","Rhabdovirus","Plant","primary_training",TRUE
+451,"Maize Iranian mosaic virus","NC_011542.1","NC_011542","Rhabdovirus","Plant","primary_training",TRUE
+452,"Taro vein chlorosis virus","NC_006942.1","NC_006942","Rhabdovirus","Plant","primary_training",TRUE
+453,"Lettuce yellow mottle virus","NC_011532.1","NC_011532","Rhabdovirus","Plant","primary_training",TRUE
+454,"Persimmon virus A","NC_018381.2","NC_018381","Rhabdovirus","Plant","primary_training",TRUE
+455,"Almpiwar virus","NC_025391.1","NC_025391","Rhabdovirus","Reptile","rare_host_prediction",TRUE
+456,"Isfahan virus","NC_020806.1","NC_020806","Rhabdovirus","Rodent","primary_training",TRUE
+457,"Tupaia virus","NC_007020.1","NC_007020","Rhabdovirus","Scandentia","rare_host_prediction",TRUE
+458,"Sagiyama virus","AB032553.1","AB032553","Togavirus","Artiodactyl","primary_training",TRUE
+459,"Southern elephant seal virus","NC_016960.1","NC_016960","Togavirus","Carnivore","primary_training",TRUE
+460,"Ross River virus","GQ433354.1","GQ433354","Togavirus","Diprotodontia","rare_host_prediction",TRUE
+461,"Salmon pancreas disease virus","NC_003930.1","NC_003930","Togavirus","Fish","primary_training",TRUE
+462,"Eilat virus","NC_018615.1","NC_018615","Togavirus","Insect","primary_training",TRUE
+463,"Babanki virus","HM147984.1","HM147984","Togavirus","Neoaves","primary_training",TRUE
+464,"Eastern equine encephalitis virus","NC_003899.1","NC_003899","Togavirus","Neoaves","primary_training",TRUE
+465,"Highlands J virus","NC_012561.1","NC_012561","Togavirus","Neoaves","primary_training",TRUE
+466,"Madariaga virus","NC_023812.1","NC_023812","Togavirus","Neoaves","primary_training",TRUE
+467,"Ockelbo virus","M69205.1","M69205","Togavirus","Neoaves","primary_training",TRUE
+468,"Semliki Forest virus","NC_003215.1","NC_003215","Togavirus","Neoaves","primary_training",TRUE
+469,"Sindbis virus","NC_001547.1","NC_001547","Togavirus","Neoaves","primary_training",TRUE
+470,"Western equine encephalitis virus","NC_003908.1","NC_003908","Togavirus","Neoaves","primary_training",TRUE
+471,"Whataroa virus","NC_016961.1","NC_016961","Togavirus","Neoaves","primary_training",TRUE
+472,"Buggy Creek virus","HM147986.1","HM147986","Togavirus","Neoaves","primary_training",TRUE
+473,"Fort Morgan virus","NC_013528.1","NC_013528","Togavirus","Neoaves","primary_training",TRUE
+474,"Aura virus","NC_003900.1","NC_003900","Togavirus","Orphan","orphan_prediction",TRUE
+475,"Barmah Forest virus","NC_001786.1","NC_001786","Togavirus","Orphan","orphan_prediction",TRUE
+476,"Bebaru virus","NC_016962.1","NC_016962","Togavirus","Orphan","orphan_prediction",TRUE
+477,"Getah virus","NC_006558.1","NC_006558","Togavirus","Orphan","orphan_prediction",TRUE
+478,"Kyzylagach virus","KF981618.1","KF981618","Togavirus","Orphan","orphan_prediction",TRUE
+479,"Mayaro virus","NC_003417.1","NC_003417","Togavirus","Orphan","orphan_prediction",TRUE
+480,"Middelburg virus","NC_024887.1","NC_024887","Togavirus","Orphan","orphan_prediction",TRUE
+481,"Ndumu virus","NC_016959.1","NC_016959","Togavirus","Orphan","orphan_prediction",TRUE
+482,"O'nyong-nyong virus","NC_001512.1","NC_001512","Togavirus","Orphan","orphan_prediction",TRUE
+483,"Rubella virus","NC_001545.2","NC_001545","Togavirus","Primate","primary_training",TRUE
+484,"Chikungunya virus","NC_004162.2","NC_004162","Togavirus","Primate","primary_training",TRUE
+485,"Una virus","HM147992.1","HM147992","Togavirus","Primate","primary_training",TRUE
+486,"Venezuelan equine encephalitis virus","NC_001449.1","NC_001449","Togavirus","Rodent","primary_training",TRUE
+487,"Dromedary camel enterovirus","KP345887.1","KP345887","Picornavirus","Artiodactyl","primary_training",TRUE
+488,"Hepatitis E virus","KJ496143.1","KJ496143","Hepevirus","Artiodactyl","primary_training",TRUE
+489,"Alpaca respiratory coronavirus","JQ410000.1","JQ410000","Coronavirus","Artiodactyl","primary_training",TRUE
+490,"Dromedary camel coronavirus HKU23","KF906249.1","KF906249","Coronavirus","Artiodactyl","primary_training",TRUE
+491,"Camel alphacoronavirus","KT368910.1","KT368910","Coronavirus","Artiodactyl","primary_training",TRUE
+492,"Middle East respiratory syndrome coronavirus","KT368866.1","KT368866","Coronavirus","Orphan","orphan_prediction",TRUE
+493,"Hepatitis E virus rat","GU345042.1","GU345042","Hepevirus","Rodent","primary_training",TRUE
+494,"Ferret hepatitis E virus","JN998606.1","JN998606","Hepevirus","Carnivore","primary_training",TRUE
+495,"Bovine astrovirus B170/HK","NC_023632.1","NC_023632","Astrovirus","Artiodactyl","primary_training",TRUE
+496,"Bovine astrovirus B18/HK","NC_023631.1","NC_023631","Astrovirus","Artiodactyl","primary_training",TRUE
+497,"Bovine astrovirus B76/HK","NC_023629.1","NC_023629","Astrovirus","Artiodactyl","primary_training",TRUE
+498,"Bovine astrovirus CH13","NC_024498.1","NC_024498","Astrovirus","Artiodactyl","primary_training",TRUE
+499,"Mamastrovirus 13","NC_002469.1","NC_002469","Astrovirus","Artiodactyl","primary_training",TRUE
+500,"Dromedary astrovirus","NC_027711.1","NC_027711","Astrovirus","Artiodactyl","primary_training",TRUE
+501,"California sea lion astrovirus 2","NC_034975.1","NC_034975","Astrovirus","Carnivore","primary_training",TRUE
+502,"Canine astrovirus","NC_026814.1","NC_026814","Astrovirus","Carnivore","primary_training",TRUE
+503,"Feline astrovirus 2","NC_022249.1","NC_022249","Astrovirus","Carnivore","primary_training",TRUE
+504,"Feline astrovirus D1","NC_024701.1","NC_024701","Astrovirus","Carnivore","primary_training",TRUE
+505,"Mamastrovirus 10","NC_004579.1","NC_004579","Astrovirus","Carnivore","primary_training",TRUE
+506,"Mamastrovirus 2","KM017742.1","KM017742","Astrovirus","Carnivore","primary_training",TRUE
+507,"Avastrovirus 1","NC_002470.1","NC_002470","Astrovirus","Galloanserae","primary_training",TRUE
+508,"Avastrovirus 3","NC_005790.1","NC_005790","Astrovirus","Galloanserae","primary_training",TRUE
+509,"Chicken astrovirus","NC_003790.1","NC_003790","Astrovirus","Galloanserae","primary_training",TRUE
+510,"Goose astrovirus","NC_034567.1","NC_034567","Astrovirus","Galloanserae","primary_training",TRUE
+511,"Rabbit astrovirus TN/2208/2010","NC_025346.1","NC_025346","Astrovirus","Lagomorph","rare_host_prediction",TRUE
+512,"Bastrovirus-like_virus/VietNam/Bat/17819_21","NC_032426.1","NC_032426","Astrovirus","Orphan","orphan_prediction",TRUE
+513,"Astrovirus Er/SZAL6/HUN/2011","NC_027426.1","NC_027426","Astrovirus","Orphan","orphan_prediction",TRUE
+514,"Bastrovirus BAS-2","NC_035471.1","NC_035471","Astrovirus","Orphan","orphan_prediction",TRUE
+515,"Astrovirus MLB1","NC_011400.1","NC_011400","Astrovirus","Primate","primary_training",TRUE
+516,"Astrovirus MLB2","NC_016155.1","NC_016155","Astrovirus","Primate","primary_training",TRUE
+517,"Astrovirus MLB3","NC_019028.1","NC_019028","Astrovirus","Primate","primary_training",TRUE
+518,"Astrovirus VA1","NC_013060.1","NC_013060","Astrovirus","Primate","primary_training",TRUE
+519,"Astrovirus VA3","NC_019026.1","NC_019026","Astrovirus","Primate","primary_training",TRUE
+520,"Astrovirus VA4","NC_019027.1","NC_019027","Astrovirus","Primate","primary_training",TRUE
+521,"Bastrovirus 7","NC_035758.1","NC_035758","Astrovirus","Primate","primary_training",TRUE
+522,"Burkina Faso astrovirus","NC_024472.1","NC_024472","Astrovirus","Primate","primary_training",TRUE
+523,"HMO Astrovirus A","NC_013443.1","NC_013443","Astrovirus","Primate","primary_training",TRUE
+524,"Mamastrovirus 1","L23513.1","L23513","Astrovirus","Primate","primary_training",TRUE
+525,"Bastrovirus BAS-3","NC_032484.1","NC_032484","Astrovirus","Rodent","primary_training",TRUE
+526,"Mouse astrovirus M-52/USA/2008","NC_015935.1","NC_015935","Astrovirus","Rodent","primary_training",TRUE
+527,"Murine astrovirus","NC_018702.1","NC_018702","Astrovirus","Rodent","primary_training",TRUE
+528,"Qinghai Himalayan marmot astrovirus 1","NC_033792.1","NC_033792","Astrovirus","Rodent","primary_training",TRUE
+529,"Qinghai Himalayan marmot astrovirus 2","NC_033821.1","NC_033821","Astrovirus","Rodent","primary_training",TRUE
+530,"Bastrovirus/VietNam/Porcine/17489_85","NC_032423.1","NC_032423","Astrovirus","Orphan","orphan_prediction",TRUE
+531,"Astrovirus wild boar/WBAstV-1/2011/HUN","NC_016896.1","NC_016896","Astrovirus","Artiodactyl","primary_training",TRUE
+532,"Mamastrovirus 3","NC_025379.1","NC_025379","Astrovirus","Artiodactyl","primary_training",TRUE
+533,"Porcine astrovirus 2","NC_023674.1","NC_023674","Astrovirus","Artiodactyl","primary_training",TRUE
+534,"Porcine astrovirus 3","NC_019494.1","NC_019494","Astrovirus","Artiodactyl","primary_training",TRUE
+535,"Porcine astrovirus 4","NC_023675.1","NC_023675","Astrovirus","Artiodactyl","primary_training",TRUE
+536,"Porcine astrovirus 5","NC_023636.1","NC_023636","Astrovirus","Artiodactyl","primary_training",TRUE
