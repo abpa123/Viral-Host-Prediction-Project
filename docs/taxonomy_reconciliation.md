@@ -37,6 +37,12 @@ Every original GenBank accession has a corresponding FASTA record.
      accession, and that accession identifies one current ICTV species;
    - an exact historical ICTV species name follows one stable ICTV taxon
      identity to one current species in the same family.
+7. `07_classify_remaining_reconciliation_queue.R` turns the 80 remaining
+   records into a role-prioritized evidence queue, with the 67 original
+   training records first.
+8. `08_audit_historical_vmr_archives.R` checks every official historical
+   VMR workbook from MSL31 through MSL40 for exact accessions, names, and
+   NCBI aliases, then traces historical species identities forward.
 
 The historical stage preserves the 451-match output and creates a
 separate reconciled crosswalk with 456 matches and 80 unresolved records.
@@ -59,6 +65,9 @@ separate reconciled crosswalk with 456 matches and 80 unresolved records.
   descendant in the official linkage data.
 - Other historical names are abolished, split, ambiguous, or have no
   exact current accession link.
+- The complete VMR archive scan adds no current match. It confirms that
+  Thrush coronavirus HKU12 has no unique current descendant and that the
+  abbreviation `SGEV` is a cross-family collision with an entomopoxvirus.
 
 These cases remain unresolved rather than being guessed.
 
@@ -78,6 +87,8 @@ exact ICTV database commit used.
 ## Current boundary
 
 No modern viruses have been added, no feature has been recalculated, and
-no model has been run. The next phase should finish or explicitly freeze
-the remaining taxonomy exceptions before reproducing the original model
-and then designing a modern-data extension.
+no model has been run. Automated exact accession, name, alias, historical
+lineage, RefSeq derivation, and archived VMR routes are now exhausted for
+the remaining 80 records. Further reconciliation requires targeted review
+of family-specific ICTV proposals or an explicit decision to retain these
+records as unmatched before reproducing the original model.
