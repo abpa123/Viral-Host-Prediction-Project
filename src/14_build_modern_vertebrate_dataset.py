@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a current ICTV vertebrate-virus manifest and genomic feature table."""
+"""Build a current ICTV vertebrate-virus manifest and genomic feature table"""
 
 import argparse
 import csv

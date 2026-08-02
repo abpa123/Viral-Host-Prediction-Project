@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recalculate and compare all original Babayan genomic-bias features."""
+"""Recalculate and compare all original Babayan genomic-bias features"""
 
 import csv
 import math

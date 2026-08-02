@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download annotated GenBank records for the original 536 accessions."""
+"""Download annotated GenBank records for the original 536 accessions"""
 
 import argparse
 import csv
