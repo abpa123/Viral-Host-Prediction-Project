@@ -36,21 +36,24 @@ CODON_TO_AMINO_ACID = dict(
 
 
 def _calculate_pair_biases(pairs: list[str]) -> dict[str, float]:
-    """Calculate pair bias using position-specific marginal frequencies."""
+    """Calculate pair bias using combined nucleotide marginals."""
     if not pairs:
         raise ValueError("At least one dinucleotide observation is required")
 
     pair_counts = Counter(pairs)
-    first_counts = Counter(pair[0] for pair in pairs)
-    second_counts = Counter(pair[1] for pair in pairs)
-    total = len(pairs)
+    nucleotide_counts = Counter("".join(pairs))
+    pair_total = len(pairs)
+    nucleotide_total = pair_total * 2
 
     biases: dict[str, float] = {}
     for first in DNA_BASES:
         for second in DNA_BASES:
             pair = first + second
-            observed = pair_counts[pair] / total
-            expected = first_counts[first] / total * second_counts[second] / total
+            observed = pair_counts[pair] / pair_total
+            expected = (
+                nucleotide_counts[first] / nucleotide_total
+                * nucleotide_counts[second] / nucleotide_total
+            )
             biases[pair] = observed / expected if expected else float("nan")
     return biases
 
@@ -101,9 +104,13 @@ def calculate_codon_position_dinucleotide_biases(
     """
     bridge_pairs: list[str] = []
     nonbridge_pairs: list[str] = []
+    nucleotide_counts: Counter[str] = Counter()
+    nucleotide_total = 0
 
     for raw_sequence in coding_sequences:
         sequence = raw_sequence.upper().replace("U", "T")
+        nucleotide_counts.update(sequence)
+        nucleotide_total += len(sequence)
         sequence = sequence[:len(sequence) - len(sequence) % 3]
         codons = [sequence[index:index + 3] for index in range(0, len(sequence), 3)]
 
@@ -112,7 +119,21 @@ def calculate_codon_position_dinucleotide_biases(
         for first, second in zip(codons, codons[1:]):
             bridge_pairs.append(first[-1] + second[0])
 
-    return _calculate_pair_biases(bridge_pairs), _calculate_pair_biases(nonbridge_pairs)
+    bridge_biases = _calculate_pair_biases(bridge_pairs)
+    nonbridge_counts = Counter(nonbridge_pairs)
+    nonbridge_total = len(nonbridge_pairs)
+    nonbridge_biases: dict[str, float] = {}
+    for first in DNA_BASES:
+        for second in DNA_BASES:
+            pair = first + second
+            observed = nonbridge_counts[pair] / nonbridge_total
+            expected = (
+                nucleotide_counts[first] / nucleotide_total
+                * nucleotide_counts[second] / nucleotide_total
+            )
+            nonbridge_biases[pair] = observed / expected if expected else float("nan")
+
+    return bridge_biases, nonbridge_biases
 
 
 def calculate_codon_and_amino_acid_biases(
