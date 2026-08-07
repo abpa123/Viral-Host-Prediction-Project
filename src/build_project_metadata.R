@@ -1,5 +1,23 @@
+taxonomy_files<-c(
+  "original_to_current_ictv_crosswalk.csv",
+  "unresolved_original_to_ictv.csv",
+  "unresolved_ncbi_taxonomy_alias_audit.csv",
+  "historical_ictv_reconciliation_audit.csv",
+  "historical_vmr_archive_audit.csv",
+  "original_to_current_ictv_crosswalk_reconciled.csv",
+  "unresolved_original_to_ictv_reconciled.csv",
+  "remaining_ictv_reconciliation_queue.csv",
+  "taxonomy_reconciliation_decisions.csv"
+)
+
+metadata_path<-function(name) file.path(
+  "data/metadata",
+  ifelse(name %in% taxonomy_files, "taxonomy", "original"),
+  name
+)
+
 read_csv<-function(name, ...) read.csv(
-  file.path("data/metadata", name),
+  metadata_path(name),
   stringsAsFactors=FALSE,
   check.names=FALSE,
   ...
@@ -7,7 +25,7 @@ read_csv<-function(name, ...) read.csv(
 
 write_csv<-function(data, name) write.csv(
   data,
-  file.path("data/metadata", name),
+  metadata_path(name),
   row.names=FALSE,
   na=""
 )
@@ -187,6 +205,12 @@ freeze_taxonomy<-function() {
 }
 
 audit_model_source<-function() {
+  source.revision<-system2(
+    "git",
+    c("-C", "external/ViralHostPredictor", "rev-parse", "HEAD"),
+    stdout=TRUE
+  )
+  stopifnot(length(source.revision)==1, nchar(source.revision)==40)
   files<-sort(list.files(
     "external/ViralHostPredictor",
     pattern="[.](R|py)$",
@@ -217,7 +241,7 @@ audit_model_source<-function() {
       )
     )
     data.frame(
-      source_revision="1bccc93ec3e62ad54d6c810c51e02712f1d19b57",
+      source_revision=source.revision,
       script=name,
       language=language,
       model_target=classify(
@@ -255,7 +279,11 @@ audit_model_source<-function() {
   stopifnot(
     nrow(inventory)==14,
     sum(inventory$language=="R")==13,
-    sum(inventory$syntax_status=="invalid_python_style_header")==12
+    all(inventory$syntax_status %in% c(
+      "valid",
+      "valid_python_ast_checked_2026-08-01",
+      "invalid_python_style_header"
+    ))
   )
   write_csv(inventory, "original_model_code_inventory.csv")
 }

@@ -16,8 +16,8 @@ from genomic_bias_features import calculate_all_bias_features
 ORIGINAL = Path("data/original/BabayanEtAl_VirusData.csv")
 GENBANK = Path("data/raw/original_genbank_records.gb")
 RECALCULATED = Path("data/processed/original_features_recalculated.csv")
-BY_RECORD = Path("data/metadata/original_feature_replication_by_record.csv")
-SUMMARY = Path("data/metadata/original_feature_replication_summary.csv")
+BY_RECORD = Path("data/metadata/original/original_feature_replication_by_record.csv")
+SUMMARY = Path("data/metadata/original/original_feature_replication_summary.csv")
 SENTINELS = {-9999.0, -10000.0}
 
 

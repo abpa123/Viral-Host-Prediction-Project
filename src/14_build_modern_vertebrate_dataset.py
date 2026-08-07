@@ -20,11 +20,11 @@ from genomic_bias_features import calculate_all_bias_features
 
 
 VMR = Path("data/raw/VMR_MSL41.v1.20260729.xlsx")
-MANIFEST = Path("data/metadata/modern_vertebrate_accession_manifest.csv")
+MANIFEST = Path("data/metadata/modern/modern_vertebrate_accession_manifest.csv")
 GENBANK = Path("data/raw/modern_vertebrate_genbank_records.gb")
 FEATURES = Path("data/processed/modern_vertebrate_features.csv")
-EXCLUSIONS = Path("data/metadata/modern_vertebrate_dataset_exclusions.csv")
-SUMMARY = Path("data/metadata/modern_vertebrate_dataset_summary.csv")
+EXCLUSIONS = Path("data/metadata/modern/modern_vertebrate_dataset_exclusions.csv")
+SUMMARY = Path("data/metadata/modern/modern_vertebrate_dataset_summary.csv")
 EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 ACCESSION_PATTERN = re.compile(
     r"(?<![A-Z0-9_])(?:[A-Z]{1,6}_)?[A-Z]{0,4}\d{5,10}(?:\.\d+)?"

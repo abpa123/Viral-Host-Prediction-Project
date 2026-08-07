@@ -21,7 +21,7 @@ def main() -> None:
     parser.add_argument(
         "--inventory",
         type=Path,
-        default=Path("data/metadata/original_virus_inventory.csv"),
+        default=Path("data/metadata/original/original_virus_inventory.csv"),
     )
     parser.add_argument(
         "--output",
