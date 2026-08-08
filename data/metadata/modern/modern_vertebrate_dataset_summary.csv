@@ -1,8 +1,11 @@
 measure,value
+model_scope,single_stranded_RNA
 selected_species,2807
 selected_accessions,3985
 ncbi_records_returned,3985
-included_species,2598
-included_accessions,3637
-excluded_species,209
+scope_eligible_species,1148
+scope_excluded_species,1659
+included_species,1011
+included_accessions,1634
+excluded_species,1796
 feature_count,4229

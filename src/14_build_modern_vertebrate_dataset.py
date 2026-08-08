@@ -26,6 +26,12 @@ FEATURES = Path("data/processed/modern_vertebrate_features.csv")
 EXCLUSIONS = Path("data/metadata/modern/modern_vertebrate_dataset_exclusions.csv")
 SUMMARY = Path("data/metadata/modern/modern_vertebrate_dataset_summary.csv")
 EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+MODEL_COMPATIBLE_GENOME_TYPES = {
+    "ssRNA(+)",
+    "ssRNA(-)",
+    "ssRNA(+/-)",
+    "ssRNA(-); ssRNA(+/-)",
+}
 ACCESSION_PATTERN = re.compile(
     r"(?<![A-Z0-9_])(?:[A-Z]{1,6}_)?[A-Z]{0,4}\d{5,10}(?:\.\d+)?"
     r"(?![A-Z0-9_])"
@@ -302,6 +308,13 @@ def enrich_manifest_and_generate_features(
     enriched: list[dict[str, object]] = []
     for row in manifest:
         output_row: dict[str, object] = dict(row)
+        if row["genome_type"] not in MODEL_COMPATIBLE_GENOME_TYPES:
+            output_row["validation_status"] = "excluded"
+            output_row["exclusion_reason"] = (
+                f"out_of_babayan_model_scope_genome_type:{row['genome_type']}"
+            )
+            enriched.append(output_row)
+            continue
         accession = row["accession"]
         record = records.get(accession)
         if record is None:
@@ -439,7 +452,10 @@ def enrich_manifest_and_generate_features(
                 "cds_count": sum(int(row["cds_count_used"]) for row in rows),
                 "coding_nt": sum(len(sequence) for sequence in coding_sequences),
                 "retrieval_date": first["retrieval_date"],
-                "selection_reason": first["selection_reason"],
+                "selection_reason": (
+                    f"{first['selection_reason']}; genome type represented in "
+                    "the original Babayan ssRNA training data"
+                ),
                 "reservoir_label": "",
                 "vector_borne_label": "",
                 "vector_label": "",
@@ -458,9 +474,24 @@ def enrich_manifest_and_generate_features(
         exclusions,
     )
     summary_rows = [
+        {"measure": "model_scope", "value": "single_stranded_RNA"},
         {"measure": "selected_species", "value": len(species_rows)},
         {"measure": "selected_accessions", "value": len(manifest)},
         {"measure": "ncbi_records_returned", "value": len(records)},
+        {
+            "measure": "scope_eligible_species",
+            "value": sum(
+                rows[0]["genome_type"] in MODEL_COMPATIBLE_GENOME_TYPES
+                for rows in species_rows.values()
+            ),
+        },
+        {
+            "measure": "scope_excluded_species",
+            "value": sum(
+                rows[0]["genome_type"] not in MODEL_COMPATIBLE_GENOME_TYPES
+                for rows in species_rows.values()
+            ),
+        },
         {"measure": "included_species", "value": included_species},
         {"measure": "included_accessions", "value": included_accessions},
         {"measure": "excluded_species", "value": len(exclusions)},

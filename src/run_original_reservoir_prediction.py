@@ -20,8 +20,8 @@ FEATURE_IMPORTANCE = (
 MODERN_INPUT = PROJECT / "data/processed/modern_vertebrate_features.csv"
 OUTPUT_DIR = PROJECT / "results/original_reservoir_prediction_smoke"
 METADATA = PROJECT / "data/metadata/runs/original_reservoir_prediction_smoke_run.csv"
-MODERN_OUTPUT_DIR = PROJECT / "results/modern_reservoir_prediction_smoke"
-MODERN_METADATA = PROJECT / "data/metadata/runs/modern_reservoir_prediction_smoke_run.csv"
+MODERN_OUTPUT_DIR = PROJECT / "results/modern_reservoir_prediction"
+MODERN_METADATA = PROJECT / "data/metadata/runs/modern_reservoir_prediction_run.csv"
 EXPECTED_SOURCE_SHA256 = (
     "e177863fc99023413bbd7c968baa34a05c5f35a9a5016c6042e64d7c912e8c65"
 )
@@ -31,15 +31,11 @@ EXPECTED_INPUT_SHA256 = (
 EXPECTED_FEATURE_IMPORTANCE_SHA256 = (
     "faae3ee93bd425b09d4f8b41aa22711e1a333f79d41c3685268799947f7156f5"
 )
-EXPECTED_OUTPUTS = {
-    "confusion_matrix": "Reservoir_selGen_CM 1 .csv",
-    "orphan_predictions": "Orphans_1_.csv",
-    "rare_host_predictions": "ST5_RareVirus_1_.csv",
-    "test_predictions": "TestPred_1_.csv",
+SUMMARY_OUTPUTS = {
     "feature_importance": "Reservoir_SelGen50_FI.csv",
     "run_summary": "Reservoir_SelGen50_out.csv",
 }
-MODERN_PREDICTION = "Modern_ReservoirPred_1.csv"
+MODERN_PREDICTION = "modern_ssrna_reservoir_predictions.csv"
 MODERN_ID_COLUMNS = [
     "ictv_id",
     "ictv_species",
@@ -47,8 +43,14 @@ MODERN_ID_COLUMNS = [
     "genus",
     "virus_name",
     "host_source",
+    "genome_type",
     "selected_accessions",
     "retrieval_date",
+]
+MODERN_RESULT_COLUMNS = MODERN_ID_COLUMNS + [
+    "predicted_reservoir",
+    "ensemble_agreement",
+    "ensemble_confidence",
 ]
 
 
@@ -118,6 +120,7 @@ def validate_modern_input() -> int:
         modern_rows = sum(1 for _ in modern_reader)
     if original_header[6:] != modern_header[18:]:
         raise ValueError("Modern and original 4,229-feature schemas differ")
+    genome_type_index = modern_header.index("genome_type")
 
     with FEATURE_IMPORTANCE.open(newline="", encoding="utf-8") as handle:
         importance_rows = list(csv.reader(handle))[1:]
@@ -127,6 +130,13 @@ def validate_modern_input() -> int:
         raise ValueError(f"Modern input is missing selected features: {missing}")
     if modern_rows == 0:
         raise ValueError("Modern feature input contains no records")
+    with MODERN_INPUT.open(newline="", encoding="utf-8") as handle:
+        reader = csv.reader(handle)
+        next(reader)
+        genome_types = {row[genome_type_index] for row in reader}
+    allowed = {"ssRNA(+)", "ssRNA(-)", "ssRNA(+/-)", "ssRNA(-); ssRNA(+/-)"}
+    if not genome_types or not genome_types <= allowed:
+        raise ValueError(f"Modern input contains out-of-scope genome types: {genome_types}")
     return modern_rows
 
 
@@ -135,10 +145,9 @@ def validate_modern_predictions(path: Path, expected_rows: int) -> None:
         reader = csv.DictReader(handle)
         if reader.fieldnames is None:
             raise ValueError("Modern prediction output has no header")
-        required = MODERN_ID_COLUMNS + ["predicted_reservoir"]
-        if reader.fieldnames[: len(required)] != required:
+        if reader.fieldnames[: len(MODERN_RESULT_COLUMNS)] != MODERN_RESULT_COLUMNS:
             raise ValueError("Modern prediction identity or prediction columns changed")
-        probability_columns = reader.fieldnames[len(required):]
+        probability_columns = reader.fieldnames[len(MODERN_RESULT_COLUMNS):]
         if not probability_columns:
             raise ValueError("Modern prediction output has no class probabilities")
         rows = 0
@@ -146,6 +155,10 @@ def validate_modern_predictions(path: Path, expected_rows: int) -> None:
             rows += 1
             if not row["ictv_id"] or not row["predicted_reservoir"]:
                 raise ValueError("Modern prediction output has a missing identity or class")
+            agreement = float(row["ensemble_agreement"])
+            confidence = float(row["ensemble_confidence"])
+            if not 0 <= agreement <= 1 or not 0 <= confidence <= 1:
+                raise ValueError("Modern ensemble metric is outside [0, 1]")
             probabilities = [float(row[column]) for column in probability_columns]
             if any(value < 0 or value > 1 for value in probabilities):
                 raise ValueError("Modern prediction probability is outside [0, 1]")
@@ -159,7 +172,8 @@ def validate_outputs(
     output_dir: Path,
     expected_outputs: dict[str, str],
     modern_rows: int,
-) -> tuple[dict[str, str], str]:
+    nloops: int,
+) -> tuple[dict[str, str], list[float]]:
     dimensions: dict[str, str] = {}
     for label, filename in expected_outputs.items():
         path = output_dir / filename
@@ -170,26 +184,26 @@ def validate_outputs(
             raise ValueError(f"Empty {label} table: {path}")
         dimensions[label] = f"{rows}x{columns}"
 
-    if dimensions["feature_importance"] != "50x2":
+    if dimensions["feature_importance"] != f"50x{nloops + 1}":
         raise ValueError(
             "Unexpected feature-importance dimensions: "
             f"{dimensions['feature_importance']}"
         )
-    if dimensions["run_summary"].split("x", maxsplit=1)[0] != "1":
+    if dimensions["run_summary"].split("x", maxsplit=1)[0] != str(nloops):
         raise ValueError(f"Unexpected run-summary dimensions: {dimensions['run_summary']}")
 
     with (output_dir / expected_outputs["run_summary"]).open(
         newline="", encoding="utf-8"
     ) as handle:
-        row = next(csv.DictReader(handle))
-    accuracy = row.get("accuracy.st3", "")
-    if not accuracy:
-        raise ValueError("The run summary does not contain accuracy.st3")
+        rows = list(csv.DictReader(handle))
+    accuracies = [float(row["accuracy.st3"]) for row in rows]
+    if len(accuracies) != nloops:
+        raise ValueError("The run summary has an unexpected number of accuracies")
     if modern_rows:
         validate_modern_predictions(
             output_dir / expected_outputs["modern_predictions"], modern_rows
         )
-    return dimensions, accuracy
+    return dimensions, accuracies
 
 
 def main() -> None:
@@ -204,12 +218,35 @@ def main() -> None:
         action="store_true",
         help="Retain the authors' per-run intermediate CSV outputs",
     )
+    parser.add_argument(
+        "--loops",
+        type=int,
+        default=1,
+        help="Number of independent original train/test/model loops",
+    )
+    parser.add_argument(
+        "--max-models",
+        type=int,
+        default=3,
+        help="Maximum random-grid GBM models per loop",
+    )
     args = parser.parse_args()
+    if args.loops < 1 or args.max_models < 1:
+        parser.error("--loops and --max-models must both be positive")
     output_dir = MODERN_OUTPUT_DIR if args.modern else OUTPUT_DIR
     metadata_path = MODERN_METADATA if args.modern else METADATA
     adapted = output_dir / "reservoirPredict_selGen_adapted.R"
     log = output_dir / "run.log"
-    expected_outputs = dict(EXPECTED_OUTPUTS)
+    expected_outputs = dict(SUMMARY_OUTPUTS)
+    for loop in range(1, args.loops + 1):
+        expected_outputs.update(
+            {
+                f"confusion_matrix_{loop}": f"Reservoir_selGen_CM {loop} .csv",
+                f"orphan_predictions_{loop}": f"Orphans_{loop}_.csv",
+                f"rare_host_predictions_{loop}": f"ST5_RareVirus_{loop}_.csv",
+                f"test_predictions_{loop}": f"TestPred_{loop}_.csv",
+            }
+        )
     modern_rows = validate_modern_input() if args.modern else 0
     modern_hash = sha256(MODERN_INPUT) if args.modern else ""
     if args.modern:
@@ -247,13 +284,13 @@ def main() -> None:
     adapted_text = replace_once(
         adapted_text,
         "nloops<-550",
-        "nloops<-1 # explicit compatibility smoke test",
+        f"nloops<-{args.loops} # explicit bounded compatibility run",
         "outer-loop count",
     )
     adapted_text = replace_once(
         adapted_text,
         "max_models = 500,",
-        "max_models = 3, # explicit compatibility smoke test",
+        f"max_models = {args.max_models}, # explicit bounded compatibility run",
         "grid-model count",
     )
     if args.modern:
@@ -276,7 +313,7 @@ def main() -> None:
                 "stop(paste(\"Missing modern features:\", "
                 "paste(missing.modern,collapse=\",\")))\n"
                 "modern.ids<-modern[,c(\"ictv_id\",\"ictv_species\",\"family\","
-                "\"genus\",\"virus_name\",\"host_source\","
+                "\"genus\",\"virus_name\",\"host_source\",\"genome_type\","
                 "\"selected_accessions\",\"retrieval_date\")]\n"
                 "modern.features<-modern[,gen.feats]\n"
                 "rm(modern)"
@@ -285,24 +322,55 @@ def main() -> None:
         )
         adapted_text = replace_once(
             adapted_text,
-            "    rar<-as.h2o(f1_rare)",
-            "    rar<-as.h2o(f1_rare)\n    modern.h2o<-as.h2o(modern.features)",
-            "rare-host H2O conversion",
+            "vimps<-matrix(nrow=nfeatures,ncol=nloops)\n\nfor (i in 1:nloops){",
+            (
+                "vimps<-matrix(nrow=nfeatures,ncol=nloops)\n"
+                "modern.h2o<-as.h2o(modern.features)\n"
+                "modern.prob.sum<-NULL\n"
+                "modern.votes<-matrix(NA_character_,nrow=nrow(modern.ids),ncol=nloops)\n\n"
+                "for (i in 1:nloops){"
+            ),
+            "model-loop initialization",
         )
         modern_block = (
             '    write.csv(df2,file=paste("TestPred",i,".csv",sep="_"))\n\n'
-            "    # Predictions for current ICTV species; labels remain model outputs\n"
+            "    # Accumulate current ICTV species probabilities across model loops\n"
             "    modern.pred<-as.data.frame(h2o.predict(best_gbm,modern.h2o))\n"
-            '    names(modern.pred)[1]<-"predicted_reservoir"\n'
-            "    modern.output<-cbind(modern.ids,modern.pred)\n"
-            f"    write.csv(modern.output,file={r_string(output_dir / MODERN_PREDICTION)},"
-            "row.names=F)"
+            "    modern.probs<-as.matrix(modern.pred[,-1,drop=FALSE])\n"
+            "    if (is.null(modern.prob.sum)) modern.prob.sum<-matrix(\n"
+            "        0,nrow=nrow(modern.probs),ncol=ncol(modern.probs),\n"
+            "        dimnames=list(NULL,colnames(modern.probs)))\n"
+            "    modern.prob.sum<-modern.prob.sum+modern.probs\n"
+            "    modern.votes[,i]<-as.character(modern.pred[[1]])"
         )
         adapted_text = replace_once(
             adapted_text,
             '    write.csv(df2,file=paste("TestPred",i,".csv",sep="_"))',
             modern_block,
             "test-prediction output line",
+        )
+        modern_summary = (
+            "}\n\n"
+            "modern.mean<-modern.prob.sum/nloops\n"
+            "modern.predicted<-colnames(modern.mean)[max.col(modern.mean,ties.method=\"first\")]\n"
+            "modern.agreement<-vapply(seq_len(nrow(modern.votes)),function(j) "
+            "max(table(modern.votes[j,]))/nloops,numeric(1))\n"
+            "modern.confidence<-apply(modern.mean,1,max)\n"
+            "modern.output<-cbind(\n"
+            "    modern.ids,\n"
+            "    data.frame(predicted_reservoir=modern.predicted,\n"
+            "        ensemble_agreement=modern.agreement,\n"
+            "        ensemble_confidence=modern.confidence,check.names=FALSE),\n"
+            "    as.data.frame(modern.mean,check.names=FALSE))\n"
+            f"write.csv(modern.output,file={r_string(output_dir / MODERN_PREDICTION)},"
+            "row.names=F)\n\n"
+            "accs<-data.frame(accuracy.st3,pc.accuracy,lr,sr,md,csr)"
+        )
+        adapted_text = replace_once(
+            adapted_text,
+            "}\n\naccs<-data.frame(accuracy.st3,pc.accuracy,lr,sr,md,csr)",
+            modern_summary,
+            "post-loop summary block",
         )
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -323,7 +391,8 @@ def main() -> None:
     started = datetime.now(timezone.utc)
     target = f" and {modern_rows} modern records" if args.modern else ""
     print(
-        f"Running one prediction loop with three grid models{target}; log: {log}",
+        f"Running {args.loops} prediction loops with up to "
+        f"{args.max_models} grid models each{target}; log: {log}",
         flush=True,
     )
     with log.open("w", encoding="utf-8") as log_handle:
@@ -338,12 +407,12 @@ def main() -> None:
 
     status = "failed"
     dimensions: dict[str, str] = {}
-    accuracy = ""
+    accuracies: list[float] = []
     validation_error = ""
     if completed.returncode == 0:
         try:
-            dimensions, accuracy = validate_outputs(
-                output_dir, expected_outputs, modern_rows
+            dimensions, accuracies = validate_outputs(
+                output_dir, expected_outputs, modern_rows, args.loops
             )
             if (
                 sha256(SOURCE) != source_hash
@@ -379,7 +448,8 @@ def main() -> None:
         "modern_input_sha256": modern_hash,
         "adaptations": (
             "output directory and absolute input paths set; outer loops reduced "
-            "from 550 to 1; random grid reduced from 500 to 3 models"
+            f"from 550 to {args.loops}; random grid reduced from 500 to "
+            f"{args.max_models} models"
             + (
                 "; modern feature input and prediction output added"
                 if args.modern
@@ -387,19 +457,21 @@ def main() -> None:
             )
         ),
         "run_mode": (
-            "modern_prediction_smoke_test"
-            if args.modern
+            "modern_ssrna_prediction_ensemble"
+            if args.modern and args.loops > 1
             else "compatibility_smoke_test"
         ),
-        "outer_loops": 1,
-        "max_grid_models": 3,
+        "outer_loops": args.loops,
+        "max_grid_models": args.max_models,
         "modern_input_rows": modern_rows,
         "r_version": r_version,
         "package_versions": package_versions,
         "started_utc": started.isoformat(),
         "finished_utc": finished.isoformat(),
         "elapsed_seconds": round((finished - started).total_seconds(), 3),
-        "accuracy_st3": accuracy,
+        "accuracy_mean": sum(accuracies) / len(accuracies) if accuracies else "",
+        "accuracy_min": min(accuracies) if accuracies else "",
+        "accuracy_max": max(accuracies) if accuracies else "",
         "output_dimensions": ";".join(
             f"{label}={value}" for label, value in dimensions.items()
         ),
@@ -410,7 +482,7 @@ def main() -> None:
     write_metadata(metadata_path, metadata)
 
     if completed.returncode != 0:
-        raise RuntimeError(f"Prediction smoke test failed; inspect {log}")
+        raise RuntimeError(f"Prediction run failed; inspect {log}")
     if status != "completed_and_validated":
         raise RuntimeError(f"Prediction output validation failed: {validation_error}")
     if not args.keep_intermediate:
@@ -420,7 +492,7 @@ def main() -> None:
                 (output_dir / filename).unlink()
     print(
         "Validated prediction output: "
-        f"accuracy={accuracy}; "
+        f"mean_accuracy={sum(accuracies) / len(accuracies):.6f}; "
         + "; ".join(f"{label}={value}" for label, value in dimensions.items())
     )
 
