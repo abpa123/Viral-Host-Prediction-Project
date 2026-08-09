@@ -1,0 +1,8 @@
+stage,newly_confident,cumulative_confident,unresolved_remaining
+exact_accession,27,27,509
+ncbi_taxonomy_species_to_ictv_species,423,450,86
+original_name_to_ictv_virus_name,1,451,85
+refseq_derived_accession_to_ictv_accession,3,454,82
+historical_ictv_species_lineage,2,456,80
+final_current_vmr_exact_review,1,457,79
+final_manual_review,0,457,79

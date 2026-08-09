@@ -1,0 +1,367 @@
+original_row,virus_name,genbank_accession,query_source,query_value,source_type,source_file,matched_field,historical_msl_release,historical_species,historical_ictv_ids,candidate_current_species,candidate_current_ictv_ids,candidate_current_families,evidence_status
+335,Feline picornavirus,NC_016156.1,original_accession,NC_016156,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+335,Feline picornavirus,NC_016156.1,ncbi_species_name,Feline picornavirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+335,Feline picornavirus,NC_016156.1,ncbi_virus_name,Feline picornavirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+335,Feline picornavirus,NC_016156.1,original_virus_name,Feline picornavirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,original_accession,NC_011549,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,refseq_derived_accession,FJ376621,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,ncbi_species_name,Thrush coronavirus HKU12-600,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,ncbi_virus_name,Thrush coronavirus HKU12-600,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,original_virus_name,Thrush coronavirus HKU12,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+89,Calicivirus isolate TCG,NC_006875.1,original_accession,NC_006875,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+89,Calicivirus isolate TCG,NC_006875.1,refseq_derived_accession,AB117797,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+89,Calicivirus isolate TCG,NC_006875.1,ncbi_species_name,Calicivirus isolate TCG,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+89,Calicivirus isolate TCG,NC_006875.1,ncbi_virus_name,Calicivirus isolate TCG,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+89,Calicivirus isolate TCG,NC_006875.1,original_virus_name,Calicivirus isolate TCG,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,original_accession,NC_004542,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,refseq_derived_accession,AB070225,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,ncbi_informal_name,Canine calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,ncbi_species_name,Canine vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,ncbi_virus_name,Canine vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+93,Canine calicivirus,NC_004542.1,original_virus_name,Canine calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+96,Steller sea lion vesivirus,NC_011050.1,original_accession,NC_011050,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+96,Steller sea lion vesivirus,NC_011050.1,refseq_derived_accession,EF195384,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+96,Steller sea lion vesivirus,NC_011050.1,ncbi_species_name,Steller sea lion vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+96,Steller sea lion vesivirus,NC_011050.1,ncbi_virus_name,Steller sea lion vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+96,Steller sea lion vesivirus,NC_011050.1,original_virus_name,Steller sea lion vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+200,Culex flavivirus,NC_008604.2,original_accession,NC_008604,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+200,Culex flavivirus,NC_008604.2,refseq_derived_accession,AB262759,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+200,Culex flavivirus,NC_008604.2,ncbi_species_name,Culex flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+200,Culex flavivirus,NC_008604.2,ncbi_virus_name,Culex flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+200,Culex flavivirus,NC_008604.2,original_virus_name,Culex flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+206,Quang Binh virus,NC_012671.1,original_accession,NC_012671,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+206,Quang Binh virus,NC_012671.1,refseq_derived_accession,FJ644291,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+206,Quang Binh virus,NC_012671.1,ncbi_species_name,Quang Binh virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+206,Quang Binh virus,NC_012671.1,ncbi_virus_name,Quang Binh virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+206,Quang Binh virus,NC_012671.1,original_virus_name,Quang Binh virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,original_accession,NC_016896,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,ncbi_informal_name,Astrovirus wild boar/V1/2011/HUN,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,ncbi_species_name,Astrovirus wild boar/WBAstV-1/2011/HUN,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,ncbi_virus_name,Astrovirus wild boar/WBAstV-1/2011/HUN,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,original_virus_name,Astrovirus wild boar/WBAstV-1/2011/HUN,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+500,Dromedary astrovirus,NC_027711.1,original_accession,NC_027711,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+500,Dromedary astrovirus,NC_027711.1,ncbi_informal_name,Dromedary camel astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+500,Dromedary astrovirus,NC_027711.1,ncbi_species_name,Dromedary astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+500,Dromedary astrovirus,NC_027711.1,ncbi_virus_name,Dromedary astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+500,Dromedary astrovirus,NC_027711.1,original_virus_name,Dromedary astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+523,HMO Astrovirus A,NC_013443.1,original_accession,NC_013443,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+523,HMO Astrovirus A,NC_013443.1,ncbi_informal_name,Human-Mink-Ovine like astrovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+523,HMO Astrovirus A,NC_013443.1,ncbi_species_name,HMO Astrovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+523,HMO Astrovirus A,NC_013443.1,ncbi_virus_name,HMO Astrovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+523,HMO Astrovirus A,NC_013443.1,original_virus_name,HMO Astrovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+536,Porcine astrovirus 5,NC_023636.1,original_accession,NC_023636,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+536,Porcine astrovirus 5,NC_023636.1,ncbi_other_common_name,PoAstV 5,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+536,Porcine astrovirus 5,NC_023636.1,ncbi_species_name,Porcine astrovirus 5,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+536,Porcine astrovirus 5,NC_023636.1,ncbi_virus_name,Porcine astrovirus 5,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+536,Porcine astrovirus 5,NC_023636.1,original_virus_name,Porcine astrovirus 5,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,original_accession,NC_033792,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,ncbi_informal_name,Qinghai Himalayana marmot AstV1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,ncbi_species_name,Qinghai Himalayan marmot astrovirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,ncbi_virus_name,Qinghai Himalayan marmot astrovirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,original_virus_name,Qinghai Himalayan marmot astrovirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,original_accession,NC_033821,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,ncbi_informal_name,Qinghai Himalayana marmot AstV 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,ncbi_species_name,Qinghai Himalayan marmot astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,ncbi_virus_name,Qinghai Himalayan marmot astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,original_virus_name,Qinghai Himalayan marmot astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,original_accession,NC_025676,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,ncbi_informal_name,San Miguel sea lion virus-8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,ncbi_other_common_name,SMSV-8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,ncbi_other_common_name,SMSV8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,ncbi_species_name,San Miguel sea lion virus 8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,ncbi_virus_name,San Miguel sea lion virus 8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+98,San Miguel sea lion virus 8,NC_025676.1,original_virus_name,San Miguel sea lion virus 8,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+203,Mercadeo virus,NC_027819.1,original_accession,NC_027819,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+203,Mercadeo virus,NC_027819.1,ncbi_other_common_name,MECDV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+203,Mercadeo virus,NC_027819.1,ncbi_species_name,Mercadeo virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+203,Mercadeo virus,NC_027819.1,ncbi_virus_name,Mercadeo virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+203,Mercadeo virus,NC_027819.1,original_virus_name,Mercadeo virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+295,Goose paramyxovirus SF02,NC_005036.1,original_accession,NC_005036,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+295,Goose paramyxovirus SF02,NC_005036.1,ncbi_informal_name,Goose paramyxovirus-1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+295,Goose paramyxovirus SF02,NC_005036.1,ncbi_species_name,Goose paramyxovirus SF02,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+295,Goose paramyxovirus SF02,NC_005036.1,ncbi_virus_name,Goose paramyxovirus SF02,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+295,Goose paramyxovirus SF02,NC_005036.1,original_virus_name,Goose paramyxovirus SF02,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+3,Arenavirus H0030026,GQ903697.1,original_accession,GQ903697,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+3,Arenavirus H0030026,GQ903697.1,ncbi_species_name,Arenavirus H0030026,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+3,Arenavirus H0030026,GQ903697.1,ncbi_virus_name,Arenavirus H0030026,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+3,Arenavirus H0030026,GQ903697.1,original_virus_name,Arenavirus H0030026,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+7,Cardamones virus,KC669694.1,original_accession,KC669694,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+7,Cardamones virus,KC669694.1,ncbi_species_name,Cardamones virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+7,Cardamones virus,KC669694.1,ncbi_virus_name,Cardamones virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+7,Cardamones virus,KC669694.1,original_virus_name,Cardamones virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+15,Gbagroube virus,GU830848.1,original_accession,GU830848,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+15,Gbagroube virus,GU830848.1,ncbi_species_name,Gbagroube virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+15,Gbagroube virus,GU830848.1,ncbi_virus_name,Gbagroube virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+15,Gbagroube virus,GU830848.1,original_virus_name,Gbagroube virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+28,Menekre virus,GU830862.1,original_accession,GU830862,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+28,Menekre virus,GU830862.1,ncbi_species_name,Menekre virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+28,Menekre virus,GU830862.1,ncbi_virus_name,Menekre virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+28,Menekre virus,GU830862.1,original_virus_name,Menekre virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+516,Astrovirus MLB2,NC_016155.1,original_accession,NC_016155,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+516,Astrovirus MLB2,NC_016155.1,ncbi_species_name,Astrovirus MLB2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+516,Astrovirus MLB2,NC_016155.1,ncbi_virus_name,Astrovirus MLB2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+516,Astrovirus MLB2,NC_016155.1,original_virus_name,Astrovirus MLB2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+517,Astrovirus MLB3,NC_019028.1,original_accession,NC_019028,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+517,Astrovirus MLB3,NC_019028.1,ncbi_species_name,Astrovirus MLB3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+517,Astrovirus MLB3,NC_019028.1,ncbi_virus_name,Astrovirus MLB3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+517,Astrovirus MLB3,NC_019028.1,original_virus_name,Astrovirus MLB3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+519,Astrovirus VA3,NC_019026.1,original_accession,NC_019026,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+519,Astrovirus VA3,NC_019026.1,ncbi_species_name,Astrovirus VA3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+519,Astrovirus VA3,NC_019026.1,ncbi_virus_name,Astrovirus VA3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+519,Astrovirus VA3,NC_019026.1,original_virus_name,Astrovirus VA3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+520,Astrovirus VA4,NC_019027.1,original_accession,NC_019027,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+520,Astrovirus VA4,NC_019027.1,ncbi_species_name,Astrovirus VA4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+520,Astrovirus VA4,NC_019027.1,ncbi_virus_name,Astrovirus VA4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+520,Astrovirus VA4,NC_019027.1,original_virus_name,Astrovirus VA4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+495,Bovine astrovirus B170/HK,NC_023632.1,original_accession,NC_023632,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+495,Bovine astrovirus B170/HK,NC_023632.1,ncbi_species_name,Bovine astrovirus B170/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+495,Bovine astrovirus B170/HK,NC_023632.1,ncbi_virus_name,Bovine astrovirus B170/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+495,Bovine astrovirus B170/HK,NC_023632.1,original_virus_name,Bovine astrovirus B170/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+496,Bovine astrovirus B18/HK,NC_023631.1,original_accession,NC_023631,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+496,Bovine astrovirus B18/HK,NC_023631.1,ncbi_species_name,Bovine astrovirus B18/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+496,Bovine astrovirus B18/HK,NC_023631.1,ncbi_virus_name,Bovine astrovirus B18/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+496,Bovine astrovirus B18/HK,NC_023631.1,original_virus_name,Bovine astrovirus B18/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+497,Bovine astrovirus B76/HK,NC_023629.1,original_accession,NC_023629,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+497,Bovine astrovirus B76/HK,NC_023629.1,ncbi_species_name,Bovine astrovirus B76/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+497,Bovine astrovirus B76/HK,NC_023629.1,ncbi_virus_name,Bovine astrovirus B76/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+497,Bovine astrovirus B76/HK,NC_023629.1,original_virus_name,Bovine astrovirus B76/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+502,Canine astrovirus,NC_026814.1,original_accession,NC_026814,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+502,Canine astrovirus,NC_026814.1,ncbi_species_name,Canine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+502,Canine astrovirus,NC_026814.1,ncbi_virus_name,Canine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+502,Canine astrovirus,NC_026814.1,original_virus_name,Canine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+503,Feline astrovirus 2,NC_022249.1,original_accession,NC_022249,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+503,Feline astrovirus 2,NC_022249.1,ncbi_species_name,Feline astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+503,Feline astrovirus 2,NC_022249.1,ncbi_virus_name,Feline astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+503,Feline astrovirus 2,NC_022249.1,original_virus_name,Feline astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+510,Goose astrovirus,NC_034567.1,original_accession,NC_034567,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+510,Goose astrovirus,NC_034567.1,ncbi_species_name,Goose astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+510,Goose astrovirus,NC_034567.1,ncbi_virus_name,Goose astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+510,Goose astrovirus,NC_034567.1,original_virus_name,Goose astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+526,Mouse astrovirus M-52/USA/2008,NC_015935.1,original_accession,NC_015935,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+526,Mouse astrovirus M-52/USA/2008,NC_015935.1,ncbi_species_name,Mouse astrovirus M-52/USA/2008,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+526,Mouse astrovirus M-52/USA/2008,NC_015935.1,ncbi_virus_name,Mouse astrovirus M-52/USA/2008,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+526,Mouse astrovirus M-52/USA/2008,NC_015935.1,original_virus_name,Mouse astrovirus M-52/USA/2008,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+527,Murine astrovirus,NC_018702.1,original_accession,NC_018702,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+527,Murine astrovirus,NC_018702.1,ncbi_species_name,Murine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+527,Murine astrovirus,NC_018702.1,ncbi_virus_name,Murine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+527,Murine astrovirus,NC_018702.1,original_virus_name,Murine astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+533,Porcine astrovirus 2,NC_023674.1,original_accession,NC_023674,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+533,Porcine astrovirus 2,NC_023674.1,ncbi_species_name,Porcine astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+533,Porcine astrovirus 2,NC_023674.1,ncbi_virus_name,Porcine astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+533,Porcine astrovirus 2,NC_023674.1,original_virus_name,Porcine astrovirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+88,Bat sapovirus TLC58 HK,NC_017936.1,original_accession,NC_017936,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+88,Bat sapovirus TLC58 HK,NC_017936.1,ncbi_species_name,Bat sapovirus TLC58/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+88,Bat sapovirus TLC58 HK,NC_017936.1,ncbi_virus_name,Bat sapovirus TLC58/HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+88,Bat sapovirus TLC58 HK,NC_017936.1,original_virus_name,Bat sapovirus TLC58 HK,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+105,Goose calicivirus,NC_024078.1,original_accession,NC_024078,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+105,Goose calicivirus,NC_024078.1,ncbi_species_name,Goose calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+105,Goose calicivirus,NC_024078.1,ncbi_virus_name,Goose calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+105,Goose calicivirus,NC_024078.1,original_virus_name,Goose calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+95,Mink calicivirus,NC_019712.1,original_accession,NC_019712,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+95,Mink calicivirus,NC_019712.1,ncbi_species_name,Mink calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+95,Mink calicivirus,NC_019712.1,ncbi_virus_name,Mink calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+95,Mink calicivirus,NC_019712.1,original_virus_name,Mink calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+123,St. Valerien swine virus,AB863586.1,original_accession,AB863586,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+123,St. Valerien swine virus,AB863586.1,ncbi_species_name,St-Valerien swine virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+123,St. Valerien swine virus,AB863586.1,ncbi_virus_name,St-Valerien swine virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+123,St. Valerien swine virus,AB863586.1,original_virus_name,St. Valerien swine virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+99,Vesivirus ferret badger,NC_027122.1,original_accession,NC_027122,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+99,Vesivirus ferret badger,NC_027122.1,ncbi_species_name,Vesivirus ferret badger/JX12/China/2012,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+99,Vesivirus ferret badger,NC_027122.1,ncbi_virus_name,Vesivirus ferret badger/JX12/China/2012,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+99,Vesivirus ferret badger,NC_027122.1,original_virus_name,Vesivirus ferret badger,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+141,Alphacoronavirus 2,HM245926.1,original_accession,HM245926,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+141,Alphacoronavirus 2,HM245926.1,ncbi_species_name,Mink coronavirus strain WD1133,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+141,Alphacoronavirus 2,HM245926.1,ncbi_virus_name,Mink coronavirus strain WD1133,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+141,Alphacoronavirus 2,HM245926.1,original_virus_name,Alphacoronavirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+134,Bat coronavirus BM48-31,NC_014470.1,original_accession,NC_014470,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+134,Bat coronavirus BM48-31,NC_014470.1,ncbi_species_name,Bat coronavirus BM48-31/BGR/2008,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+134,Bat coronavirus BM48-31,NC_014470.1,ncbi_virus_name,Bat coronavirus BM48-31/BGR/2008,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+134,Bat coronavirus BM48-31,NC_014470.1,original_virus_name,Bat coronavirus BM48-31,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+150,Magpie-robin coronavirus HKU18,NC_016993.1,original_accession,NC_016993,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+150,Magpie-robin coronavirus HKU18,NC_016993.1,ncbi_species_name,Magpie-robin coronavirus HKU18,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+150,Magpie-robin coronavirus HKU18,NC_016993.1,ncbi_virus_name,Magpie-robin coronavirus HKU18,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+150,Magpie-robin coronavirus HKU18,NC_016993.1,original_virus_name,Magpie-robin coronavirus HKU18,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+152,Sparrow coronavirus HKU17,NC_016992.1,original_accession,NC_016992,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+152,Sparrow coronavirus HKU17,NC_016992.1,ncbi_species_name,Sparrow coronavirus HKU17,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+152,Sparrow coronavirus HKU17,NC_016992.1,ncbi_virus_name,Sparrow coronavirus HKU17,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+152,Sparrow coronavirus HKU17,NC_016992.1,original_virus_name,Sparrow coronavirus HKU17,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+197,Aedes flavivirus,NC_012932.1,original_accession,NC_012932,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+197,Aedes flavivirus,NC_012932.1,ncbi_species_name,Aedes flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+197,Aedes flavivirus,NC_012932.1,ncbi_virus_name,Aedes flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+197,Aedes flavivirus,NC_012932.1,original_virus_name,Aedes flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+199,Chaoyang virus,NC_017086.1,original_accession,NC_017086,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+199,Chaoyang virus,NC_017086.1,ncbi_species_name,Chaoyang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+199,Chaoyang virus,NC_017086.1,ncbi_virus_name,Chaoyang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+199,Chaoyang virus,NC_017086.1,original_virus_name,Chaoyang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+201,Donggang virus,NC_016997.1,original_accession,NC_016997,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+201,Donggang virus,NC_016997.1,ncbi_species_name,Donggang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+201,Donggang virus,NC_016997.1,ncbi_virus_name,Donggang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+201,Donggang virus,NC_016997.1,original_virus_name,Donggang virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+214,Kama virus,NC_023439.1,original_accession,NC_023439,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+214,Kama virus,NC_023439.1,ncbi_species_name,Kama virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+214,Kama virus,NC_023439.1,ncbi_virus_name,Kama virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+214,Kama virus,NC_023439.1,original_virus_name,Kama virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+202,Kamiti River virus,NC_005064.1,original_accession,NC_005064,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+202,Kamiti River virus,NC_005064.1,ncbi_species_name,Kamiti River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+202,Kamiti River virus,NC_005064.1,ncbi_virus_name,Kamiti River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+202,Kamiti River virus,NC_005064.1,original_virus_name,Kamiti River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+207,Paraiso Escondido virus,NC_027999.1,original_accession,NC_027999,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+207,Paraiso Escondido virus,NC_027999.1,ncbi_species_name,Paraiso Escondido virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+207,Paraiso Escondido virus,NC_027999.1,ncbi_virus_name,Paraiso Escondido virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+207,Paraiso Escondido virus,NC_027999.1,original_virus_name,Paraiso Escondido virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+205,Parramatta River virus,NC_027817.1,original_accession,NC_027817,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+205,Parramatta River virus,NC_027817.1,ncbi_species_name,Parramatta River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+205,Parramatta River virus,NC_027817.1,ncbi_virus_name,Parramatta River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+205,Parramatta River virus,NC_027817.1,original_virus_name,Parramatta River virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+251,Norway rat pegivirus,NC_025679.1,original_accession,NC_025679,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+251,Norway rat pegivirus,NC_025679.1,ncbi_species_name,Norway rat pegivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+251,Norway rat pegivirus,NC_025679.1,ncbi_virus_name,Norway rat pegivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+251,Norway rat pegivirus,NC_025679.1,original_virus_name,Norway rat pegivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+81,Mulberry vein banding virus,NC_026619.1,original_accession,NC_026619,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+81,Mulberry vein banding virus,NC_026619.1,ncbi_species_name,Mulberry vein banding virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+81,Mulberry vein banding virus,NC_026619.1,ncbi_virus_name,Mulberry vein banding virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+81,Mulberry vein banding virus,NC_026619.1,original_virus_name,Mulberry vein banding virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+252,Norway rat pestivirus,NC_025677.1,original_accession,NC_025677,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+252,Norway rat pestivirus,NC_025677.1,ncbi_species_name,Norway rat pestivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+252,Norway rat pestivirus,NC_025677.1,ncbi_virus_name,Norway rat pestivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+252,Norway rat pestivirus,NC_025677.1,original_virus_name,Norway rat pestivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+83,Malsoor virus,KF186496.1,original_accession,KF186496,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+83,Malsoor virus,KF186496.1,ncbi_species_name,Malsoor virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+83,Malsoor virus,KF186496.1,ncbi_virus_name,Malsoor virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+83,Malsoor virus,KF186496.1,original_virus_name,Malsoor virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+339,Avisivirus Pf-CHK1/AsV,NC_028970.1,original_accession,NC_028970,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+339,Avisivirus Pf-CHK1/AsV,NC_028970.1,ncbi_species_name,Avisivirus Pf-CHK1/AsV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+339,Avisivirus Pf-CHK1/AsV,NC_028970.1,ncbi_virus_name,Avisivirus Pf-CHK1/AsV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+339,Avisivirus Pf-CHK1/AsV,NC_028970.1,original_virus_name,Avisivirus Pf-CHK1/AsV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+324,Bat picornavirus 1,NC_015940.1,original_accession,NC_015940,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+324,Bat picornavirus 1,NC_015940.1,ncbi_species_name,Bat picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+324,Bat picornavirus 1,NC_015940.1,ncbi_virus_name,Bat picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+324,Bat picornavirus 1,NC_015940.1,original_virus_name,Bat picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+325,Bat picornavirus 2,NC_015941.1,original_accession,NC_015941,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+325,Bat picornavirus 2,NC_015941.1,ncbi_species_name,Bat picornavirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+325,Bat picornavirus 2,NC_015941.1,ncbi_virus_name,Bat picornavirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+325,Bat picornavirus 2,NC_015941.1,original_virus_name,Bat picornavirus 2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+326,Bat picornavirus 3,NC_015934.1,original_accession,NC_015934,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+326,Bat picornavirus 3,NC_015934.1,ncbi_species_name,Bat picornavirus 3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+326,Bat picornavirus 3,NC_015934.1,ncbi_virus_name,Bat picornavirus 3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+326,Bat picornavirus 3,NC_015934.1,original_virus_name,Bat picornavirus 3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+343,Chicken picornavirus 1,NC_024765.1,original_accession,NC_024765,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+343,Chicken picornavirus 1,NC_024765.1,ncbi_species_name,Chicken picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+343,Chicken picornavirus 1,NC_024765.1,ncbi_virus_name,Chicken picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+343,Chicken picornavirus 1,NC_024765.1,original_virus_name,Chicken picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+346,Chicken picornavirus 4,NC_024768.1,original_accession,NC_024768,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+346,Chicken picornavirus 4,NC_024768.1,ncbi_species_name,Chicken picornavirus 4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+346,Chicken picornavirus 4,NC_024768.1,ncbi_virus_name,Chicken picornavirus 4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+346,Chicken picornavirus 4,NC_024768.1,original_virus_name,Chicken picornavirus 4,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+348,Chicken proventriculitis virus,KJ690629.1,original_accession,KJ690629,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+348,Chicken proventriculitis virus,KJ690629.1,ncbi_species_name,Chicken proventriculitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+348,Chicken proventriculitis virus,KJ690629.1,ncbi_virus_name,Chicken proventriculitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+348,Chicken proventriculitis virus,KJ690629.1,original_virus_name,Chicken proventriculitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+353,Gallivirus Pf-CHK1/GV,NC_028964.1,original_accession,NC_028964,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+353,Gallivirus Pf-CHK1/GV,NC_028964.1,ncbi_species_name,Gallivirus Pf-CHK1/GV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+353,Gallivirus Pf-CHK1/GV,NC_028964.1,ncbi_virus_name,Gallivirus Pf-CHK1/GV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+353,Gallivirus Pf-CHK1/GV,NC_028964.1,original_virus_name,Gallivirus Pf-CHK1/GV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+327,Ia io picornavirus 1,JQ814852.1,original_accession,JQ814852,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+327,Ia io picornavirus 1,JQ814852.1,ncbi_species_name,Ia io picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+327,Ia io picornavirus 1,JQ814852.1,ncbi_virus_name,Ia io picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+327,Ia io picornavirus 1,JQ814852.1,original_virus_name,Ia io picornavirus 1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+521,Bastrovirus 7,NC_035758.1,original_accession,NC_035758,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+521,Bastrovirus 7,NC_035758.1,ncbi_species_name,Bastrovirus BAS-1,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+521,Bastrovirus 7,NC_035758.1,ncbi_virus_name,Bastrovirus 7,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+521,Bastrovirus 7,NC_035758.1,original_virus_name,Bastrovirus 7,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+525,Bastrovirus BAS-3,NC_032484.1,original_accession,NC_032484,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+525,Bastrovirus BAS-3,NC_032484.1,ncbi_species_name,Bastrovirus BAS-3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+525,Bastrovirus BAS-3,NC_032484.1,ncbi_virus_name,Bastrovirus/VietNam/Rat/16715_10,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+525,Bastrovirus BAS-3,NC_032484.1,original_virus_name,Bastrovirus BAS-3,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+522,Burkina Faso astrovirus,NC_024472.1,original_accession,NC_024472,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+522,Burkina Faso astrovirus,NC_024472.1,ncbi_species_name,Burkina Faso astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+522,Burkina Faso astrovirus,NC_024472.1,ncbi_virus_name,Human astrovirus BF34,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+522,Burkina Faso astrovirus,NC_024472.1,original_virus_name,Burkina Faso astrovirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+122,Calicivirus pig AB90,NC_012699.1,original_accession,NC_012699,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+122,Calicivirus pig AB90,NC_012699.1,ncbi_species_name,St-Valerien swine virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+122,Calicivirus pig AB90,NC_012699.1,ncbi_virus_name,Calicivirus pig/AB90/CAN,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+122,Calicivirus pig AB90,NC_012699.1,original_virus_name,Calicivirus pig AB90,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+204,Mosquito flavivirus,NC_021069.1,original_accession,NC_021069,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+204,Mosquito flavivirus,NC_021069.1,ncbi_species_name,Quang Binh virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+204,Mosquito flavivirus,NC_021069.1,ncbi_virus_name,Mosquito flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+204,Mosquito flavivirus,NC_021069.1,original_virus_name,Mosquito flavivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,original_accession,NC_011704,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,refseq_derived_accession,EU871528,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,ncbi_informal_name,Enteric rabbit calicivirus MIC-07,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,ncbi_informal_name,Rabbit Calicivirus-Australia 1' (RCV-A1) Isolate MIC-07,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,ncbi_species_name,Rabbit calicivirus Australia 1 MIC-07,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,ncbi_virus_name,Rabbit calicivirus Australia 1 MIC-07,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+109,Rabbit calicivirus,NC_011704.1,original_virus_name,Rabbit calicivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+108,Rabbit vesivirus,NC_008580.1,original_accession,NC_008580,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+108,Rabbit vesivirus,NC_008580.1,refseq_derived_accession,AJ866991,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+108,Rabbit vesivirus,NC_008580.1,ncbi_species_name,Rabbit vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+108,Rabbit vesivirus,NC_008580.1,ncbi_virus_name,Rabbit vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+108,Rabbit vesivirus,NC_008580.1,original_virus_name,Rabbit vesivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+511,Rabbit astrovirus TN/2208/2010,NC_025346.1,original_accession,NC_025346,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+511,Rabbit astrovirus TN/2208/2010,NC_025346.1,ncbi_species_name,Rabbit astrovirus TN/2208/2010,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+511,Rabbit astrovirus TN/2208/2010,NC_025346.1,ncbi_virus_name,Rabbit astrovirus TN/2208/2010,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+511,Rabbit astrovirus TN/2208/2010,NC_025346.1,original_virus_name,Rabbit astrovirus TN/2208/2010,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+148,Rabbit coronavirus HKU14,NC_017083.1,original_accession,NC_017083,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+148,Rabbit coronavirus HKU14,NC_017083.1,ncbi_species_name,Rabbit coronavirus HKU14,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+148,Rabbit coronavirus HKU14,NC_017083.1,ncbi_virus_name,Rabbit coronavirus HKU14,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+148,Rabbit coronavirus HKU14,NC_017083.1,original_virus_name,Rabbit coronavirus HKU14,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+367,Tupaia hepatovirus A,NC_028981.1,original_accession,NC_028981,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+367,Tupaia hepatovirus A,NC_028981.1,ncbi_species_name,Tupaia hepatovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+367,Tupaia hepatovirus A,NC_028981.1,ncbi_virus_name,Tupaia hepatovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+367,Tupaia hepatovirus A,NC_028981.1,original_virus_name,Tupaia hepatovirus A,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+229,Equine hepacivirus JPN3/JAPAN/2013,NC_024889.1,original_accession,NC_024889,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+229,Equine hepacivirus JPN3/JAPAN/2013,NC_024889.1,ncbi_species_name,Equine hepacivirus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,Orthohepacivirus equi,ICTV20165283,Hepaciviridae,unique_family_consistent
+229,Equine hepacivirus JPN3/JAPAN/2013,NC_024889.1,ncbi_virus_name,Equine hepacivirus JPN3/JAPAN/2013,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+229,Equine hepacivirus JPN3/JAPAN/2013,NC_024889.1,original_virus_name,Equine hepacivirus JPN3/JAPAN/2013,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+220,Spondweni virus,NC_029055.1,original_accession,NC_029055,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+220,Spondweni virus,NC_029055.1,ncbi_species_name,Spondweni virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+220,Spondweni virus,NC_029055.1,ncbi_virus_name,Spondweni virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+220,Spondweni virus,NC_029055.1,original_virus_name,Spondweni virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+227,Spanish goat encephalitis virus,NC_027709.1,original_accession,NC_027709,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_species_name,Spanish goat encephalitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_virus_name,Spanish goat encephalitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+227,Spanish goat encephalitis virus,NC_027709.1,original_virus_name,Spanish goat encephalitis virus,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+513,Astrovirus Er/SZAL6/HUN/2011,NC_027426.1,original_accession,NC_027426,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+513,Astrovirus Er/SZAL6/HUN/2011,NC_027426.1,ncbi_species_name,Astrovirus Er/SZAL6/HUN/2011,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+513,Astrovirus Er/SZAL6/HUN/2011,NC_027426.1,ncbi_virus_name,Astrovirus Er/SZAL6/HUN/2011,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+513,Astrovirus Er/SZAL6/HUN/2011,NC_027426.1,original_virus_name,Astrovirus Er/SZAL6/HUN/2011,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+512,Bastrovirus-like_virus/VietNam/Bat/17819_21,NC_032426.1,original_accession,NC_032426,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+512,Bastrovirus-like_virus/VietNam/Bat/17819_21,NC_032426.1,ncbi_species_name,Bastrovirus-like_virus/VietNam/Bat/17819_21,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+512,Bastrovirus-like_virus/VietNam/Bat/17819_21,NC_032426.1,ncbi_virus_name,Bastrovirus-like_virus/VietNam/Bat/17819_21,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+512,Bastrovirus-like_virus/VietNam/Bat/17819_21,NC_032426.1,original_virus_name,Bastrovirus-like_virus/VietNam/Bat/17819_21,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+530,Bastrovirus/VietNam/Porcine/17489_85,NC_032423.1,original_accession,NC_032423,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+530,Bastrovirus/VietNam/Porcine/17489_85,NC_032423.1,ncbi_species_name,Bastrovirus/VietNam/Porcine/17489_85,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+530,Bastrovirus/VietNam/Porcine/17489_85,NC_032423.1,ncbi_virus_name,Bastrovirus/VietNam/Porcine/17489_85,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+530,Bastrovirus/VietNam/Porcine/17489_85,NC_032423.1,original_virus_name,Bastrovirus/VietNam/Porcine/17489_85,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+514,Bastrovirus BAS-2,NC_035471.1,original_accession,NC_035471,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+514,Bastrovirus BAS-2,NC_035471.1,ncbi_species_name,Bastrovirus BAS-2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+514,Bastrovirus BAS-2,NC_035471.1,ncbi_virus_name,Bastrovirus/VietNam/Bat/16715_78,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+514,Bastrovirus BAS-2,NC_035471.1,original_virus_name,Bastrovirus BAS-2,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+378,Lyssavirus Ozernoe,NC_025408.1,original_accession,NC_025408,current_vmr,VMR_MSL41.v1.20260729.xlsx,Virus GENBANK accession,,,,,,,no_match
+378,Lyssavirus Ozernoe,NC_025408.1,ncbi_species_name,Lyssavirus Ozernoe,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+378,Lyssavirus Ozernoe,NC_025408.1,ncbi_virus_name,Lyssavirus Ozernoe,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+378,Lyssavirus Ozernoe,NC_025408.1,original_virus_name,Lyssavirus Ozernoe,current_vmr,VMR_MSL41.v1.20260729.xlsx,Species or Virus name(s),,,,,,,no_match
+155,Thrush coronavirus HKU12,NC_011549.1,refseq_derived_accession,FJ376621,historical_vmr,VMR_07-200718_MSL32.xlsx,Virus GENBANK accession,32,Thrush coronavirus HKU12,20115672,,,,no_current_descendant
+155,Thrush coronavirus HKU12,NC_011549.1,original_virus_name,Thrush coronavirus HKU12,historical_vmr,VMR_07-200718_MSL32.xlsx,Species,32,Thrush coronavirus HKU12,20115672,,,,no_current_descendant
+155,Thrush coronavirus HKU12,NC_011549.1,original_virus_name,Thrush coronavirus HKU12,historical_vmr,VMR_07-200718_MSL32.xlsx,Virus name(s),32,Thrush coronavirus HKU12,20115672,,,,no_current_descendant
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_07-200718_MSL32.xlsx,Virus  name abbreviation(s),32,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_08-201218_MSL33.xlsx,Virus name abbreviation (s),33,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_09-220319_MSL34.xlsx,Virus name abbreviation(s),34,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_10-190519_MSL34.xlsx,Virus name abbreviation(s),34,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_11-010619_MSL34.xlsx,Virus name abbreviation(s),34,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_12-160919.2_MSL34.xlsx,Virus name abbreviation(s),34,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_13-271119_MSL34.xlsx,Virus name abbreviation(s),34,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_14-010520_MSL35.xlsx,Virus name abbreviation(s),35,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_15-010820_MSL35.xlsx,Virus name abbreviation(s),35,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_16-180521_MSL36.xlsx,Virus name abbreviation(s),36,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_17-200721_MSL36.xlsx,Virus name abbreviation(s),36,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_18-191021_MSL36.xlsx,Virus name abbreviation(s),36,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_19-250422_MSL37.xlsx,Virus name abbreviation(s),37,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_20-190822_MSL37.1.xlsx,Virus name abbreviation(s),37,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_20-190822_MSL37.2.xlsx,Virus name abbreviation(s),37,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_20-190822_MSL37.3.xlsx,Virus name abbreviation(s),37,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_21-221122_MSL37.xlsx,Virus name abbreviation(s),37,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_MSL38_v1.xlsx,Virus name abbreviation(s),38,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_MSL38_v2.xlsx,Virus name abbreviation(s),38,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
+227,Spanish goat encephalitis virus,NC_027709.1,ncbi_other_common_name,SGEV,historical_vmr,VMR_MSL38_v3.xlsx,Virus name abbreviation(s),38,Schistocerca gregaria entomopoxvirus,19911372,,,,family_conflict
