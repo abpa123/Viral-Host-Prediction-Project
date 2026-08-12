@@ -87,7 +87,7 @@ def runtime_versions() -> tuple[str, str]:
     )
     expression = (
         'packages <- c("h2o","plyr","dplyr","reshape2","matrixStats"); '
-        'cat(paste(packages, vapply(packages, function(x) '
+        "cat(paste(packages, vapply(packages, function(x) "
         'as.character(packageVersion(x)), character(1)), sep="=", collapse=";"))'
     )
     packages = subprocess.run(
@@ -136,7 +136,9 @@ def validate_modern_input() -> int:
         genome_types = {row[genome_type_index] for row in reader}
     allowed = {"ssRNA(+)", "ssRNA(-)", "ssRNA(+/-)", "ssRNA(-); ssRNA(+/-)"}
     if not genome_types or not genome_types <= allowed:
-        raise ValueError(f"Modern input contains out-of-scope genome types: {genome_types}")
+        raise ValueError(
+            f"Modern input contains out-of-scope genome types: {genome_types}"
+        )
     return modern_rows
 
 
@@ -147,14 +149,16 @@ def validate_modern_predictions(path: Path, expected_rows: int) -> None:
             raise ValueError("Modern prediction output has no header")
         if reader.fieldnames[: len(MODERN_RESULT_COLUMNS)] != MODERN_RESULT_COLUMNS:
             raise ValueError("Modern prediction identity or prediction columns changed")
-        probability_columns = reader.fieldnames[len(MODERN_RESULT_COLUMNS):]
+        probability_columns = reader.fieldnames[len(MODERN_RESULT_COLUMNS) :]
         if not probability_columns:
             raise ValueError("Modern prediction output has no class probabilities")
         rows = 0
         for row in reader:
             rows += 1
             if not row["ictv_id"] or not row["predicted_reservoir"]:
-                raise ValueError("Modern prediction output has a missing identity or class")
+                raise ValueError(
+                    "Modern prediction output has a missing identity or class"
+                )
             agreement = float(row["ensemble_agreement"])
             confidence = float(row["ensemble_confidence"])
             if not 0 <= agreement <= 1 or not 0 <= confidence <= 1:
@@ -190,7 +194,9 @@ def validate_outputs(
             f"{dimensions['feature_importance']}"
         )
     if dimensions["run_summary"].split("x", maxsplit=1)[0] != str(nloops):
-        raise ValueError(f"Unexpected run-summary dimensions: {dimensions['run_summary']}")
+        raise ValueError(
+            f"Unexpected run-summary dimensions: {dimensions['run_summary']}"
+        )
 
     with (output_dir / expected_outputs["run_summary"]).open(
         newline="", encoding="utf-8"
@@ -310,11 +316,11 @@ def main() -> None:
                 "gen.feats<-as.character(fis$X[f])\n"
                 "missing.modern<-setdiff(gen.feats,names(modern))\n"
                 "if (length(missing.modern)>0) "
-                "stop(paste(\"Missing modern features:\", "
-                "paste(missing.modern,collapse=\",\")))\n"
-                "modern.ids<-modern[,c(\"ictv_id\",\"ictv_species\",\"family\","
-                "\"genus\",\"virus_name\",\"host_source\",\"genome_type\","
-                "\"selected_accessions\",\"retrieval_date\")]\n"
+                'stop(paste("Missing modern features:", '
+                'paste(missing.modern,collapse=",")))\n'
+                'modern.ids<-modern[,c("ictv_id","ictv_species","family",'
+                '"genus","virus_name","host_source","genome_type",'
+                '"selected_accessions","retrieval_date")]\n'
                 "modern.features<-modern[,gen.feats]\n"
                 "rm(modern)"
             ),
@@ -352,7 +358,7 @@ def main() -> None:
         modern_summary = (
             "}\n\n"
             "modern.mean<-modern.prob.sum/nloops\n"
-            "modern.predicted<-colnames(modern.mean)[max.col(modern.mean,ties.method=\"first\")]\n"
+            'modern.predicted<-colnames(modern.mean)[max.col(modern.mean,ties.method="first")]\n'
             "modern.agreement<-vapply(seq_len(nrow(modern.votes)),function(j) "
             "max(table(modern.votes[j,]))/nloops,numeric(1))\n"
             "modern.confidence<-apply(modern.mean,1,max)\n"
@@ -433,9 +439,8 @@ def main() -> None:
     null_model_status = (
         "upstream_response_column_warning"
         if log.exists()
-        and "Unknown or uninitialised column: `response`." in log.read_text(
-            encoding="utf-8"
-        )
+        and "Unknown or uninitialised column: `response`."
+        in log.read_text(encoding="utf-8")
         else "no_warning_detected"
     )
     metadata = {

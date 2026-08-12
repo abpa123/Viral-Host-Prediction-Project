@@ -202,11 +202,15 @@ def main() -> None:
                     if differences
                     else float("nan")
                 ),
-                "mean_absolute_error": mean(differences) if differences else float("nan"),
+                "mean_absolute_error": (
+                    mean(differences) if differences else float("nan")
+                ),
                 "median_absolute_error": (
                     median(differences) if differences else float("nan")
                 ),
-                "maximum_absolute_error": max(differences) if differences else float("nan"),
+                "maximum_absolute_error": (
+                    max(differences) if differences else float("nan")
+                ),
                 "pearson_correlation": correlation(
                     stats["original_values"],
                     stats["recalculated_values"],

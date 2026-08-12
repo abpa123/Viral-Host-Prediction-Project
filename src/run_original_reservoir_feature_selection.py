@@ -17,9 +17,7 @@ OUTPUT_DIR = PROJECT / "results/original_reservoir_feature_selection"
 ADAPTED = OUTPUT_DIR / "reservoir_featureSelection_adapted.R"
 LOG = OUTPUT_DIR / "run.log"
 RESULT = OUTPUT_DIR / "featureImportance_reservoir.csv"
-METADATA = (
-    PROJECT / "data/metadata/runs/original_reservoir_feature_selection_run.csv"
-)
+METADATA = PROJECT / "data/metadata/runs/original_reservoir_feature_selection_run.csv"
 EXPECTED_SOURCE_SHA256 = (
     "2041b72cb5c5358e98eaad671752d937a4e699e2b5e8fed1855f6d7f85207bee"
 )
@@ -58,7 +56,7 @@ def runtime_versions() -> tuple[str, str]:
     version_text = (r_version.stdout or r_version.stderr).strip()
     expression = (
         'packages <- c("h2o","plyr","dplyr","reshape2","matrixStats"); '
-        'cat(paste(packages, vapply(packages, function(x) '
+        "cat(paste(packages, vapply(packages, function(x) "
         'as.character(packageVersion(x)), character(1)), sep="=", collapse=";"))'
     )
     packages = subprocess.run(

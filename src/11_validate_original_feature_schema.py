@@ -24,8 +24,10 @@ assert len(dinucleotides) == 48
 assert len(codon_pairs) == 4096
 assert len(biases) == 85
 assert len(set(header)) == len(header)
-assert all(re.fullmatch(r"[ACGT]{3}\.[A-Z]\.\.[ACGT]{3}\.[A-Z]\.", name)
-           for name in codon_pairs)
+assert all(
+    re.fullmatch(r"[ACGT]{3}\.[A-Z]\.\.[ACGT]{3}\.[A-Z]\.", name)
+    for name in codon_pairs
+)
 assert sum(name.endswith(".Bias") for name in biases) == 85
 
 print("Original feature schema validated")

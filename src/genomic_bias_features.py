@@ -14,18 +14,18 @@ ORIGINAL_AMINO_ACID_ORDER = "LPHQRIMTNKSVADEGFYCWX"
 ORIGINAL_DINUCLEOTIDE_ORDER = (
     "CG",
     "TA",
-    *("".join(pair) for pair in product(DNA_BASES, repeat=2)
-      if "".join(pair) not in {"CG", "TA"}),
+    *(
+        "".join(pair)
+        for pair in product(DNA_BASES, repeat=2)
+        if "".join(pair) not in {"CG", "TA"}
+    ),
 )
 
 # NCBI standard genetic code in T/C/A/G codon order. Stops are represented by
 # X because that is the convention used in the original feature names.
 _GENETIC_CODE_ORDER = "TCAG"
 _GENETIC_CODE_AA = (
-    "FFLLSSSSYYXXCCXW"
-    "LLLLPPPPHHQQRRRR"
-    "IIIMTTTTNNKKSSRR"
-    "VVVVAAAADDEEGGGG"
+    "FFLLSSSSYYXXCCXW" "LLLLPPPPHHQQRRRR" "IIIMTTTTNNKKSSRR" "VVVVAAAADDEEGGGG"
 )
 CODON_TO_AMINO_ACID = dict(
     zip(
@@ -51,8 +51,10 @@ def _calculate_pair_biases(pairs: list[str]) -> dict[str, float]:
             pair = first + second
             observed = pair_counts[pair] / pair_total
             expected = (
-                nucleotide_counts[first] / nucleotide_total
-                * nucleotide_counts[second] / nucleotide_total
+                nucleotide_counts[first]
+                / nucleotide_total
+                * nucleotide_counts[second]
+                / nucleotide_total
             )
             biases[pair] = observed / expected if expected else float("nan")
     return biases
@@ -71,8 +73,7 @@ def calculate_dinucleotide_biases(coding_sequences: Iterable[str]) -> dict[str, 
 
     for sequence in sequences:
         dinucleotide_counts.update(
-            sequence[index:index + 2]
-            for index in range(len(sequence) - 1)
+            sequence[index : index + 2] for index in range(len(sequence) - 1)
         )
 
     nucleotide_total = sum(len(sequence) for sequence in sequences)
@@ -87,8 +88,10 @@ def calculate_dinucleotide_biases(coding_sequences: Iterable[str]) -> dict[str, 
             pair = first + second
             observed = dinucleotide_counts[pair] / dinucleotide_total
             expected = (
-                nucleotide_counts[first] / nucleotide_total
-                * nucleotide_counts[second] / nucleotide_total
+                nucleotide_counts[first]
+                / nucleotide_total
+                * nucleotide_counts[second]
+                / nucleotide_total
             )
             biases[pair] = observed / expected if expected else float("nan")
 
@@ -111,8 +114,8 @@ def calculate_codon_position_dinucleotide_biases(
         sequence = raw_sequence.upper().replace("U", "T")
         nucleotide_counts.update(sequence)
         nucleotide_total += len(sequence)
-        sequence = sequence[:len(sequence) - len(sequence) % 3]
-        codons = [sequence[index:index + 3] for index in range(0, len(sequence), 3)]
+        sequence = sequence[: len(sequence) - len(sequence) % 3]
+        codons = [sequence[index : index + 3] for index in range(0, len(sequence), 3)]
 
         for codon in codons:
             nonbridge_pairs.extend((codon[:2], codon[1:]))
@@ -128,8 +131,10 @@ def calculate_codon_position_dinucleotide_biases(
             pair = first + second
             observed = nonbridge_counts[pair] / nonbridge_total
             expected = (
-                nucleotide_counts[first] / nucleotide_total
-                * nucleotide_counts[second] / nucleotide_total
+                nucleotide_counts[first]
+                / nucleotide_total
+                * nucleotide_counts[second]
+                / nucleotide_total
             )
             nonbridge_biases[pair] = observed / expected if expected else float("nan")
 
@@ -145,9 +150,9 @@ def calculate_codon_and_amino_acid_biases(
 
     for raw_sequence in coding_sequences:
         sequence = raw_sequence.upper().replace("U", "T")
-        sequence = sequence[:len(sequence) - len(sequence) % 3]
+        sequence = sequence[: len(sequence) - len(sequence) % 3]
         for index in range(0, len(sequence), 3):
-            codon = sequence[index:index + 3]
+            codon = sequence[index : index + 3]
             amino_acid = CODON_TO_AMINO_ACID.get(codon)
             if amino_acid is None:
                 continue
@@ -162,9 +167,7 @@ def calculate_codon_and_amino_acid_biases(
     for codon, amino_acid in CODON_TO_AMINO_ACID.items():
         synonymous_total = amino_acid_counts[amino_acid]
         codon_biases[codon] = (
-            codon_counts[codon] / synonymous_total
-            if synonymous_total
-            else float("nan")
+            codon_counts[codon] / synonymous_total if synonymous_total else float("nan")
         )
 
     amino_acid_biases = {
@@ -183,8 +186,8 @@ def count_codon_and_amino_acid_pairs(
 
     for raw_sequence in coding_sequences:
         sequence = raw_sequence.upper().replace("U", "T")
-        sequence = sequence[:len(sequence) - len(sequence) % 3]
-        codons = [sequence[index:index + 3] for index in range(0, len(sequence), 3)]
+        sequence = sequence[: len(sequence) - len(sequence) % 3]
+        codons = [sequence[index : index + 3] for index in range(0, len(sequence), 3)]
 
         for first, second in zip(codons, codons[1:]):
             first_amino_acid = CODON_TO_AMINO_ACID.get(first)
@@ -210,9 +213,9 @@ def calculate_observed_codon_pair_scores(
 
     for raw_sequence in sequences:
         sequence = raw_sequence.upper().replace("U", "T")
-        sequence = sequence[:len(sequence) - len(sequence) % 3]
+        sequence = sequence[: len(sequence) - len(sequence) % 3]
         for index in range(0, len(sequence), 3):
-            codon = sequence[index:index + 3]
+            codon = sequence[index : index + 3]
             amino_acid = CODON_TO_AMINO_ACID.get(codon)
             if amino_acid is None:
                 continue
@@ -237,7 +240,9 @@ def calculate_observed_codon_pair_scores(
     return scores
 
 
-def calculate_non_pair_bias_features(coding_sequences: Iterable[str]) -> dict[str, float]:
+def calculate_non_pair_bias_features(
+    coding_sequences: Iterable[str],
+) -> dict[str, float]:
     """Return the implemented 133 features in original CSV name/order."""
     sequences = list(coding_sequences)
     all_positions = calculate_dinucleotide_biases(sequences)
@@ -273,10 +278,12 @@ def calculate_codon_pair_scores(
 
     for raw_sequence in coding_sequences:
         sequence = raw_sequence.upper().replace("U", "T")
-        sequence = sequence[:len(sequence) - len(sequence) % 3]
-        codons = [sequence[index:index + 3] for index in range(0, len(sequence), 3)]
+        sequence = sequence[: len(sequence) - len(sequence) % 3]
+        codons = [sequence[index : index + 3] for index in range(0, len(sequence), 3)]
 
-        valid_codons = [codon if codon in CODON_TO_AMINO_ACID else None for codon in codons]
+        valid_codons = [
+            codon if codon in CODON_TO_AMINO_ACID else None for codon in codons
+        ]
         for codon in valid_codons:
             if codon is not None:
                 codon_counts[codon] += 1
@@ -338,10 +345,7 @@ def calculate_codon_pair_bias_features(
     ):
         first_amino_acid = CODON_TO_AMINO_ACID[first]
         second_amino_acid = CODON_TO_AMINO_ACID[second]
-        name = (
-            f"{first}.{first_amino_acid}."
-            f".{second}.{second_amino_acid}."
-        )
+        name = f"{first}.{first_amino_acid}." f".{second}.{second_amino_acid}."
         features[name] = scores[(first, second)]
 
     return features
@@ -355,7 +359,5 @@ def calculate_all_bias_features(coding_sequences: Iterable[str]) -> dict[str, fl
     non_pair_items = list(non_pair_features.items())
 
     return dict(
-        non_pair_items[:48]
-        + list(codon_pair_features.items())
-        + non_pair_items[48:]
+        non_pair_items[:48] + list(codon_pair_features.items()) + non_pair_items[48:]
     )

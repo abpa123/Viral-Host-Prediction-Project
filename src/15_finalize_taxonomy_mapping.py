@@ -33,7 +33,9 @@ OUTPUTS = {
 ICTV_NODES = ICTV_DATABASE / "data/taxonomy_node_export.utf8.txt"
 ICTV_LINKS = ICTV_DATABASE / "data/taxonomy_node_merge_split.utf8.txt"
 
-ACCESSION_RE = re.compile(r"(?<![A-Z0-9_])(?:[A-Z]{1,4}_?[0-9]{5,9})(?:\.[0-9]+)?(?![A-Z0-9_])")
+ACCESSION_RE = re.compile(
+    r"(?<![A-Z0-9_])(?:[A-Z]{1,4}_?[0-9]{5,9})(?:\.[0-9]+)?(?![A-Z0-9_])"
+)
 MSL_RE = re.compile(r"MSL(\d+)", re.I)
 TAXONOMY_COLUMNS = "Realm Subrealm Kingdom Subkingdom Phylum Subphylum Class Subclass Order Suborder Family Subfamily Genus Subgenus Species ICTV_ID".split()
 FINAL_FIELDS = """original_row virus_name genbank_accession viral_group reservoir original_model_role
@@ -54,7 +56,8 @@ def text(value):
 
 def normalized(value):
     value = "".join(
-        char for char in unicodedata.normalize("NFKD", text(value))
+        char
+        for char in unicodedata.normalize("NFKD", text(value))
         if not unicodedata.combining(char)
     ).lower()
     value = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", value).replace("&", " and ")
@@ -66,11 +69,18 @@ def accession(value):
 
 
 def accessions(value):
-    return sorted({accession(match.group()) for match in ACCESSION_RE.finditer(text(value).upper())})
+    return sorted(
+        {
+            accession(match.group())
+            for match in ACCESSION_RE.finditer(text(value).upper())
+        }
+    )
 
 
 def names(value):
-    return [part.strip() for part in re.split(r"\s*;\s*|\r?\n", text(value)) if part.strip()]
+    return [
+        part.strip() for part in re.split(r"\s*;\s*|\r?\n", text(value)) if part.strip()
+    ]
 
 
 def joined(values):
@@ -100,7 +110,11 @@ def worksheet_rows(path, sheet=None):
         workbook.close()
         return []
     rows = [
-        {header[i]: text(value) for i, value in enumerate(row) if i < len(header) and header[i]}
+        {
+            header[i]: text(value)
+            for i, value in enumerate(row)
+            if i < len(header) and header[i]
+        }
         for row in values
     ]
     workbook.close()
@@ -110,7 +124,14 @@ def worksheet_rows(path, sheet=None):
 def fill_species_groups(rows):
     if not rows:
         return
-    sort_field = next((field for field in ("Species Sort", "Species sort", "Sort") if field in rows[0]), None)
+    sort_field = next(
+        (
+            field
+            for field in ("Species Sort", "Species sort", "Sort")
+            if field in rows[0]
+        ),
+        None,
+    )
     if not sort_field:
         return
     groups = defaultdict(list)
@@ -119,7 +140,9 @@ def fill_species_groups(rows):
             groups[text(row[sort_field])].append(row)
     for group in groups.values():
         for field in TAXONOMY_COLUMNS:
-            value = next((text(row.get(field)) for row in group if text(row.get(field))), "")
+            value = next(
+                (text(row.get(field)) for row in group if text(row.get(field))), ""
+            )
             if value:
                 for row in group:
                     row[field] = text(row.get(field)) or value
@@ -130,14 +153,22 @@ def build_current_vmr(path):
     if not rows:
         raise ValueError("Current VMR is empty")
     fill_species_groups(rows)
-    species, by_accession, by_species, by_virus = {}, defaultdict(set), defaultdict(set), defaultdict(set)
+    species, by_accession, by_species, by_virus = (
+        {},
+        defaultdict(set),
+        defaultdict(set),
+        defaultdict(set),
+    )
     for row in rows:
         ictv_id, species_name = text(row.get("ICTV_ID")), text(row.get("Species"))
         if not ictv_id or not species_name:
             continue
         candidate = {
-            "ictv_id": ictv_id, "species": species_name, "family": text(row.get("Family")),
-            "genus": text(row.get("Genus")), "exemplar": text(row.get("Exemplar or additional isolate")),
+            "ictv_id": ictv_id,
+            "species": species_name,
+            "family": text(row.get("Family")),
+            "genus": text(row.get("Genus")),
+            "exemplar": text(row.get("Exemplar or additional isolate")),
         }
         if ictv_id not in species or candidate["exemplar"] == "E":
             species[ictv_id] = candidate
@@ -164,14 +195,20 @@ def build_history():
     history, current, forward = defaultdict(list), {}, defaultdict(set)
     for raw in nodes:
         node = {key: clean_tsv(value) for key, value in raw.items()}
-        if node.get("rank", "").lower() != "species" or node.get("is_hidden") != "0" or node.get("is_deleted") != "0":
+        if (
+            node.get("rank", "").lower() != "species"
+            or node.get("is_hidden") != "0"
+            or node.get("is_deleted") != "0"
+        ):
             continue
         try:
             release = int(node.get("msl_release_num", ""))
         except ValueError:
             continue
         lineage = [part.strip() for part in node.get("lineage", "").split(";")]
-        node["family"] = next((part for part in lineage if part.lower().endswith("viridae")), "")
+        node["family"] = next(
+            (part for part in lineage if part.lower().endswith("viridae")), ""
+        )
         node["normalized_name"] = normalized(node.get("name"))
         if release == 41:
             current[node.get("ictv_id", "")] = node
@@ -200,43 +237,82 @@ def descendants(ids, current, forward):
 
 def make_queries(crosswalk, queue, aliases):
     accession_queries = [
-        (source, value) for source, value in (
+        (source, value)
+        for source, value in (
             ("original_accession", accession(crosswalk.get("genbank_accession"))),
-            ("refseq_derived_accession", accession(queue.get("refseq_derived_accession"))),
-        ) if value
+            (
+                "refseq_derived_accession",
+                accession(queue.get("refseq_derived_accession")),
+            ),
+        )
+        if value
     ]
     name_queries = [
-        (source, text(crosswalk.get(field))) for source, field in (
-            ("original_virus_name", "virus_name"), ("ncbi_virus_name", "ncbi_virus_name"),
+        (source, text(crosswalk.get(field)))
+        for source, field in (
+            ("original_virus_name", "virus_name"),
+            ("ncbi_virus_name", "ncbi_virus_name"),
             ("ncbi_species_name", "ncbi_species_name"),
-        ) if normalized(crosswalk.get(field))
+        )
+        if normalized(crosswalk.get(field))
     ]
     for alias_row in aliases.get(text(queue.get("ncbi_species_taxid")), []):
         value = text(alias_row.get("ncbi_alias"))
         if normalized(value):
-            name_queries.append((f"ncbi_{text(alias_row.get('ncbi_alias_type')) or 'alias'}", value))
+            name_queries.append(
+                (f"ncbi_{text(alias_row.get('ncbi_alias_type')) or 'alias'}", value)
+            )
     return sorted(set(accession_queries)), sorted(set(name_queries))
 
 
 def family_match(ids, expected_family, species):
     ids = {ictv_id for ictv_id in ids if ictv_id in species}
-    families = {species[ictv_id]["family"] for ictv_id in ids if species[ictv_id]["family"]}
-    return (ids if len(ids) == 1 and text(expected_family) and families == {text(expected_family)} else set()), families
+    families = {
+        species[ictv_id]["family"] for ictv_id in ids if species[ictv_id]["family"]
+    }
+    return (
+        ids
+        if len(ids) == 1
+        and text(expected_family)
+        and families == {text(expected_family)}
+        else set()
+    ), families
 
 
-def audit_row(crosswalk, source, value, source_type, source_file, field, release,
-              historical_species, historical_ids, current_ids, species, status):
+def audit_row(
+    crosswalk,
+    source,
+    value,
+    source_type,
+    source_file,
+    field,
+    release,
+    historical_species,
+    historical_ids,
+    current_ids,
+    species,
+    status,
+):
     current_ids = sorted(set(current_ids))
     return {
         "original_row": text(crosswalk.get("original_row")),
         "virus_name": text(crosswalk.get("virus_name")),
         "genbank_accession": text(crosswalk.get("genbank_accession")),
-        "query_source": source, "query_value": value, "source_type": source_type,
-        "source_file": source_file, "matched_field": field, "historical_msl_release": release,
-        "historical_species": historical_species, "historical_ictv_ids": joined(historical_ids),
-        "candidate_current_species": joined(species[i]["species"] for i in current_ids if i in species),
+        "query_source": source,
+        "query_value": value,
+        "source_type": source_type,
+        "source_file": source_file,
+        "matched_field": field,
+        "historical_msl_release": release,
+        "historical_species": historical_species,
+        "historical_ictv_ids": joined(historical_ids),
+        "candidate_current_species": joined(
+            species[i]["species"] for i in current_ids if i in species
+        ),
         "candidate_current_ictv_ids": joined(current_ids),
-        "candidate_current_families": joined(species[i]["family"] for i in current_ids if i in species),
+        "candidate_current_families": joined(
+            species[i]["family"] for i in current_ids if i in species
+        ),
         "evidence_status": status,
     }
 
@@ -245,18 +321,45 @@ def current_review(crosswalk, queue, query_groups, species, indexes):
     accepted, audit = [], []
     expected_family = queue.get("ncbi_family_name")
     configurations = (
-        (query_groups[0], "Virus GENBANK accession", lambda value: indexes[0].get(accession(value), set())),
-        (query_groups[1], "Species or Virus name(s)", lambda value: indexes[1].get(normalized(value), set()) | indexes[2].get(normalized(value), set())),
+        (
+            query_groups[0],
+            "Virus GENBANK accession",
+            lambda value: indexes[0].get(accession(value), set()),
+        ),
+        (
+            query_groups[1],
+            "Species or Virus name(s)",
+            lambda value: indexes[1].get(normalized(value), set())
+            | indexes[2].get(normalized(value), set()),
+        ),
     )
     for queries, field, lookup in configurations:
         for source, value in queries:
             candidates = set(lookup(value))
             valid, _ = family_match(candidates, expected_family, species)
-            status = "unique_family_consistent" if valid else ("no_match" if not candidates else "ambiguous_or_family_conflict")
+            status = (
+                "unique_family_consistent"
+                if valid
+                else ("no_match" if not candidates else "ambiguous_or_family_conflict")
+            )
             if valid:
                 accepted.append(valid)
-            audit.append(audit_row(crosswalk, source, value, "current_vmr", CURRENT_VMR.name,
-                                   field, "", "", [], candidates, species, status))
+            audit.append(
+                audit_row(
+                    crosswalk,
+                    source,
+                    value,
+                    "current_vmr",
+                    CURRENT_VMR.name,
+                    field,
+                    "",
+                    "",
+                    [],
+                    candidates,
+                    species,
+                    status,
+                )
+            )
     combined = set.union(*accepted) if accepted else set()
     if len(combined) != 1:
         for row in audit:
@@ -303,18 +406,32 @@ def historical_review(unresolved, species, history, current, forward):
         fill_species_groups(rows)
         # Workbook header order makes the evidence audit reproducible.
         fields = list(rows[0])
-        accession_field = next((field for field in fields if "genbank accession" in field.lower()), "")
+        accession_field = next(
+            (field for field in fields if "genbank accession" in field.lower()), ""
+        )
         if not accession_field:
             continue
-        name_fields = [field for field in fields if field == "Species" or re.search(r"virus\s+name\s*\(s\)|abbreviation|isolate designation", field, re.I)]
+        name_fields = [
+            field
+            for field in fields
+            if field == "Species"
+            or re.search(
+                r"virus\s+name\s*\(s\)|abbreviation|isolate designation", field, re.I
+            )
+        ]
 
         for row in rows:
             historical_species = text(row.get("Species"))
             if not historical_species:
                 continue
             nodes = history.get((release, normalized(historical_species)), [])
-            historical_ids = {text(node.get("ictv_id")) for node in nodes if text(node.get("ictv_id"))}
-            current_ids = {value if value.startswith("ICTV") else f"ICTV{value}" for value in descendants(historical_ids, current, forward)}
+            historical_ids = {
+                text(node.get("ictv_id")) for node in nodes if text(node.get("ictv_id"))
+            }
+            current_ids = {
+                value if value.startswith("ICTV") else f"ICTV{value}"
+                for value in descendants(historical_ids, current, forward)
+            }
             hits = [
                 (source, value, crosswalk, queue, accession_field)
                 for value in accessions(row.get(accession_field))
@@ -322,32 +439,72 @@ def historical_review(unresolved, species, history, current, forward):
             ]
             hits += [
                 (source, query, crosswalk, queue, field)
-                for field in name_fields for value in names(row.get(field))
-                for source, query, crosswalk, queue in name_queries.get(normalized(value), [])
+                for field in name_fields
+                for value in names(row.get(field))
+                for source, query, crosswalk, queue in name_queries.get(
+                    normalized(value), []
+                )
                 if normalized(value)
             ]
             for source, query, crosswalk, queue, field in hits:
-                status, valid = classify_history(nodes, current_ids, text(queue.get("ncbi_family_name")), species)
+                status, valid = classify_history(
+                    nodes, current_ids, text(queue.get("ncbi_family_name")), species
+                )
                 original_row = text(crosswalk.get("original_row"))
                 candidates_by_row[original_row].update(valid)
-                audit.append(audit_row(crosswalk, source, query, "historical_vmr", path.name, field,
-                                       str(release), historical_species, historical_ids, current_ids, species, status))
+                audit.append(
+                    audit_row(
+                        crosswalk,
+                        source,
+                        query,
+                        "historical_vmr",
+                        path.name,
+                        field,
+                        str(release),
+                        historical_species,
+                        historical_ids,
+                        current_ids,
+                        species,
+                        status,
+                    )
+                )
 
     for row in audit:
-        if row["evidence_status"] == "unique_family_consistent" and len(candidates_by_row[row["original_row"]]) != 1:
+        if (
+            row["evidence_status"] == "unique_family_consistent"
+            and len(candidates_by_row[row["original_row"]]) != 1
+        ):
             row["evidence_status"] = "conflicting_exact_evidence"
-    return {key: value for key, value in candidates_by_row.items() if len(value) == 1}, audit
+    return {
+        key: value for key, value in candidates_by_row.items() if len(value) == 1
+    }, audit
 
 
-def final_row(source, mapping, method, confidence, status, evidence_source, evidence_value, release, commit):
+def final_row(
+    source,
+    mapping,
+    method,
+    confidence,
+    status,
+    evidence_source,
+    evidence_value,
+    release,
+    commit,
+):
     mapping = mapping or {}
     return {
         **{field: text(source.get(field)) for field in FINAL_FIELDS[:6]},
-        "modern_ictv_family": text(mapping.get("family")), "modern_ictv_genus": text(mapping.get("genus")),
-        "modern_ictv_species": text(mapping.get("species")), "modern_ictv_id": text(mapping.get("ictv_id")),
-        "match_method": method, "confidence": confidence, "status": status,
-        "evidence_source": evidence_source, "evidence_value": evidence_value,
-        "current_vmr_release": release, "ictv_database_commit": commit,
+        "modern_ictv_family": text(mapping.get("family")),
+        "modern_ictv_genus": text(mapping.get("genus")),
+        "modern_ictv_species": text(mapping.get("species")),
+        "modern_ictv_id": text(mapping.get("ictv_id")),
+        "match_method": method,
+        "confidence": confidence,
+        "status": status,
+        "evidence_source": evidence_source,
+        "evidence_value": evidence_value,
+        "current_vmr_release": release,
+        "ictv_database_commit": commit,
     }
 
 
@@ -358,14 +515,31 @@ def validate_inputs(crosswalk, queue, decisions, vmr):
         raise ValueError(f"Expected 80 review rows, found {len(queue)}")
     if sum(row["ictv_match_status"] == "matched" for row in crosswalk) != 456:
         raise ValueError("Expected 456 frozen accepted mappings")
-    releases = {text(row.get("current_vmr_release")) for row in decisions if text(row.get("current_vmr_release"))}
-    commits = {text(row.get("ictv_database_commit")) for row in decisions if text(row.get("ictv_database_commit"))}
+    releases = {
+        text(row.get("current_vmr_release"))
+        for row in decisions
+        if text(row.get("current_vmr_release"))
+    }
+    commits = {
+        text(row.get("ictv_database_commit"))
+        for row in decisions
+        if text(row.get("ictv_database_commit"))
+    }
     if len(releases) != 1 or len(commits) != 1:
-        raise ValueError("Frozen decisions must contain one VMR release and one ICTV database commit")
+        raise ValueError(
+            "Frozen decisions must contain one VMR release and one ICTV database commit"
+        )
     release, commit = next(iter(releases)), next(iter(commits))
-    local_commit = subprocess.run(["git", "-C", str(ICTV_DATABASE), "rev-parse", "HEAD"], check=True, capture_output=True, text=True).stdout.strip()
+    local_commit = subprocess.run(
+        ["git", "-C", str(ICTV_DATABASE), "rev-parse", "HEAD"],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
     if local_commit != commit:
-        raise ValueError(f"ICTVdatabase commit mismatch: frozen={commit}, local={local_commit}")
+        raise ValueError(
+            f"ICTVdatabase commit mismatch: frozen={commit}, local={local_commit}"
+        )
     if vmr.stem != release:
         raise ValueError(f"VMR release mismatch: frozen={release}, local={vmr.stem}")
     return release, commit
@@ -377,28 +551,52 @@ def stage_rows(mapped, review):
 ncbi_name_to_ictv_virus_name original_name_to_ictv_virus_name original_name_to_ictv_species
 refseq_derived_accession_to_ictv_accession historical_ictv_species_lineage final_current_vmr_exact_review
 final_historical_vmr_exact_lineage_review""".split()
-    methods = [method for method in preferred if counts[method]] + sorted(set(counts) - set(preferred))
+    methods = [method for method in preferred if counts[method]] + sorted(
+        set(counts) - set(preferred)
+    )
     rows, cumulative = [], 0
     for method in methods:
         cumulative += counts[method]
-        rows.append({"stage": method, "newly_confident": counts[method], "cumulative_confident": cumulative,
-                     "unresolved_remaining": 536 - cumulative})
-    rows.append({"stage": "final_manual_review", "newly_confident": 0,
-                 "cumulative_confident": len(mapped), "unresolved_remaining": len(review)})
+        rows.append(
+            {
+                "stage": method,
+                "newly_confident": counts[method],
+                "cumulative_confident": cumulative,
+                "unresolved_remaining": 536 - cumulative,
+            }
+        )
+    rows.append(
+        {
+            "stage": "final_manual_review",
+            "newly_confident": 0,
+            "cumulative_confident": len(mapped),
+            "unresolved_remaining": len(review),
+        }
+    )
     return rows
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Finalize the 536-record original-virus ICTV taxonomy mapping")
+    parser = argparse.ArgumentParser(
+        description="Finalize the 536-record original-virus ICTV taxonomy mapping"
+    )
     for name, default in INPUTS.items():
         parser.add_argument(f"--{name}", type=Path, default=default)
     args = parser.parse_args()
-    required = [*(getattr(args, name) for name in INPUTS), ICTV_NODES, ICTV_LINKS, HISTORICAL_VMR_DIR]
+    required = [
+        *(getattr(args, name) for name in INPUTS),
+        ICTV_NODES,
+        ICTV_LINKS,
+        HISTORICAL_VMR_DIR,
+    ]
     missing = [str(path) for path in required if not path.exists()]
     if missing:
         raise FileNotFoundError("Missing required inputs:\n" + "\n".join(missing))
 
-    crosswalk, queue, aliases, decisions = (read_csv(getattr(args, name)) for name in ("crosswalk", "queue", "aliases", "decisions"))
+    crosswalk, queue, aliases, decisions = (
+        read_csv(getattr(args, name))
+        for name in ("crosswalk", "queue", "aliases", "decisions")
+    )
     release, commit = validate_inputs(crosswalk, queue, decisions, args.vmr)
     accepted = [row for row in crosswalk if row["ictv_match_status"] == "matched"]
     print(f"Starting from {len(accepted)} accepted and {len(queue)} unresolved records")
@@ -415,61 +613,157 @@ def main():
     for original_row, queue_row in queue_by_row.items():
         crosswalk_row = crosswalk_by_row[original_row]
         queries = make_queries(crosswalk_row, queue_row, aliases_by_taxid)
-        candidates, audit = current_review(crosswalk_row, queue_row, queries, species, (by_accession, by_species, by_virus))
+        candidates, audit = current_review(
+            crosswalk_row,
+            queue_row,
+            queries,
+            species,
+            (by_accession, by_species, by_virus),
+        )
         current_audit.extend(audit)
         if len(candidates) == 1:
             current_promotions[original_row] = candidates
         else:
             unresolved.append((crosswalk_row, queue_row, *queries))
-    historical_promotions, historical_audit = historical_review(unresolved, species, history, current_nodes, forward)
+    historical_promotions, historical_audit = historical_review(
+        unresolved, species, history, current_nodes, forward
+    )
     evidence = current_audit + historical_audit
 
     final, review = [], []
     for source in crosswalk:
         original_row = text(source["original_row"])
         if source["ictv_match_status"] == "matched":
-            mapping = {key: text(source.get(f"current_{key}")) for key in ("family", "genus", "species", "ictv_id")}
-            final.append(final_row(source, mapping, text(source.get("ictv_match_method")), "high", "confident_mapped",
-                                   "frozen_exact_auditable_v1", "", release, commit))
+            mapping = {
+                key: text(source.get(f"current_{key}"))
+                for key in ("family", "genus", "species", "ictv_id")
+            }
+            final.append(
+                final_row(
+                    source,
+                    mapping,
+                    text(source.get("ictv_match_method")),
+                    "high",
+                    "confident_mapped",
+                    "frozen_exact_auditable_v1",
+                    "",
+                    release,
+                    commit,
+                )
+            )
             continue
         queue_row = queue_by_row[original_row]
-        promoted = current_promotions.get(original_row) or historical_promotions.get(original_row)
+        promoted = current_promotions.get(original_row) or historical_promotions.get(
+            original_row
+        )
         if promoted:
             ictv_id = next(iter(promoted))
-            supporting = [row for row in evidence if row["original_row"] == original_row
-                          and row["evidence_status"] == "unique_family_consistent"
-                          and ictv_id in {part.strip() for part in row["candidate_current_ictv_ids"].split(";") if part.strip()}]
-            method = "final_current_vmr_exact_review" if original_row in current_promotions else "final_historical_vmr_exact_lineage_review"
-            final.append(final_row(source, species[ictv_id], method, "high", "confident_mapped",
-                                   joined(row["query_source"] for row in supporting),
-                                   joined(row["query_value"] for row in supporting), release, commit))
+            supporting = [
+                row
+                for row in evidence
+                if row["original_row"] == original_row
+                and row["evidence_status"] == "unique_family_consistent"
+                and ictv_id
+                in {
+                    part.strip()
+                    for part in row["candidate_current_ictv_ids"].split(";")
+                    if part.strip()
+                }
+            ]
+            method = (
+                "final_current_vmr_exact_review"
+                if original_row in current_promotions
+                else "final_historical_vmr_exact_lineage_review"
+            )
+            final.append(
+                final_row(
+                    source,
+                    species[ictv_id],
+                    method,
+                    "high",
+                    "confident_mapped",
+                    joined(row["query_source"] for row in supporting),
+                    joined(row["query_value"] for row in supporting),
+                    release,
+                    commit,
+                )
+            )
             continue
 
-        final.append(final_row(source, None, "none", "unresolved", "manual_review", "", "", release, commit))
-        relevant = [row for row in evidence if row["original_row"] == original_row and row["evidence_status"] not in {"no_match", ""}]
-        review.append({
-            **{field: text(queue_row.get(field)) for field in REVIEW_FIELDS[:15]},
-            "final_exact_evidence_status": joined(row["evidence_status"] for row in relevant) or "no_exact_match",
-            "final_candidate_species": joined(row["candidate_current_species"] for row in relevant),
-            "final_candidate_ictv_ids": joined(row["candidate_current_ictv_ids"] for row in relevant),
-            "final_candidate_families": joined(row["candidate_current_families"] for row in relevant),
-            "recommended_next_action": text(queue_row.get("recommended_next_action")),
-        })
+        final.append(
+            final_row(
+                source,
+                None,
+                "none",
+                "unresolved",
+                "manual_review",
+                "",
+                "",
+                release,
+                commit,
+            )
+        )
+        relevant = [
+            row
+            for row in evidence
+            if row["original_row"] == original_row
+            and row["evidence_status"] not in {"no_match", ""}
+        ]
+        review.append(
+            {
+                **{field: text(queue_row.get(field)) for field in REVIEW_FIELDS[:15]},
+                "final_exact_evidence_status": joined(
+                    row["evidence_status"] for row in relevant
+                )
+                or "no_exact_match",
+                "final_candidate_species": joined(
+                    row["candidate_current_species"] for row in relevant
+                ),
+                "final_candidate_ictv_ids": joined(
+                    row["candidate_current_ictv_ids"] for row in relevant
+                ),
+                "final_candidate_families": joined(
+                    row["candidate_current_families"] for row in relevant
+                ),
+                "recommended_next_action": text(
+                    queue_row.get("recommended_next_action")
+                ),
+            }
+        )
 
     mapped = [row for row in final if row["status"] == "confident_mapped"]
     manual = [row for row in final if row["status"] == "manual_review"]
-    if len(final) != 536 or len({row["original_row"] for row in final}) != 536 or len(mapped) + len(manual) != 536:
+    if (
+        len(final) != 536
+        or len({row["original_row"] for row in final}) != 536
+        or len(mapped) + len(manual) != 536
+    ):
         raise ValueError("Final mapping must contain 536 unique, classified rows")
-    if any(not row["modern_ictv_family"] or not row["modern_ictv_species"] or not row["modern_ictv_id"] for row in mapped):
+    if any(
+        not row["modern_ictv_family"]
+        or not row["modern_ictv_species"]
+        or not row["modern_ictv_id"]
+        for row in mapped
+    ):
         raise ValueError("A mapped row is missing required taxonomy")
 
     write_csv(OUTPUTS["mapping"], FINAL_FIELDS, final)
     write_csv(OUTPUTS["review"], REVIEW_FIELDS, review)
     write_csv(OUTPUTS["audit"], AUDIT_FIELDS, evidence)
-    write_csv(OUTPUTS["stages"], ["stage", "newly_confident", "cumulative_confident", "unresolved_remaining"], stage_rows(mapped, manual))
-    historical_files = [path for path in HISTORICAL_VMR_DIR.glob("*.xlsx") if (match := MSL_RE.search(path.name)) and int(match.group(1)) < 41]
+    write_csv(
+        OUTPUTS["stages"],
+        ["stage", "newly_confident", "cumulative_confident", "unresolved_remaining"],
+        stage_rows(mapped, manual),
+    )
+    historical_files = [
+        path
+        for path in HISTORICAL_VMR_DIR.glob("*.xlsx")
+        if (match := MSL_RE.search(path.name)) and int(match.group(1)) < 41
+    ]
     print(f"Final: {len(mapped)} confidently mapped, {len(manual)} manual review")
-    print(f"Reviewed current VMR plus {len(historical_files)} historical VMR files against ICTVdatabase {commit[:8]}")
+    print(
+        f"Reviewed current VMR plus {len(historical_files)} historical VMR files against ICTVdatabase {commit[:8]}"
+    )
     for path in OUTPUTS.values():
         print(f"Created {path}")
 

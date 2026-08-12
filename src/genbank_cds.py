@@ -17,7 +17,7 @@ def extract_cds_sequences(record: SeqRecord) -> list[str]:
             continue
         sequence = str(feature.extract(record.seq)).upper()
         codon_start = int(feature.qualifiers.get("codon_start", ["1"])[0])
-        sequence = sequence[codon_start - 1:]
+        sequence = sequence[codon_start - 1 :]
         coding_sequences.append(sequence)
 
     return coding_sequences

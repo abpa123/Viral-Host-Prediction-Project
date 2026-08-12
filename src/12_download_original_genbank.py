@@ -13,7 +13,7 @@ EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 
 
 def batches(values: list[str], size: int) -> list[list[str]]:
-    return [values[index:index + size] for index in range(0, len(values), size)]
+    return [values[index : index + size] for index in range(0, len(values), size)]
 
 
 def main() -> None:
@@ -55,7 +55,9 @@ def main() -> None:
             with urllib.request.urlopen(request, timeout=120) as response:
                 text = response.read().decode("utf-8")
             if "LOCUS" not in text:
-                raise RuntimeError(f"NCBI returned no GenBank records for batch {index}")
+                raise RuntimeError(
+                    f"NCBI returned no GenBank records for batch {index}"
+                )
             output.write(text)
             if not text.endswith("\n"):
                 output.write("\n")

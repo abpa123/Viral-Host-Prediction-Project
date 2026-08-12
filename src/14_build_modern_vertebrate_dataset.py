@@ -33,8 +33,7 @@ MODEL_COMPATIBLE_GENOME_TYPES = {
     "ssRNA(-); ssRNA(+/-)",
 }
 ACCESSION_PATTERN = re.compile(
-    r"(?<![A-Z0-9_])(?:[A-Z]{1,6}_)?[A-Z]{0,4}\d{5,10}(?:\.\d+)?"
-    r"(?![A-Z0-9_])"
+    r"(?<![A-Z0-9_])(?:[A-Z]{1,6}_)?[A-Z]{0,4}\d{5,10}(?:\.\d+)?" r"(?![A-Z0-9_])"
 )
 MANIFEST_FIELDS = [
     "ictv_id",
@@ -76,7 +75,7 @@ def text(value: object) -> str:
 
 
 def batches(values: list[str], size: int) -> list[list[str]]:
-    return [values[index:index + size] for index in range(0, len(values), size)]
+    return [values[index : index + size] for index in range(0, len(values), size)]
 
 
 def extract_accessions(value: str) -> list[str]:
@@ -109,8 +108,7 @@ def build_manifest(vmr_path: Path, output_path: Path) -> list[dict[str, object]]
         genome_coverage = text(row[columns["Genome coverage"]])
         accession_field = text(row[columns["Virus GENBANK accession"]])
         host_categories = {
-            category.strip().lower()
-            for category in host_source.split(",")
+            category.strip().lower() for category in host_source.split(",")
         }
         if "vertebrates" not in host_categories:
             continue
@@ -162,8 +160,7 @@ def build_manifest(vmr_path: Path, output_path: Path) -> list[dict[str, object]]
     output_path.parent.mkdir(parents=True, exist_ok=True)
     write_rows(output_path, MANIFEST_FIELDS, manifest)
     print(
-        f"Manifest: {len(species_ids)} species, "
-        f"{len(manifest)} unique accessions"
+        f"Manifest: {len(species_ids)} species, " f"{len(manifest)} unique accessions"
     )
     return manifest
 
@@ -261,7 +258,7 @@ def validated_cds(
         translation_table = int(feature.qualifiers.get("transl_table", ["1"])[0])
         translation_tables.add(translation_table)
         sequence = str(feature.extract(record.seq)).upper().replace("U", "T")
-        sequence = sequence[codon_start - 1:]
+        sequence = sequence[codon_start - 1 :]
         key = (str(feature.location), codon_start, translation_table, sequence)
         if key in seen:
             duplicate_count += 1
@@ -302,7 +299,9 @@ def enrich_manifest_and_generate_features(
             duplicate_roots.add(root)
         records[root] = record
     if duplicate_roots:
-        raise ValueError(f"Duplicate GenBank accession roots: {sorted(duplicate_roots)}")
+        raise ValueError(
+            f"Duplicate GenBank accession roots: {sorted(duplicate_roots)}"
+        )
 
     cds_by_accession: dict[str, list[str]] = {}
     enriched: list[dict[str, object]] = []
@@ -499,8 +498,7 @@ def enrich_manifest_and_generate_features(
     ]
     write_rows(summary_path, ["measure", "value"], summary_rows)
     print(
-        f"Features: {included_species} species included, "
-        f"{len(exclusions)} excluded"
+        f"Features: {included_species} species included, " f"{len(exclusions)} excluded"
     )
 
 
