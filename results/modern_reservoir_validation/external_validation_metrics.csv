@@ -1,0 +1,5 @@
+scope,n,correct,accuracy,accuracy_ci95_low,accuracy_ci95_high,balanced_accuracy,macro_precision_truth_classes,macro_f1_truth_classes,truth_classes,predicted_classes,mean_run_agreement,agreement_correctness_spearman,interpretation_warning
+all_accepted_labels_descriptive,92,71,0.7717391304347826,0.6761168171794998,0.8455780799478796,0.6576617826617827,0.5918091933129527,0.580111669321903,7,8,0.7978260869565218,0.3407340902159917,Some truth classes have fewer than five species
+exact_species_holdout_primary,36,19,0.5277777777777778,0.37005938022987594,0.6801395848482095,0.4993055555555555,0.45580808080808083,0.42378167641325537,6,8,0.7211111111111111,0.5627194028549729,Some truth classes have fewer than five species
+genus_holdout_sensitivity,11,4,0.36363636363636365,0.15166471095367573,0.6461988254921511,0.3611111111111111,0.7222222222222222,0.4682539682539683,3,6,0.6727272727272727,0.5797152196995112,Very small sensitivity subset; metrics are descriptive only
+family_holdout_sensitivity,4,3,0.75,0.30064184258240184,0.9544127391902995,0.6666666666666666,0.5,0.5555555555555555,3,2,0.71,0.7745966692414834,Very small sensitivity subset; metrics are descriptive only
