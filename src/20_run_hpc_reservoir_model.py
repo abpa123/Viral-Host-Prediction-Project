@@ -11,6 +11,9 @@ hyperparameter space while adding execution safeguards for long HPC jobs:
 - separate output directory from the validated bounded baseline
 - input/provenance validation and final output validation
 - compact ZIP result bundle for transfer back from the HPC
+
+
+RUN THIS: python src/20_run_hpc_reservoir_model.py --full
 """
 
 from __future__ import annotations
@@ -54,10 +57,11 @@ ID_COLUMNS = (
     "selected_accessions retrieval_date"
 ).split()
 REQUIRED_R_PACKAGES = ("h2o", "plyr", "dplyr", "reshape2", "matrixStats")
+# Rscript -e 'packages <- c("h2o","plyr","dplyr","reshape2","matrixStats"); print(sapply(packages, packageVersion))'
 
 
 class RunInterrupted(RuntimeError):
-    """Raised when the R process exits before all requested loops finish."""
+    pass
 
 
 def sha256(path: Path) -> str:
