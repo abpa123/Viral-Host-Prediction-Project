@@ -134,6 +134,11 @@ def git_dirty() -> bool:
 
 
 def upstream_revision() -> str:
+    # ViralHostPredictor may be stored as a normal vendored directory rather
+    # than as its original Git submodule. The source SHA-256 is validated
+    # separately against the previously validated baseline.
+    if not (SOURCE.parent / ".git").exists():
+        return "vendored"
     return command(["git", "-C", str(SOURCE.parent), "rev-parse", "HEAD"]).stdout.strip()
 
 
@@ -236,7 +241,11 @@ def validate_against_baseline(
             + ", ".join(mismatched_hashes)
         )
     expected_revision = baseline.get("source_revision", "")
-    if expected_revision and source_revision != expected_revision:
+    if (
+        expected_revision
+        and source_revision != "vendored"
+        and source_revision != expected_revision
+    ):
         raise ValueError("Upstream Babayan source revision differs from the validated baseline")
 
     version_match = (

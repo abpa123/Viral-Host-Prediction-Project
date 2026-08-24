@@ -1,11 +1,3 @@
-"""
-Babayan, Orton & Streicker
-
-Predicting Reservoir Hosts and Arthropod Vectors from Evolutionary Signatures in RNA Virus Genomes
-
--- Reservoir host prediction from selected genomic features
-"""
-
 rm(list=ls())
 setwd("") # Set local working directory where files are located
 
