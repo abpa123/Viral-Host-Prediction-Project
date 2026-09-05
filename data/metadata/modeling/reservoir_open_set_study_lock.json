@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-09-05T20:34:10.209050+00:00",
+  "lock_status": "frozen_before_open_set_method_development",
+  "locked_rare_reservoir_counts": {
+    "Cetacean": 2,
+    "Diprotodontia": 2,
+    "Erinaceidae": 1,
+    "Lagomorph": 6,
+    "Macropod": 1,
+    "Perissodactyla": 4,
+    "Reptile": 8,
+    "Scandentia": 3,
+    "Soricomorph": 1
+  },
+  "manifest_sha256": "d05f4cbdb3187b06d871a65170fcd9feea4d67a55cebea63cb58732f9a3f8fc8",
+  "modeled_reservoir_classes": [
+    "Artiodactyl",
+    "Carnivore",
+    "Fish",
+    "Galloanserae",
+    "Insect",
+    "Neoaves",
+    "Plant",
+    "Primate",
+    "Pterobat",
+    "Rodent",
+    "Vespbat"
+  ],
+  "partition_counts": {
+    "development_in_scope": 437,
+    "excluded_missing_reservoir": 2,
+    "locked_open_set_test": 28,
+    "orphan_application": 69
+  },
+  "schema_version": 1,
+  "script_sha256": "ec222014c2282bcc71b39756c4d6bc4e35e69ea037c91d5d09b027f81ecbd9dd",
+  "source_sha256": {
+    "data/metadata/original/original_virus_inventory.csv": "a4a088baab20b4efb5e41efb0b6f2ddd466da1c000541b2110a6189634f499c5",
+    "data/metadata/taxonomy/final_original_virus_taxonomy.csv": "3ebf629aa27eaf7ec8ad33d664df1b1f9ce560ba10ccdaeab3466849a62b1611",
+    "data/original/BabayanEtAl_VirusData.csv": "3085b0663b1d10a716c7ad57179dd662818bd5934d648bd5e14c1507e4d90dca",
+    "sequences/original/BabayanEtAl_sequences.fasta": "b75eb4736c1e7fd4644a8d84072973d0b1af1160231f1d17bc48750e7d4664ef"
+  },
+  "study_policy": {
+    "development_in_scope": "May be used for feature/model/hyperparameter/threshold development.",
+    "excluded_missing_reservoir": "Excluded from reservoir modeling.",
+    "locked_open_set_test": "Must not be used for feature/model/hyperparameter/threshold selection; evaluate only after the open-set method is frozen.",
+    "orphan_application": "Unknown truth; post-freeze hypothesis generation only."
+  }
+}
