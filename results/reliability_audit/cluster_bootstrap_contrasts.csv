@@ -1,0 +1,13 @@
+cluster,rule,contrast,low,high,valid_draws,interval_reportable
+virus_family,unanimous,matched_random_minus_genus_holdout,0.18099484196663743,0.624832781127744,20000,True
+virus_family,unanimous,matched_random_minus_family_holdout,,,12806,False
+virus_family,genomic_unanimous,matched_random_minus_genus_holdout,0.09943635990981757,0.7580368031358884,20000,True
+virus_family,genomic_unanimous,matched_random_minus_family_holdout,,,12806,False
+virus_family,mammalian_reservoir,matched_random_minus_genus_holdout,0.2830663780663782,0.8608040287046331,19994,True
+virus_family,common_unanimous,matched_random_minus_genus_holdout,0.0,0.625,19998,True
+virus_genus,unanimous,matched_random_minus_genus_holdout,0.15135036496350365,0.5711635189914215,20000,True
+virus_genus,unanimous,matched_random_minus_family_holdout,,,17249,False
+virus_genus,genomic_unanimous,matched_random_minus_genus_holdout,0.1733588111845879,0.6136370694522868,20000,True
+virus_genus,genomic_unanimous,matched_random_minus_family_holdout,,,17249,False
+virus_genus,mammalian_reservoir,matched_random_minus_genus_holdout,0.44046428571428575,0.8474584451279366,20000,True
+virus_genus,common_unanimous,matched_random_minus_genus_holdout,0.0,0.4,20000,True

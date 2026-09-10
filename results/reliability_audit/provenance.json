@@ -1,0 +1,26 @@
+{
+  "seed": 20260910,
+  "bootstrap_replicates": 20000,
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0"
+  },
+  "design": "Post hoc diagnostic of fixed out-of-fold predictions; no model fitting or threshold optimization.",
+  "inputs": {
+    "data/metadata/modeling/reservoir_benchmark_folds.csv": "ef31db07f143e8db4b0920d2c28fceb7bf644205eb0ccae69ca090dec579a2f8",
+    "results/reservoir_baseline_nested_tuning/predictions.csv": "ead831ba9dd94ec19f11d00bebc04ca553e72f4e9f7db8463a84eca07c84339a",
+    "results/reservoir_esm2_baseline/predictions.csv": "345c944696dd6196c6588795fa3f39b2375d2ef67fee68955fb75680ebb7914e",
+    "results/reservoir_babayan_pn/predictions.csv": "ba798cde8f0c3719f295d99eb211774b6f4e09d33ed21f901836d99d33f55ba0",
+    "src/24_tune_reservoir_baselines.py": "21a2e1efac1a0d3164e33ed09b4c5de289e5f06aabcaf48b72e1f8359c02f4cd",
+    "src/27_evaluate_esm2_reservoir_baseline.py": "55906b9be24b43c7d9f33defd48d8f3b3284caf72f263bf2a907f8ce3f81daef",
+    "src/29_evaluate_babayan_phylogenetic_neighborhood.py": "da6a5737a22789a0908166f4e8e17b722f0d6eb476b1bd7a9251d12e62a59619",
+    "data/processed/modeling/babayan_pairwise_blast.tsv.gz": "12ae9ee6ba21112c6b60485b64ae2ec727d3d82fb6f76d2e041f3f6974b8bf2b"
+  },
+  "historical_cohort_sha256": "5cd39d73c31a3418bdd7cef7f93821c0bb12c222e5beb8b005f201f662c71753",
+  "common_unanimous_n": 23,
+  "sparse_interval_policy": "Intervals suppressed when accepted cases span fewer than five resampling clusters; diagnostic guard only, not a reliability guarantee.",
+  "bootstrap_scope": "Paired resampling of taxonomic clusters with fixed fitted predictions; conditional on existing folds and training fits, not training uncertainty.",
+  "selection": "Unanimity of ESM-2, 4-mer, PN; genomic sensitivity substitutes all4229 for 4-mer. ESM agreement curves retain all score ties."
+}

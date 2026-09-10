@@ -1,0 +1,16 @@
+evaluation,fold,n_train,n_test,group_overlap,absent_training_classes
+matched_random,1,296,74,0,0
+matched_random,2,296,74,0,0
+matched_random,3,296,74,0,0
+matched_random,4,296,74,0,0
+matched_random,5,296,74,0,0
+genus_holdout,1,292,78,0,0
+genus_holdout,2,299,71,0,0
+genus_holdout,3,305,65,0,0
+genus_holdout,4,285,85,0,0
+genus_holdout,5,299,71,0,0
+family_holdout,1,292,78,0,0
+family_holdout,2,299,71,0,0
+family_holdout,3,306,64,0,0
+family_holdout,4,277,93,0,0
+family_holdout,5,306,64,0,0

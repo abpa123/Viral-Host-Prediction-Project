@@ -1,0 +1,16 @@
+evaluation,fold,n_test,neighbor_metadata_matches,no_hit_features_uniform
+matched_random,1,74,True,True
+matched_random,2,74,True,True
+matched_random,3,74,True,True
+matched_random,4,74,True,True
+matched_random,5,74,True,True
+genus_holdout,1,78,True,True
+genus_holdout,2,71,True,True
+genus_holdout,3,65,True,True
+genus_holdout,4,85,True,True
+genus_holdout,5,71,True,True
+family_holdout,1,78,True,True
+family_holdout,2,71,True,True
+family_holdout,3,64,True,True
+family_holdout,4,93,True,True
+family_holdout,5,64,True,True
