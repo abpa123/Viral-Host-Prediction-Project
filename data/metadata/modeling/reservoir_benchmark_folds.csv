@@ -1,0 +1,438 @@
+original_row,virus_name,genbank_accession,viral_group,reservoir,virus_family,virus_genus,virus_species,sequence_available,taxonomy_holdout_eligible,random_fold,genus_fold,family_fold
+1,Allpahuayo virus,NC_010253.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus allpahuayoense,True,True,1,4,4
+2,Amapari virus,NC_010247.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus amapariense,True,True,5,4,4
+3,Arenavirus H0030026,GQ903697.1,Arenavirus,Rodent,,,,True,False,5,,
+4,Bear canyon virus,NC_010256.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus bearense,True,True,5,4,4
+5,Big brushy tank virus,EF619036.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus whitewaterense,True,True,4,4,4
+7,Cardamones virus,KC669694.1,Arenavirus,Rodent,,,,True,False,1,,
+9,Catarina virus,DQ865245.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus whitewaterense,True,True,5,4,4
+10,Chapare virus,NC_010562.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus chapareense,True,True,3,4,4
+11,Cupixi virus,NC_010254.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus cupixiense,True,True,2,4,4
+12,Dandenong virus,EU136038.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus choriomeningitidis,True,True,1,4,4
+13,Flexal virus,NC_010757.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus flexalense,True,True,4,4,4
+14,Gairo virus,NC_026246.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus gairoense,True,True,3,4,4
+15,Gbagroube virus,GU830848.1,Arenavirus,Rodent,,,,True,False,1,,
+17,Guanarito virus,NC_005077.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus guanaritoense,True,True,5,4,4
+18,Ippy virus,NC_007905.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus ippyense,True,True,2,4,4
+19,Junin arenavirus,NC_005081.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus juninense,True,True,5,4,4
+20,Lassa virus,NC_004296.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus lassaense,True,True,2,4,4
+21,Latino virus,NC_010758.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus latinum,True,True,1,4,4
+22,Loie River virus,KC669698.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus loeiense,True,True,1,4,4
+23,Lujo virus,NC_012776.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus lujoense,True,True,1,4,4
+24,Luna virus,NC_016152.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus lunaense,True,True,1,4,4
+25,Lunk virus NKS-1,NC_018710.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus lunkense,True,True,2,4,4
+26,Lymphocytic choriomeningitis virus,NC_004294.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus choriomeningitidis,True,True,2,4,4
+27,Machupo virus,NC_005078.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus machupoense,True,True,3,4,4
+28,Menekre virus,GU830862.1,Arenavirus,Rodent,,,,True,False,1,,
+29,Merino Walk virus,NC_023764.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus merinoense,True,True,2,4,4
+30,Mobala virus,NC_007903.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus praomyidis,True,True,3,4,4
+31,Mopeia virus,NC_006575.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus mopeiaense,True,True,5,4,4
+32,Morogoro virus,NC_013057.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus mopeiaense,True,True,2,4,4
+33,Ocozocoautla de Espinosa virus,JN897398.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus tacaribeense,True,True,1,4,4
+34,Oliveros virus,NC_010248.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus oliverosense,True,True,4,4,4
+35,Parana virus,NC_010756.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus paranaense,True,True,2,4,4
+36,Pichinde arenavirus,NC_006447.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus caliense,True,True,5,4,4
+37,Pirital virus,NC_005894.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus piritalense,True,True,4,4,4
+38,Sabia virus,NC_006317.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus brazilense,True,True,3,4,4
+39,Skinner Tank virus,EU123328.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus whitewaterense,True,True,3,4,4
+40,Tacaribe virus,NC_004293.1,Arenavirus,Vespbat,Arenaviridae,Mammarenavirus,Mammarenavirus tacaribeense,True,True,4,4,4
+41,Tamiami virus,NC_010701.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus tamiamiense,True,True,3,4,4
+42,Tonto creek virus,EF619034.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus whitewaterense,True,True,4,4,4
+44,Wenzhou virus,KM386660.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus wenzhouense,True,True,3,4,4
+45,Whitewater arroyo virus,NC_010700.1,Arenavirus,Rodent,Arenaviridae,Mammarenavirus,Mammarenavirus whitewaterense,True,True,2,4,4
+46,Andes virus,NC_003466.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus andesense,True,True,5,1,2
+47,Dobrava-Belgrade virus,NC_005233.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus dobravaense,True,True,5,1,2
+48,Hantaan virus,NC_005218.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus hantanense,True,True,1,1,2
+49,Puumala virus,KJ994776.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus puumalaense,True,True,2,1,2
+50,Seoul virus,NC_005236.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus seoulense,True,True,4,1,2
+51,Sin Nombre virus,NC_005216.1,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus sinnombreense,True,True,5,1,2
+53,Tula virus,NC_005227.2,Bunyavirus,Rodent,Hantaviridae,Orthohantavirus,Orthohantavirus tulaense,True,True,3,1,2
+55,Dugbe virus,NC_004157.1,Bunyavirus,Artiodactyl,Nairoviridae,Orthonairovirus,Orthonairovirus dugbeense,True,True,4,1,4
+56,Leopards Hill virus,NC_025833.1,Bunyavirus,Pterobat,Nairoviridae,Orthonairovirus,Orthonairovirus lusakaense,True,True,3,1,4
+57,Akabane virus,NC_009896.1,Bunyavirus,Artiodactyl,Peribunyaviridae,Orthobunyavirus,Orthobunyavirus akabaneense,True,True,4,1,2
+60,La Crosse Virus,NC_004110.1,Bunyavirus,Rodent,Peribunyaviridae,Orthobunyavirus,Orthobunyavirus lacrosseense,True,True,3,1,2
+63,Rift Valley fever virus,NC_014395.1,Bunyavirus,Artiodactyl,Phenuiviridae,Phlebovirus,Phlebovirus riftense,True,True,3,1,2
+67,Arumowot virus,NC_023634.1,Bunyavirus,Rodent,Phenuiviridae,Phlebovirus,Phlebovirus arumowotense,True,True,4,1,2
+69,Sandfly fever Sicilian virus,NC_015413.1,Bunyavirus,Primate,Phenuiviridae,Phlebovirus,Phlebovirus siciliaense,True,True,2,1,2
+72,Bean necrotic mosaic virus,NC_018071.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus phaseolinecrotessellati,True,True,5,5,2
+73,Capsicum chlorosis virus,NC_008301.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus capsiciflavi,True,True,1,5,2
+74,Groundnut bud necrosis virus,NC_003619.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus arachinecrosis,True,True,1,5,2
+75,Impatiens necrotic spot virus,NC_003624.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus impatiensnecromaculae,True,True,2,5,2
+76,Melon yellow spot virus,NC_008300.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus meloflavi,True,True,3,5,2
+77,Tomato spotted wilt virus,NC_002051.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus tomatomaculae,True,True,1,5,2
+78,Tomato zonate spot virus,NC_010489.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus tomatozonae,True,True,3,5,2
+79,Watermelon silver mottle virus,NC_003843.1,Bunyavirus,Plant,Tospoviridae,Orthotospovirus,Orthotospovirus citrullomaculosi,True,True,2,5,2
+81,Mulberry vein banding virus,NC_026619.1,Bunyavirus,Plant,,,,True,False,5,,
+83,Malsoor virus,KF186496.1,Bunyavirus,Pterobat,,,,True,False,5,,
+84,Ferak virus,KP710267.1,Bunyavirus,Insect,Phasmaviridae,Feravirus,Feravirus ferakinum,True,True,2,4,3
+85,Gouleako virus,HQ541736.1,Bunyavirus,Insect,Phenuiviridae,Goukovirus,Goukovirus gouleakoense,True,True,1,3,2
+86,Herbert virus,KF590584.1,Bunyavirus,Insect,Peribunyaviridae,Herbevirus,Herbevirus herberti,True,True,3,2,2
+87,Jonchet virus,KP710243.1,Bunyavirus,Insect,Phasmaviridae,Jonvirus,Jonvirus eboris,True,True,5,4,3
+88,Bat sapovirus TLC58 HK,NC_017936.1,Calicivirus,Pterobat,,,,True,False,2,,
+89,Calicivirus isolate TCG,NC_006875.1,Calicivirus,Artiodactyl,,,,True,False,2,,
+90,Norovirus GIII,NC_029645.1,Calicivirus,Artiodactyl,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,2,5,4
+91,Newbury-1 virus,NC_007916.1,Calicivirus,Artiodactyl,Caliciviridae,Nebovirus,Nebovirus newburyense,True,True,3,3,4
+92,San Miguel sea lion virus 1,U15301.2,Calicivirus,Carnivore,Caliciviridae,Vesivirus,Vesivirus exanthema,True,True,1,3,4
+93,Canine calicivirus,NC_004542.1,Calicivirus,Carnivore,,,,True,False,1,,
+94,Walrus calicivirus,NC_004541.1,Calicivirus,Carnivore,Caliciviridae,Vesivirus,Vesivirus exanthema,True,True,4,3,4
+95,Mink calicivirus,NC_019712.1,Calicivirus,Carnivore,,,,True,False,3,,
+96,Steller sea lion vesivirus,NC_011050.1,Calicivirus,Carnivore,,,,True,False,5,,
+97,Norovirus GIV.1,JQ613567.1,Calicivirus,Carnivore,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,4,5,4
+98,San Miguel sea lion virus 8,NC_025676.1,Calicivirus,Carnivore,,,,True,False,3,,
+99,Vesivirus ferret badger,NC_027122.1,Calicivirus,Carnivore,,,,True,False,1,,
+100,Feline calicivirus,NC_001481.2,Calicivirus,Carnivore,Caliciviridae,Vesivirus,Vesivirus felis,True,True,5,3,4
+101,Norovirus GIV.2,JF781268.1,Calicivirus,Carnivore,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,5,5,4
+102,Atlantic salmon calicivirus,NC_024031.1,Calicivirus,Fish,Caliciviridae,Salovirus,Salovirus nordlandense,True,True,5,4,4
+103,Turkey calicivirus,JQ347522.1,Calicivirus,Galloanserae,Caliciviridae,Nacovirus,Nacovirus meleagridis,True,True,5,3,4
+104,Chicken calicivirus,KM254171.1,Calicivirus,Galloanserae,Caliciviridae,Bavovirus,Bavovirus bavariaense,True,True,4,1,4
+105,Goose calicivirus,NC_024078.1,Calicivirus,Galloanserae,,,,True,False,5,,
+110,Norwalk virus,AF504671.2,Calicivirus,Primate,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,2,5,4
+111,Norovirus GI,NC_001959.2,Calicivirus,Primate,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,2,5,4
+112,Norovirus GII,NC_029646.1,Calicivirus,Primate,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,3,5,4
+113,Tulane virus,EU391643.1,Calicivirus,Primate,Caliciviridae,Recovirus,Recovirus tulani,True,True,3,3,4
+114,Sapovirus GII,NC_006554.1,Calicivirus,Primate,Caliciviridae,Sapovirus,Sapovirus sapporoense,True,True,4,2,4
+115,Sapovirus GIV,AJ786349.2,Calicivirus,Primate,Caliciviridae,Sapovirus,Sapovirus sapporoense,True,True,2,2,4
+116,Sapovirus GV,KX000383.1,Calicivirus,Primate,Caliciviridae,Sapovirus,Sapovirus sapporoense,True,True,1,2,4
+118,Murine norovirus,JF320650.1,Calicivirus,Rodent,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,4,5,4
+119,Norovirus GV,NC_008311.1,Calicivirus,Rodent,Caliciviridae,Norovirus,Norovirus norwalkense,True,True,2,5,4
+120,Vesicular exanthema of swine virus,NC_002551.1,Calicivirus,Artiodactyl,Caliciviridae,Vesivirus,Vesivirus exanthema,True,True,5,3,4
+121,Porcine enteric calicivirus,NC_000940.1,Calicivirus,Artiodactyl,Caliciviridae,Sapovirus,Sapovirus sapporoense,True,True,2,2,4
+122,Calicivirus pig AB90,NC_012699.1,Calicivirus,Artiodactyl,,,,True,False,5,,
+123,St. Valerien swine virus,AB863586.1,Calicivirus,Artiodactyl,,,,True,False,1,,
+124,Human SARS coronavirus,NC_004718.3,Coronavirus,Pterobat,Coronaviridae,Betacoronavirus,Betacoronavirus pandemicum,True,True,4,4,5
+125,Bat coronavirus 133,DQ648794.1,Coronavirus,Vespbat,Coronaviridae,Betacoronavirus,Betacoronavirus tylonycteridis,True,True,2,4,5
+126,Bat coronavirus 1A,NC_010437.1,Coronavirus,Vespbat,Coronaviridae,Alphacoronavirus,Alphacoronavirus pusilli,True,True,1,2,5
+127,Bat coronavirus 1B,EU420137.1,Coronavirus,Vespbat,Coronaviridae,Alphacoronavirus,Alphacoronavirus pusilli,True,True,4,2,5
+128,Rhinolophus bat coronavirus HKU2,NC_009988.1,Coronavirus,Pterobat,Coronaviridae,Alphacoronavirus,Alphacoronavirus rhinolophi,True,True,5,2,5
+129,Bat coronavirus 512,NC_009657.1,Coronavirus,Vespbat,Coronaviridae,Alphacoronavirus,Alphacoronavirus scotophili,True,True,5,2,5
+130,Miniopterus bat coronavirus HKU8,NC_010438.1,Coronavirus,Vespbat,Coronaviridae,Alphacoronavirus,Alphacoronavirus miniopteri,True,True,5,2,5
+131,Bat coronavirus HKU9,NC_009021.1,Coronavirus,Pterobat,Coronaviridae,Betacoronavirus,Betacoronavirus rousetti,True,True,3,4,5
+132,Bat coronavirus HKU4,NC_009019.1,Coronavirus,Vespbat,Coronaviridae,Betacoronavirus,Betacoronavirus tylonycteridis,True,True,1,4,5
+133,Bat coronavirus HKU5,NC_009020.1,Coronavirus,Vespbat,Coronaviridae,Betacoronavirus,Betacoronavirus pipistrelli,True,True,5,4,5
+134,Bat coronavirus BM48-31,NC_014470.1,Coronavirus,Pterobat,,,,True,False,1,,
+135,Bat coronavirus HKU10,NC_018871.1,Coronavirus,Pterobat,Coronaviridae,Alphacoronavirus,Alphacoronavirus rousetti,True,True,2,2,5
+136,Bat coronavirus CDPHE15,NC_022103.1,Coronavirus,Vespbat,Coronaviridae,Alphacoronavirus,Alphacoronavirus myotis,True,True,4,2,5
+137,Bovine enteritic coronavirus,NC_003045.1,Coronavirus,Artiodactyl,Coronaviridae,Betacoronavirus,Betacoronavirus gravedinis,True,True,1,4,5
+138,Breda virus,NC_007447.1,Coronavirus,Artiodactyl,Tobaniviridae,Torovirus,Torovirus bovis,True,True,1,2,4
+139,Bovine respiratory coronavirus AH187,FJ938065.1,Coronavirus,Artiodactyl,Coronaviridae,Betacoronavirus,Betacoronavirus gravedinis,True,True,3,4,5
+140,Canine coronavirus,KC175340.1,Coronavirus,Carnivore,Coronaviridae,Alphacoronavirus,Alphacoronavirus suis,True,True,4,2,5
+141,Alphacoronavirus 2,HM245926.1,Coronavirus,Carnivore,,,,True,False,5,,
+142,Feline coronavirus,NC_002306.3,Coronavirus,Carnivore,Coronaviridae,Alphacoronavirus,Alphacoronavirus suis,True,True,2,2,5
+144,White bream virus,NC_008516.1,Coronavirus,Fish,Tobaniviridae,Bafinivirus,Bafinivirus bliccae,True,True,2,2,4
+145,Infectious bronchitis virus,NC_001451.1,Coronavirus,Galloanserae,Coronaviridae,Gammacoronavirus,Gammacoronavirus galli,True,True,4,3,5
+146,Turkey enteric coronavirus,NC_010800.1,Coronavirus,Galloanserae,Coronaviridae,Gammacoronavirus,Gammacoronavirus galli,True,True,5,3,5
+147,Wigeon coronavirus HKU20,NC_016995.1,Coronavirus,Galloanserae,Coronaviridae,Deltacoronavirus,Deltacoronavirus marecae,True,True,3,1,5
+149,Common-moorhen coronavirus HKU21,NC_016996.1,Coronavirus,Neoaves,Coronaviridae,Deltacoronavirus,Deltacoronavirus gallinulae,True,True,1,1,5
+150,Magpie-robin coronavirus HKU18,NC_016993.1,Coronavirus,Neoaves,,,,True,False,3,,
+151,Night-heron coronavirus HKU19,NC_016994.1,Coronavirus,Neoaves,Coronaviridae,Deltacoronavirus,Deltacoronavirus nycticoracis,True,True,1,1,5
+152,Sparrow coronavirus HKU17,NC_016992.1,Coronavirus,Neoaves,,,,True,False,5,,
+153,White-eye coronavirus HKU16,NC_016991.1,Coronavirus,Neoaves,Coronaviridae,Deltacoronavirus,Deltacoronavirus zosteropis,True,True,5,1,5
+154,Munia coronavirus HKU13,NC_011550.1,Coronavirus,Neoaves,Coronaviridae,Deltacoronavirus,Deltacoronavirus lonchurae,True,True,1,1,5
+155,Thrush coronavirus HKU12,NC_011549.1,Coronavirus,Neoaves,,,,True,False,4,,
+160,Human coronavirus 229E,NC_002645.1,Coronavirus,Primate,Coronaviridae,Alphacoronavirus,Alphacoronavirus chicagoense,True,True,4,2,5
+161,Human coronavirus OC43,KX344031.1,Coronavirus,Primate,Coronaviridae,Betacoronavirus,Betacoronavirus gravedinis,True,True,3,4,5
+162,Human coronavirus NL63,NC_005831.2,Coronavirus,Primate,Coronaviridae,Alphacoronavirus,Alphacoronavirus amsterdamense,True,True,1,2,5
+163,Human coronavirus HKU1,NC_006577.2,Coronavirus,Primate,Coronaviridae,Betacoronavirus,Betacoronavirus hongkongense,True,True,1,4,5
+164,Murine hepatitis virus,NC_001846.1,Coronavirus,Rodent,Coronaviridae,Betacoronavirus,Betacoronavirus muris,True,True,1,4,5
+165,Rat coronavirus,NC_012936.1,Coronavirus,Rodent,Coronaviridae,Betacoronavirus,Betacoronavirus muris,True,True,3,4,5
+166,Betacoronavirus HKU24,NC_026011.1,Coronavirus,Rodent,Coronaviridae,Betacoronavirus,Betacoronavirus ratti,True,True,4,4,5
+167,Porcine epidemic diarrhea virus,NC_003436.1,Coronavirus,Artiodactyl,Coronaviridae,Alphacoronavirus,Alphacoronavirus porci,True,True,1,2,5
+168,Porcine hemagglutinating encephalomyelitis virus,DQ011855.1,Coronavirus,Artiodactyl,Coronaviridae,Betacoronavirus,Betacoronavirus gravedinis,True,True,5,4,5
+169,Porcine torovirus,NC_022787.1,Coronavirus,Artiodactyl,Tobaniviridae,Torovirus,Torovirus suis,True,True,1,2,4
+170,Porcine coronavirus HKU15,NC_016990.2,Coronavirus,Artiodactyl,Coronaviridae,Deltacoronavirus,Deltacoronavirus suis,True,True,3,1,5
+171,Marburg marburgvirus,NC_001608.3,Filovirus,Pterobat,Filoviridae,Orthomarburgvirus,Orthomarburgvirus marburgense,True,True,4,2,2
+172,Zaire ebolavirus,NC_002549.1,Filovirus,Pterobat,Filoviridae,Orthoebolavirus,Orthoebolavirus zairense,True,True,1,4,2
+177,Lloviu cuevavirus,NC_016144.1,Filovirus,Vespbat,Filoviridae,Cuevavirus,Cuevavirus lloviuense,True,True,5,5,2
+178,Pronghorn antelope pestivirus,NC_024018.2,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus antilocaprae,True,True,3,5,2
+179,Entebbe bat virus,NC_008718.1,Flavivirus,Vespbat,Flaviviridae,Orthoflavivirus,Orthoflavivirus entebbeense,True,True,4,3,4
+180,Sokoluk virus,NC_026624.1,Flavivirus,Vespbat,Flaviviridae,Orthoflavivirus,Orthoflavivirus entebbeense,True,True,2,3,4
+181,Yokose virus,NC_005039.1,Flavivirus,Vespbat,Flaviviridae,Orthoflavivirus,Orthoflavivirus yokoseense,True,True,3,3,4
+182,Montana myotis leukoencephalitis virus,NC_004119.1,Flavivirus,Vespbat,Flaviviridae,Orthoflavivirus,Orthoflavivirus montanaense,True,True,1,3,4
+183,Rio Bravo virus,NC_003675.1,Flavivirus,Vespbat,Flaviviridae,Orthoflavivirus,Orthoflavivirus bravoense,True,True,4,3,4
+184,Tamana bat virus,NC_003996.1,Flavivirus,Vespbat,Flaviviridae,Tamanavirus,Tamanavirus parnelli,True,True,1,5,4
+185,Pestivirus Burdur,KM408491.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus aydinense,True,True,2,5,2
+186,Sepik virus,NC_008719.1,Flavivirus,Artiodactyl,Flaviviridae,Orthoflavivirus,Orthoflavivirus sepikense,True,True,1,3,4
+187,Louping ill virus,NC_001809.1,Flavivirus,Artiodactyl,Flaviviridae,Orthoflavivirus,Orthoflavivirus loupingi,True,True,3,3,4
+188,Border disease virus,NC_003679.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus ovis,True,True,2,5,2
+189,Bovine hepacivirus,NC_026797.1,Flavivirus,Artiodactyl,Hepaciviridae,Orthohepacivirus,Orthohepacivirus bovis,True,True,2,1,1
+190,Bovine viral diarrhea virus 1,NC_001461.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus bovis,True,True,2,5,2
+191,Bovine viral diarrhea virus 2,NC_002032.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus tauri,True,True,5,5,2
+192,Bovine viral diarrhea virus 3,NC_012812.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus brazilense,True,True,4,5,2
+193,Pestivirus strain Aydin/04-TR,NC_018713.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus aydinense,True,True,4,5,2
+195,Bagaza virus,NC_012534.1,Flavivirus,Galloanserae,Flaviviridae,Orthoflavivirus,Orthoflavivirus bagazaense,True,True,5,3,4
+196,Pestivirus Giraffe-1,NC_003678.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus giraffae,True,True,4,5,2
+197,Aedes flavivirus,NC_012932.1,Flavivirus,Insect,,,,True,False,2,,
+198,Cell fusing agent virus,NC_001564.2,Flavivirus,Insect,Flaviviridae,Orthoflavivirus,Orthoflavivirus iunctionis,True,True,3,3,4
+199,Chaoyang virus,NC_017086.1,Flavivirus,Insect,,,,True,False,5,,
+200,Culex flavivirus,NC_008604.2,Flavivirus,Insect,,,,True,False,5,,
+201,Donggang virus,NC_016997.1,Flavivirus,Insect,,,,True,False,2,,
+202,Kamiti River virus,NC_005064.1,Flavivirus,Insect,,,,True,False,3,,
+203,Mercadeo virus,NC_027819.1,Flavivirus,Insect,,,,True,False,5,,
+204,Mosquito flavivirus,NC_021069.1,Flavivirus,Insect,,,,True,False,1,,
+205,Parramatta River virus,NC_027817.1,Flavivirus,Insect,,,,True,False,4,,
+206,Quang Binh virus,NC_012671.1,Flavivirus,Insect,,,,True,False,3,,
+207,Paraiso Escondido virus,NC_027999.1,Flavivirus,Insect,,,,True,False,4,,
+208,Ilheus virus,NC_009028.2,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus ilheusense,True,True,2,3,4
+209,Japanese encephalitis virus,NC_001437.1,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus japonicum,True,True,2,3,4
+210,Murray Valley encephalitis virus,NC_000943.1,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus murrayense,True,True,4,3,4
+211,St. Louis encephalitis virus,NC_007580.2,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus louisense,True,True,5,3,4
+212,Usutu virus,NC_006551.1,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus usutuense,True,True,4,3,4
+213,West Nile virus,NC_001563.2,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus nilense,True,True,5,3,4
+214,Kama virus,NC_023439.1,Flavivirus,Neoaves,,,,True,False,2,,
+215,Tyuleniy virus,NC_023424.1,Flavivirus,Neoaves,Flaviviridae,Orthoflavivirus,Orthoflavivirus tyuleniyense,True,True,3,3,4
+231,Dengue virus 1,NC_001477.1,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus denguei,True,True,2,3,4
+232,Dengue virus 2,NC_001474.2,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus denguei,True,True,1,3,4
+233,Dengue virus 3,NC_001475.2,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus denguei,True,True,4,3,4
+234,Dengue virus 4,NC_002640.1,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus denguei,True,True,1,3,4
+235,Yellow fever virus,NC_002031.1,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus flavi,True,True,5,3,4
+236,Kyasanur forest disease virus,JF416960.1,Flavivirus,Primate,Flaviviridae,Orthoflavivirus,Orthoflavivirus kyasanurense,True,True,5,3,4
+237,GB virus C,NC_001710.1,Flavivirus,Primate,Hepaciviridae,Pegivirus,Pegivirus hominis,True,True,4,5,1
+238,Hepatitis C virus,NC_004102.1,Flavivirus,Primate,Hepaciviridae,Orthohepacivirus,Orthohepacivirus hominis,True,True,1,1,1
+239,Human pegivirus 2,NC_027998.2,Flavivirus,Primate,Hepaciviridae,Pegivirus,Pegivirus columbiaense,True,True,5,5,1
+240,Pegivirus A,NC_001837.1,Flavivirus,Primate,Hepaciviridae,Pegivirus,Pegivirus platyrrhini,True,True,2,5,1
+241,Simian pegivirus,NC_024377.1,Flavivirus,Primate,Hepaciviridae,Pegivirus,Pegivirus platyrrhini,True,True,4,5,1
+242,Aroa virus,NC_009026.2,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus aroaense,True,True,4,3,4
+243,Omsk hemorrhagic fever virus,NC_005062.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus omskense,True,True,5,3,4
+244,Powassan virus,NC_003687.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus powassanense,True,True,3,3,4
+245,Tick-borne encephalitis virus,NC_001672.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus neudoerflense,True,True,2,3,4
+246,Apoi virus,NC_003676.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus apoiense,True,True,2,3,4
+247,Jutiapa virus,NC_026620.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus jutiapaense,True,True,4,3,4
+248,Modoc virus,NC_003635.1,Flavivirus,Rodent,Flaviviridae,Orthoflavivirus,Orthoflavivirus modocense,True,True,3,3,4
+249,Norway rat hepacivirus 1,NC_025672.1,Flavivirus,Rodent,Hepaciviridae,Orthohepacivirus,Orthohepacivirus ratti,True,True,5,1,1
+250,Norway rat hepacivirus 2,NC_025673.1,Flavivirus,Rodent,Hepaciviridae,Orthohepacivirus,Orthohepacivirus norvegici,True,True,2,1,1
+251,Norway rat pegivirus,NC_025679.1,Flavivirus,Rodent,,,,True,False,5,,
+252,Norway rat pestivirus,NC_025677.1,Flavivirus,Rodent,,,,True,False,3,,
+253,Rodent hepacivirus,NC_021153.1,Flavivirus,Rodent,Hepaciviridae,Orthohepacivirus,Orthohepacivirus peromysci,True,True,2,1,1
+254,Rodent pegivirus,NC_021154.1,Flavivirus,Rodent,Hepaciviridae,Pegivirus,Pegivirus neotomae,True,True,5,5,1
+255,Classical swine fever virus,NC_002657.1,Flavivirus,Artiodactyl,Pestiviridae,Orthopestivirus,Orthopestivirus suis,True,True,5,5,2
+256,"Hepatitis E virus, GT4",AB097811.1,Hepevirus,Artiodactyl,Hepeviridae,Paslahepevirus,Paslahepevirus balayani,True,True,3,2,5
+257,"Hepatitis E virus, GT3",EU375463.1,Hepevirus,Artiodactyl,Hepeviridae,Paslahepevirus,Paslahepevirus balayani,True,True,4,2,5
+258,"Hepatitis E virus, GT1",M73218.1,Hepevirus,Primate,Hepeviridae,Paslahepevirus,Paslahepevirus balayani,True,True,3,2,5
+259,"Hepatitis E virus, GT2",M74506.1,Hepevirus,Primate,Hepeviridae,Paslahepevirus,Paslahepevirus balayani,True,True,5,2,5
+260,Avian hepatitis E virus,NC_023425.1,Hepevirus,Galloanserae,Hepeviridae,Avihepevirus,Avihepevirus magniiecur,True,True,3,3,5
+261,Cutthroat trout virus,NC_015521.1,Hepevirus,Fish,Hepeviridae,Piscihepevirus,Piscihepevirus heenan,True,True,3,1,5
+262,Bat hepevirus,NC_018382.1,Hepevirus,Vespbat,Hepeviridae,Chirohepevirus,Chirohepevirus eptesici,True,True,1,5,5
+263,Achimota virus 1,NC_025403.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus achimotaense,True,True,4,5,3
+264,Achimota virus 2,NC_025404.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus accraense,True,True,2,5,3
+265,Bat Paramyxovirus Eid_hel,NC_025256.1,Paramyxovirus,Pterobat,Paramyxoviridae,Henipavirus,Henipavirus ghanaense,True,True,1,3,3
+266,Cedar virus,NC_025351.1,Paramyxovirus,Pterobat,Paramyxoviridae,Henipavirus,Henipavirus cedarense,True,True,3,3,3
+267,Hendra virus,NC_001906.3,Paramyxovirus,Pterobat,Paramyxoviridae,Henipavirus,Henipavirus hendraense,True,True,3,3,3
+268,Mapuera virus,NC_009489.1,Paramyxovirus,Vespbat,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus mapueraense,True,True,2,4,3
+269,Menangle virus,NC_007620.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus menangleense,True,True,4,5,3
+270,Nipah virus,NC_002728.1,Paramyxovirus,Pterobat,Paramyxoviridae,Henipavirus,Henipavirus nipahense,True,True,5,3,3
+271,Sosuga virus,NC_025343.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus sosugaense,True,True,1,5,3
+272,Tioman virus,NC_004074.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus tiomanense,True,True,4,5,3
+273,Tuhoko virus 1,NC_025410.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus guangdongense,True,True,2,5,3
+274,Tuhoko virus 2,NC_025348.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus cantonense,True,True,3,5,3
+275,Tuhoko virus 3,NC_025350.1,Paramyxovirus,Pterobat,Paramyxoviridae,Pararubulavirus,Pararubulavirus hongkongi,True,True,5,5,3
+276,Bovine parainfluenza virus 3,NC_002161.1,Paramyxovirus,Artiodactyl,Paramyxoviridae,Respirovirus,Respirovirus bovis,True,True,3,1,3
+277,Bovine respiratory syncytial virus,NC_001989.1,Paramyxovirus,Artiodactyl,Pneumoviridae,Orthopneumovirus,Orthopneumovirus bovis,True,True,4,5,1
+278,Peste-des-petits-ruminants virus,NC_006383.2,Paramyxovirus,Artiodactyl,Paramyxoviridae,Morbillivirus,Morbillivirus caprinae,True,True,1,3,3
+279,Rinderpest virus,NC_006296.2,Paramyxovirus,Artiodactyl,Paramyxoviridae,Morbillivirus,Morbillivirus pecoris,True,True,2,3,3
+280,Canine distemper virus,NC_001921.1,Paramyxovirus,Carnivore,Paramyxoviridae,Morbillivirus,Morbillivirus canis,True,True,4,3,3
+281,Canine pneumovirus,NC_025344.1,Paramyxovirus,Carnivore,Pneumoviridae,Orthopneumovirus,Orthopneumovirus muris,True,True,3,5,1
+282,Parainfluenza virus 5,NC_006430.1,Paramyxovirus,Carnivore,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus mammalis,True,True,3,4,3
+283,Phocine distemper virus,NC_028249.1,Paramyxovirus,Carnivore,Paramyxoviridae,Morbillivirus,Morbillivirus phocae,True,True,3,3,3
+285,Feline morbillivirus,NC_025264.1,Paramyxovirus,Carnivore,Paramyxoviridae,Morbillivirus,Morbillivirus felis,True,True,2,3,3
+286,Atlantic salmon paramyxovirus,NC_025360.1,Paramyxovirus,Fish,Paramyxoviridae,Aquaparamyxovirus,Aquaparamyxovirus salmonis,True,True,1,2,3
+287,Avian metapneumovirus,NC_007652.1,Paramyxovirus,Galloanserae,Pneumoviridae,Metapneumovirus,Metapneumovirus avis,True,True,1,4,1
+288,Avian paramyxovirus 12,NC_025363.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Orthoavulavirus,Orthoavulavirus italiense,True,True,5,1,3
+289,Avian paramyxovirus 3,NC_025373.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Paraavulavirus,Paraavulavirus wisconsinense,True,True,3,5,3
+290,Avian paramyxovirus 4,NC_019531.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Paraavulavirus,Paraavulavirus hongkongense,True,True,1,5,3
+291,Avian paramyxovirus 6,NC_003043.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Metaavulavirus,Metaavulavirus hongkongense,True,True,5,5,3
+292,Avian paramyxovirus 7,NC_025347.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Metaavulavirus,Metaavulavirus tennessense,True,True,1,5,3
+293,Avian paramyxovirus 8,NC_025374.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Metaavulavirus,Metaavulavirus delawarense,True,True,3,5,3
+294,Avian paramyxovirus 9,NC_025390.1,Paramyxovirus,Galloanserae,Paramyxoviridae,Orthoavulavirus,Orthoavulavirus newyorkense,True,True,4,1,3
+295,Goose paramyxovirus SF02,NC_005036.1,Paramyxovirus,Galloanserae,,,,True,False,1,,
+296,Avian paramyxovirus 11,NC_025407.1,Paramyxovirus,Neoaves,Paramyxoviridae,Metaavulavirus,Metaavulavirus galliense,True,True,5,5,3
+297,Avian paramyxovirus 5,NC_025361.1,Paramyxovirus,Neoaves,Paramyxoviridae,Metaavulavirus,Metaavulavirus kunitachiense,True,True,1,5,3
+298,Avian paramyxovirus penguin,NC_025349.3,Paramyxovirus,Neoaves,Paramyxoviridae,Metaavulavirus,Metaavulavirus falklandense,True,True,3,5,3
+299,Newcastle disease virus,NC_002617.1,Paramyxovirus,Neoaves,Paramyxoviridae,Orthoavulavirus,Orthoavulavirus javaense,True,True,3,1,3
+301,Human metapneumovirus,NC_004148.2,Paramyxovirus,Primate,Pneumoviridae,Metapneumovirus,Metapneumovirus hominis,True,True,2,4,1
+302,Human parainfluenza virus 1,NC_003461.1,Paramyxovirus,Primate,Paramyxoviridae,Respirovirus,Respirovirus laryngotracheitidis,True,True,4,1,3
+303,Human parainfluenza virus 2,NC_003443.1,Paramyxovirus,Primate,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus laryngotracheitidis,True,True,1,4,3
+304,Human parainfluenza virus 3,NC_001796.2,Paramyxovirus,Primate,Paramyxoviridae,Respirovirus,Respirovirus pneumoniae,True,True,4,1,3
+305,Human respiratory syncytial virus,NC_001781.1,Paramyxovirus,Primate,Pneumoviridae,Orthopneumovirus,Orthopneumovirus hominis,True,True,3,5,1
+306,Measles virus,NC_001498.1,Paramyxovirus,Primate,Paramyxoviridae,Morbillivirus,Morbillivirus hominis,True,True,1,3,3
+307,Mumps virus,NC_002200.1,Paramyxovirus,Primate,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus parotitidis,True,True,2,4,3
+308,Simian virus 41,NC_006428.1,Paramyxovirus,Primate,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus simiae,True,True,5,4,3
+311,Beilong virus,NC_007803.1,Paramyxovirus,Rodent,Paramyxoviridae,Jeilongvirus,Jeilongvirus beilongi,True,True,1,2,3
+312,J-virus,NC_007454.1,Paramyxovirus,Rodent,Paramyxoviridae,Jeilongvirus,Jeilongvirus queenslandense,True,True,4,2,3
+313,Mojiang virus,NC_025352.1,Paramyxovirus,Rodent,Paramyxoviridae,Parahenipavirus,Parahenipavirus mojiangense,True,True,4,2,3
+314,Mossman virus,NC_005339.1,Paramyxovirus,Rodent,Paramyxoviridae,Narmovirus,Narmovirus mossmanense,True,True,1,5,3
+315,Murine pneumonia virus,NC_006579.1,Paramyxovirus,Rodent,Pneumoviridae,Orthopneumovirus,Orthopneumovirus muris,True,True,2,5,1
+316,Nariva virus,NC_017937.1,Paramyxovirus,Rodent,Paramyxoviridae,Narmovirus,Narmovirus narivaense,True,True,1,5,3
+317,Sendai virus,NC_001552.1,Paramyxovirus,Rodent,Paramyxoviridae,Respirovirus,Respirovirus muris,True,True,1,1,3
+318,Tailam virus,NC_025355.1,Paramyxovirus,Rodent,Paramyxoviridae,Jeilongvirus,Jeilongvirus tailamense,True,True,2,2,3
+320,Porcine parainfluenza virus 1,NC_025402.1,Paramyxovirus,Artiodactyl,Paramyxoviridae,Respirovirus,Respirovirus suis,True,True,5,1,3
+321,Porcine rubulavirus,NC_009640.1,Paramyxovirus,Artiodactyl,Paramyxoviridae,Orthorubulavirus,Orthorubulavirus suis,True,True,3,4,3
+322,African bat icavirus A,NC_026470.1,Picornavirus,Pterobat,Picornaviridae,Mischivirus,Mischivirus cica,True,True,1,2,2
+323,Bat hepatovirus,NC_028366.1,Picornavirus,Vespbat,Picornaviridae,Hepatovirus,Hepatovirus hedgi,True,True,4,5,2
+324,Bat picornavirus 1,NC_015940.1,Picornavirus,Vespbat,,,,True,False,2,,
+325,Bat picornavirus 2,NC_015941.1,Picornavirus,Vespbat,,,,True,False,2,,
+326,Bat picornavirus 3,NC_015934.1,Picornavirus,Pterobat,,,,True,False,2,,
+327,Ia io picornavirus 1,JQ814852.1,Picornavirus,Vespbat,,,,True,False,3,,
+328,Miniopterus schreibersii picornavirus 1,JQ814851.1,Picornavirus,Vespbat,Picornaviridae,Mischivirus,Mischivirus acombewi,True,True,4,2,2
+329,Foot-and-mouth disease virus - type A,NC_004004.1,Picornavirus,Artiodactyl,Picornaviridae,Aphthovirus,Aphthovirus vesiculae,True,True,5,2,2
+330,Canine kobuvirus 1,KM068050.1,Picornavirus,Carnivore,Picornaviridae,Kobuvirus,Kobuvirus aichi,True,True,1,5,2
+331,Ferret kobuvirus,KF006985.1,Picornavirus,Carnivore,Picornaviridae,Kobuvirus,Kobuvirus bejaponia,True,True,1,5,2
+332,Phopivirus,NC_027818.1,Picornavirus,Carnivore,Picornaviridae,Hepatovirus,Hepatovirus bephopi,True,True,2,5,2
+333,Seal picornavirus type 1,NC_009891.1,Picornavirus,Carnivore,Picornaviridae,Aquamavirus,Aquamavirus apinni,True,True,2,2,2
+334,Feline kobuvirus,KJ958930.1,Picornavirus,Carnivore,Picornaviridae,Kobuvirus,Kobuvirus aichi,True,True,4,5,2
+335,Feline picornavirus,NC_016156.1,Picornavirus,Carnivore,,,,True,False,4,,
+336,Feline sakobuvirus A,NC_022802.1,Picornavirus,Carnivore,Picornaviridae,Sakobuvirus,Sakobuvirus aportufeli,True,True,4,2,2
+337,Fathead minnow picornavirus,NC_023437.1,Picornavirus,Fish,Picornaviridae,Limnipivirus,Limnipivirus cefahemi,True,True,2,1,2
+338,Avian encephalomyelitis virus,NC_003990.1,Picornavirus,Galloanserae,Picornaviridae,Tremovirus,Tremovirus aetremori,True,True,2,5,2
+339,Avisivirus Pf-CHK1/AsV,NC_028970.1,Picornavirus,Galloanserae,,,,True,False,4,,
+340,Chicken gallivirus 1,NC_024770.1,Picornavirus,Galloanserae,Picornaviridae,Gallivirus,Gallivirus afowli,True,True,2,4,2
+341,Chicken megrivirus,NC_023857.1,Picornavirus,Galloanserae,Picornaviridae,Megrivirus,Megrivirus chigalli,True,True,3,4,2
+342,Chicken orivirus 1,NC_025432.1,Picornavirus,Galloanserae,Picornaviridae,Orivirus,Orivirus aoroshaza,True,True,1,1,2
+343,Chicken picornavirus 1,NC_024765.1,Picornavirus,Galloanserae,,,,True,False,3,,
+344,Chicken picornavirus 2,NC_024766.1,Picornavirus,Galloanserae,Picornaviridae,Avisivirus,Avisivirus begallu,True,True,3,3,2
+345,Chicken picornavirus 3,NC_024767.1,Picornavirus,Galloanserae,Picornaviridae,Avisivirus,Avisivirus cechici,True,True,2,3,2
+346,Chicken picornavirus 4,NC_024768.1,Picornavirus,Galloanserae,,,,True,False,1,,
+347,Chicken picornavirus 5,NC_024769.1,Picornavirus,Galloanserae,Picornaviridae,Megrivirus,Megrivirus chigalli,True,True,2,4,2
+348,Chicken proventriculitis virus,KJ690629.1,Picornavirus,Galloanserae,,,,True,False,2,,
+349,Chicken sicinivirus JSY,NC_028380.1,Picornavirus,Galloanserae,Picornaviridae,Sicinivirus,Sicinivirus ahiberni,True,True,3,2,2
+350,Duck hepatitis A virus,NC_008250.2,Picornavirus,Galloanserae,Picornaviridae,Avihepatovirus,Avihepatovirus ahepati,True,True,4,2,2
+351,Duck megrivirus,NC_024120.1,Picornavirus,Galloanserae,Picornaviridae,Megrivirus,Megrivirus aturhepa,True,True,2,4,2
+352,Duck picornavirus GL/12,NC_023985.1,Picornavirus,Galloanserae,Picornaviridae,Aalivirus,Aalivirus apekidu,True,True,5,4,2
+353,Gallivirus Pf-CHK1/GV,NC_028964.1,Picornavirus,Galloanserae,,,,True,False,2,,
+354,Phacovirus Pf-CHK1/PhV,KT880670.1,Picornavirus,Galloanserae,Picornaviridae,Anativirus,Anativirus biphaco,True,True,1,1,2
+355,Sicinivirus A,NC_023861.1,Picornavirus,Galloanserae,Picornaviridae,Sicinivirus,Sicinivirus ahiberni,True,True,4,2,2
+356,Lesavirus 1,NC_026315.1,Picornavirus,Primate,Picornaviridae,Malagasivirus,Malagasivirus alphalesa,True,True,3,3,2
+357,Lesavirus 2,NC_026316.1,Picornavirus,Primate,Picornaviridae,Malagasivirus,Malagasivirus betalesa,True,True,5,3,2
+358,Falcovirus A1,NC_026921.1,Picornavirus,Neoaves,Picornaviridae,Harkavirus,Harkavirus alfoldi,True,True,1,4,2
+359,Oscivirus A1,NC_014412.1,Picornavirus,Neoaves,Picornaviridae,Oscivirus,Oscivirus ahokorobi,True,True,4,4,2
+360,Enterovirus A71,KU254596.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus alphacoxsackie,True,True,2,1,2
+361,Human enterovirus 107,AB426609.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus betacoxsackie,True,True,4,1,2
+362,Human poliovirus 2,KJ170575.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus coxsackiepol,True,True,4,1,2
+363,Human rhinovirus B52,FJ445188.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus betarhino,True,True,4,1,2
+364,Rhinovirus A,NC_001617.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus alpharhino,True,True,3,1,2
+365,Rhinovirus C,NC_009996.1,Picornavirus,Primate,Picornaviridae,Enterovirus,Enterovirus cerhino,True,True,4,1,2
+366,Salivirus CH,JN379039.1,Picornavirus,Primate,Picornaviridae,Salivirus,Salivirus aklasse,True,True,1,5,2
+368,American bat vesiculovirus TFFN-2013,NC_022755.1,Rhabdovirus,Vespbat,Rhabdoviridae,Chiroprhavirus,Chiroprhavirus epitesicus,True,True,5,5,1
+369,Lagos bat virus,NC_020807.1,Rhabdovirus,Pterobat,Rhabdoviridae,Lyssavirus,Lyssavirus lagos,True,True,1,1,1
+370,Duvenhage virus,NC_020810.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus duvenhage,True,True,1,1,1
+371,European bat lyssavirus 1,NC_009527.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus hamburg,True,True,3,1,1
+372,European bat lyssavirus 2,NC_009528.2,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus helsinki,True,True,2,1,1
+374,Aravan virus,NC_020808.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus aravan,True,True,5,1,1
+375,Khujand virus,NC_025385.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus khujand,True,True,5,1,1
+376,Irkut virus,NC_020809.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus irkut,True,True,3,1,1
+377,West Caucasian bat virus,NC_025377.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus caucasicus,True,True,3,1,1
+379,Shimoni bat virus,NC_025365.1,Rhabdovirus,Pterobat,Rhabdoviridae,Lyssavirus,Lyssavirus shimoni,True,True,5,1,1
+380,Bokeloh bat lyssavirus,NC_025251.1,Rhabdovirus,Vespbat,Rhabdoviridae,Lyssavirus,Lyssavirus bokeloh,True,True,3,1,1
+381,Fikirini bat rhabdovirus,NC_025341.1,Rhabdovirus,Pterobat,Rhabdoviridae,Ledantevirus,Ledantevirus fikirini,True,True,5,1,1
+382,Tibrogargan virus,NC_020804.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Tibrovirus,Tibrovirus tibrogargan,True,True,5,3,1
+383,Coastal Plains virus,NC_025397.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Tibrovirus,Tibrovirus coastal,True,True,1,3,1
+384,Bovine ephemeral fever virus,NC_002526.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Ephemerovirus,Ephemerovirus febris,True,True,1,3,1
+385,Kimberley virus,NC_025396.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Ephemerovirus,Ephemerovirus kimberley,True,True,4,3,1
+386,Vesicular stomatitis Indiana virus,NC_001560.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Vesiculovirus,Vesiculovirus indiana,True,True,2,1,1
+387,Vesicular stomatitis New Jersey virus,NC_024473.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Vesiculovirus,Vesiculovirus newjersey,True,True,3,1,1
+388,Vesicular stomatitis Alagoas virus,NC_025353.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Vesiculovirus,Vesiculovirus alagoas,True,True,4,1,1
+389,Berrimah virus,NC_025358.1,Rhabdovirus,Artiodactyl,Rhabdoviridae,Ephemerovirus,Ephemerovirus berrimah,True,True,1,3,1
+390,"Rabies virus isolate RAC, complete genome.",JQ685901.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,5,1,1
+391,"Rabies virus isolate NC1234, complete genome.",JQ685967.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,3,1,1
+392,"Rabies virus isolate A10-0512, complete genome.",JQ685968.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,4,1,1
+393,"Rabies virus isolate CASK2, complete genome.",JQ685970.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,5,1,1
+394,"Rabies virus isolate RV437, complete genome.",KF154997.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,3,1,1
+395,"Rabies virus isolate RV2772, complete genome.",KF155002.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,1,1,1
+396,"Rabies virus isolate R2013-01, complete genome.",KF620489.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,2,1,1
+397,"Rabies virus isolate IP 7841/09, complete genome.",KM594039.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,5,1,1
+398,"Rabies virus strain 148/lib01041, complete genome",LN879481.2,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,2,1,1
+399,"Rabies virus isolate 13N0473AFX, complete genome.",KU198477.1,Rhabdovirus,Carnivore,Rhabdoviridae,Lyssavirus,Lyssavirus rabies,True,True,5,1,1
+401,Viral hemorrhagic septicemia virus,NC_000855.1,Rhabdovirus,Fish,Rhabdoviridae,Novirhabdovirus,Novirhabdovirus piscine,True,True,4,5,1
+402,Infectious hematopoietic necrosis virus,NC_001652.1,Rhabdovirus,Fish,Rhabdoviridae,Novirhabdovirus,Novirhabdovirus salmonid,True,True,1,5,1
+403,Hirame rhabdovirus,NC_005093.1,Rhabdovirus,Fish,Rhabdoviridae,Novirhabdovirus,Novirhabdovirus hirame,True,True,4,5,1
+404,Snakehead virus,NC_000903.1,Rhabdovirus,Fish,Rhabdoviridae,Novirhabdovirus,Novirhabdovirus snakehead,True,True,1,5,1
+405,Pike fry rhabdovirus,NC_025356.1,Rhabdovirus,Fish,Rhabdoviridae,Sprivivirus,Sprivivirus esox,True,True,2,3,1
+406,Siniperca chuatsi rhabdovirus,NC_008514.1,Rhabdovirus,Fish,Rhabdoviridae,Siniperhavirus,Siniperhavirus chuatsi,True,True,3,4,1
+407,Eel virus European X,NC_022581.1,Rhabdovirus,Fish,Rhabdoviridae,Perhabdovirus,Perhabdovirus anguilla,True,True,3,1,1
+408,Spring viraemia of carp virus,NC_002803.1,Rhabdovirus,Fish,Rhabdoviridae,Sprivivirus,Sprivivirus cyprinus,True,True,2,3,1
+409,Scophthalmus maximus rhabdovirus,NC_025387.1,Rhabdovirus,Fish,Rhabdoviridae,Scophrhavirus,Scophrhavirus maximus,True,True,5,2,1
+410,Perch rhabdovirus,NC_020803.1,Rhabdovirus,Fish,Rhabdoviridae,Perhabdovirus,Perhabdovirus perca,True,True,3,1,1
+411,Tench rhabdovirus S64,NC_025371.1,Rhabdovirus,Fish,Rhabdoviridae,Sprivivirus,Sprivivirus esox,True,True,5,3,1
+412,Grass carp rhabdovirus V76,NC_025376.1,Rhabdovirus,Fish,Rhabdoviridae,Sprivivirus,Sprivivirus esox,True,True,4,3,1
+413,Hybrid snakehead virus,KP876483.1,Rhabdovirus,Fish,Rhabdoviridae,Siniperhavirus,Siniperhavirus chuatsi,True,True,1,4,1
+414,Sunguru virus,NC_025401.1,Rhabdovirus,Galloanserae,Rhabdoviridae,Sunrhavirus,Sunrhavirus sunguru,True,True,5,5,1
+415,Drosophila obscura sigmavirus,NC_022580.1,Rhabdovirus,Insect,Rhabdoviridae,Sigmavirus,Sigmavirus obscura,True,True,2,5,1
+416,Drosophila melanogaster sigmavirus,NC_013135.1,Rhabdovirus,Insect,Rhabdoviridae,Sigmavirus,Sigmavirus melanogaster,True,True,4,5,1
+417,Spodoptera frugiperda rhabdovirus,NC_025382.1,Rhabdovirus,Insect,Rhabdoviridae,Betapaprhavirus,Betapaprhavirus frugiperda,True,True,1,1,1
+418,Culex tritaeniorhynchus rhabdovirus,NC_025384.1,Rhabdovirus,Insect,Rhabdoviridae,Merhavirus,Merhavirus tritaeniorhynchus,True,True,4,1,1
+420,Farmington virus,NC_025253.1,Rhabdovirus,Neoaves,Peribunyaviridae,Orthobunyavirus,Orthobunyavirus indianense,True,True,2,1,2
+443,Sonchus yellow net virus,NC_001615.3,Rhabdovirus,Plant,Rhabdoviridae,Betanucleorhabdovirus,Betanucleorhabdovirus retesonchi,True,True,1,3,1
+444,Lettuce necrotic yellows virus,NC_007642.1,Rhabdovirus,Plant,Rhabdoviridae,Alphacytorhabdovirus,Alphacytorhabdovirus lactucanecante,True,True,5,1,1
+445,Rice yellow stunt virus,NC_003746.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus oryzae,True,True,5,2,1
+446,Potato yellow dwarf virus,NC_016136.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus tuberosum,True,True,3,2,1
+447,Maize fine streak virus,NC_005974.1,Rhabdovirus,Plant,Rhabdoviridae,Gammanucleorhabdovirus,Gammanucleorhabdovirus maydis,True,True,4,4,1
+448,Eggplant mottled dwarf virus,NC_025389.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus melongenae,True,True,4,2,1
+449,Northern cereal mosaic virus,NC_002251.1,Rhabdovirus,Plant,Rhabdoviridae,Betacytorhabdovirus,Betacytorhabdovirus graminae,True,True,2,3,1
+450,Maize mosaic virus,NC_005975.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus maydis,True,True,4,2,1
+451,Maize Iranian mosaic virus,NC_011542.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus zeairanense,True,True,4,2,1
+452,Taro vein chlorosis virus,NC_006942.1,Rhabdovirus,Plant,Rhabdoviridae,Alphanucleorhabdovirus,Alphanucleorhabdovirus colocasiae,True,True,2,2,1
+453,Lettuce yellow mottle virus,NC_011532.1,Rhabdovirus,Plant,Rhabdoviridae,Alphacytorhabdovirus,Alphacytorhabdovirus lactumaculante,True,True,3,1,1
+454,Persimmon virus A,NC_018381.2,Rhabdovirus,Plant,Rhabdoviridae,Alphacytorhabdovirus,Alphacytorhabdovirus persimmon,True,True,2,1,1
+456,Isfahan virus,NC_020806.1,Rhabdovirus,Rodent,Rhabdoviridae,Vesiculovirus,Vesiculovirus isfahan,True,True,3,1,1
+458,Sagiyama virus,AB032553.1,Togavirus,Artiodactyl,Togaviridae,Alphavirus,Alphavirus getah,True,True,1,2,5
+459,Southern elephant seal virus,NC_016960.1,Togavirus,Carnivore,Togaviridae,Alphavirus,Alphavirus seal,True,True,3,2,5
+461,Salmon pancreas disease virus,NC_003930.1,Togavirus,Fish,Togaviridae,Alphavirus,Alphavirus salmon,True,True,4,2,5
+462,Eilat virus,NC_018615.1,Togavirus,Insect,Togaviridae,Alphavirus,Alphavirus eilat,True,True,1,2,5
+463,Babanki virus,HM147984.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus sindbis,True,True,2,2,5
+464,Eastern equine encephalitis virus,NC_003899.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus eastern,True,True,4,2,5
+465,Highlands J virus,NC_012561.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus highlandsj,True,True,1,2,5
+466,Madariaga virus,NC_023812.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus madariaga,True,True,2,2,5
+467,Ockelbo virus,M69205.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus sindbis,True,True,5,2,5
+468,Semliki Forest virus,NC_003215.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus semliki,True,True,5,2,5
+469,Sindbis virus,NC_001547.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus sindbis,True,True,1,2,5
+470,Western equine encephalitis virus,NC_003908.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus western,True,True,2,2,5
+471,Whataroa virus,NC_016961.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus whataroa,True,True,4,2,5
+472,Buggy Creek virus,HM147986.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus fortmorgan,True,True,3,2,5
+473,Fort Morgan virus,NC_013528.1,Togavirus,Neoaves,Togaviridae,Alphavirus,Alphavirus fortmorgan,True,True,3,2,5
+483,Rubella virus,NC_001545.2,Togavirus,Primate,Matonaviridae,Rubivirus,Rubivirus rubellae,True,True,2,5,1
+484,Chikungunya virus,NC_004162.2,Togavirus,Primate,Togaviridae,Alphavirus,Alphavirus chikungunya,True,True,5,2,5
+485,Una virus,HM147992.1,Togavirus,Primate,Togaviridae,Alphavirus,Alphavirus una,True,True,3,2,5
+486,Venezuelan equine encephalitis virus,NC_001449.1,Togavirus,Rodent,Togaviridae,Alphavirus,Alphavirus venezuelan,True,True,5,2,5
+487,Dromedary camel enterovirus,KP345887.1,Picornavirus,Artiodactyl,Picornaviridae,Enterovirus,Enterovirus idromi,True,True,4,1,2
+488,Hepatitis E virus,KJ496143.1,Hepevirus,Artiodactyl,Hepeviridae,Paslahepevirus,Paslahepevirus balayani,True,True,4,2,5
+489,Alpaca respiratory coronavirus,JQ410000.1,Coronavirus,Artiodactyl,Coronaviridae,Alphacoronavirus,Alphacoronavirus chicagoense,True,True,4,2,5
+490,Dromedary camel coronavirus HKU23,KF906249.1,Coronavirus,Artiodactyl,Coronaviridae,Betacoronavirus,Betacoronavirus gravedinis,True,True,1,4,5
+491,Camel alphacoronavirus,KT368910.1,Coronavirus,Artiodactyl,Coronaviridae,Alphacoronavirus,Alphacoronavirus chicagoense,True,True,2,2,5
+493,Hepatitis E virus rat,GU345042.1,Hepevirus,Rodent,Hepeviridae,Rocahepevirus,Rocahepevirus ratti,True,True,4,2,5
+494,Ferret hepatitis E virus,JN998606.1,Hepevirus,Carnivore,Hepeviridae,Rocahepevirus,Rocahepevirus ratti,True,True,5,2,5
+495,Bovine astrovirus B170/HK,NC_023632.1,Astrovirus,Artiodactyl,,,,True,False,5,,
+496,Bovine astrovirus B18/HK,NC_023631.1,Astrovirus,Artiodactyl,,,,True,False,2,,
+497,Bovine astrovirus B76/HK,NC_023629.1,Astrovirus,Artiodactyl,,,,True,False,5,,
+498,Bovine astrovirus CH13,NC_024498.1,Astrovirus,Artiodactyl,Astroviridae,Mamastrovirus,Mamastrovirus bovisencephalitidis,True,True,1,4,3
+499,Mamastrovirus 13,NC_002469.1,Astrovirus,Artiodactyl,Astroviridae,Mamastrovirus,Mamastrovirus ovis,True,True,2,4,3
+500,Dromedary astrovirus,NC_027711.1,Astrovirus,Artiodactyl,,,,True,False,3,,
+501,California sea lion astrovirus 2,NC_034975.1,Astrovirus,Carnivore,Astroviridae,Mamastrovirus,Mamastrovirus zalophi,True,True,1,4,3
+502,Canine astrovirus,NC_026814.1,Astrovirus,Carnivore,,,,True,False,3,,
+503,Feline astrovirus 2,NC_022249.1,Astrovirus,Carnivore,,,,True,False,2,,
+504,Feline astrovirus D1,NC_024701.1,Astrovirus,Carnivore,Astroviridae,Mamastrovirus,Mamastrovirus felis,True,True,1,4,3
+505,Mamastrovirus 10,NC_004579.1,Astrovirus,Carnivore,Astroviridae,Mamastrovirus,Mamastrovirus mustelae,True,True,2,4,3
+506,Mamastrovirus 2,KM017742.1,Astrovirus,Carnivore,Astroviridae,Mamastrovirus,Mamastrovirus felis,True,True,4,4,3
+507,Avastrovirus 1,NC_002470.1,Astrovirus,Galloanserae,Astroviridae,Avastrovirus,Avastrovirus meleagridis,True,True,4,2,3
+508,Avastrovirus 3,NC_005790.1,Astrovirus,Galloanserae,Astroviridae,Avastrovirus,Avastrovirus intestini,True,True,1,2,3
+509,Chicken astrovirus,NC_003790.1,Astrovirus,Galloanserae,Astroviridae,Avastrovirus,Avastrovirus galli,True,True,4,2,3
+510,Goose astrovirus,NC_034567.1,Astrovirus,Galloanserae,,,,True,False,2,,
+515,Astrovirus MLB1,NC_011400.1,Astrovirus,Primate,Astroviridae,Mamastrovirus,Mamastrovirus melbournense,True,True,5,4,3
+516,Astrovirus MLB2,NC_016155.1,Astrovirus,Primate,,,,True,False,5,,
+517,Astrovirus MLB3,NC_019028.1,Astrovirus,Primate,,,,True,False,2,,
+518,Astrovirus VA1,NC_013060.1,Astrovirus,Primate,Astroviridae,Mamastrovirus,Mamastrovirus virginiaense,True,True,5,4,3
+519,Astrovirus VA3,NC_019026.1,Astrovirus,Primate,,,,True,False,1,,
+520,Astrovirus VA4,NC_019027.1,Astrovirus,Primate,,,,True,False,1,,
+521,Bastrovirus 7,NC_035758.1,Astrovirus,Primate,,,,True,False,3,,
+522,Burkina Faso astrovirus,NC_024472.1,Astrovirus,Primate,,,,True,False,3,,
+523,HMO Astrovirus A,NC_013443.1,Astrovirus,Primate,,,,True,False,3,,
+524,Mamastrovirus 1,L23513.1,Astrovirus,Primate,Astroviridae,Mamastrovirus,Mamastrovirus hominis,True,True,5,4,3
+525,Bastrovirus BAS-3,NC_032484.1,Astrovirus,Rodent,,,,True,False,1,,
+526,Mouse astrovirus M-52/USA/2008,NC_015935.1,Astrovirus,Rodent,,,,True,False,3,,
+527,Murine astrovirus,NC_018702.1,Astrovirus,Rodent,,,,True,False,4,,
+528,Qinghai Himalayan marmot astrovirus 1,NC_033792.1,Astrovirus,Rodent,,,,True,False,3,,
+529,Qinghai Himalayan marmot astrovirus 2,NC_033821.1,Astrovirus,Rodent,,,,True,False,4,,
+531,Astrovirus wild boar/WBAstV-1/2011/HUN,NC_016896.1,Astrovirus,Artiodactyl,,,,True,False,3,,
+532,Mamastrovirus 3,NC_025379.1,Astrovirus,Artiodactyl,Astroviridae,Mamastrovirus,Mamastrovirus suisorientalis,True,True,5,4,3
+533,Porcine astrovirus 2,NC_023674.1,Astrovirus,Artiodactyl,,,,True,False,5,,
+534,Porcine astrovirus 3,NC_019494.1,Astrovirus,Artiodactyl,Astroviridae,Mamastrovirus,Mamastrovirus suisencephalomyelitidis,True,True,4,4,3
+535,Porcine astrovirus 4,NC_023675.1,Astrovirus,Artiodactyl,Astroviridae,Mamastrovirus,Mamastrovirus suisvulgaris,True,True,2,4,3
+536,Porcine astrovirus 5,NC_023636.1,Astrovirus,Artiodactyl,,,,True,False,3,,
