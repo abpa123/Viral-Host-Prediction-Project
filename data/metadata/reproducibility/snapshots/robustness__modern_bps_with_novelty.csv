@@ -1,0 +1,93 @@
+ictv_id,ictv_species,family,genus,virus_name,documented_reservoir,predicted_reservoir,bps,correct,eligible_exact_species_holdout,training_exact_species_overlap,training_species_overlap_any,training_genus_overlap,training_family_overlap,novelty
+ICTV20093851,Avihepevirus magniiecur,Hepeviridae,Avihepevirus,avian hepatitis E virus,Galloanserae,Galloanserae,0.7124459029597261,True,False,True,True,True,True,species_overlap
+ICTV19950816,Paslahepevirus balayani,Hepeviridae,Paslahepevirus,human hepatitis E virus genotype 1a,Primate,Primate,0.7134003879590843,True,False,True,True,True,True,species_overlap
+ICTV19750326,Rubivirus rubellae,Matonaviridae,Rubivirus,rubella virus,Primate,Primate,0.8230952755062274,True,False,True,True,True,True,species_overlap
+ICTV19710074,Alphavirus chikungunya,Togaviridae,Alphavirus,chikungunya virus,Primate,Primate,0.7061803359343902,True,False,True,True,True,True,species_overlap
+ICTV19710075,Alphavirus eastern,Togaviridae,Alphavirus,eastern equine encephalitis virus North American,Neoaves,Neoaves,0.9999124696425152,True,False,True,True,True,True,species_overlap
+ICTV19760568,Alphavirus everglades,Togaviridae,Alphavirus,Everglades virus; Venezuelan equine encephalitis virus II,Rodent,Rodent,0.6297977646307691,True,True,False,False,True,True,new_species_same_genus
+ICTV19991680,Alphavirus fortmorgan,Togaviridae,Alphavirus,Fort Morgan virus,Neoaves,Neoaves,0.998961919816482,True,False,True,True,True,True,species_overlap
+ICTV19911488,Alphavirus highlandsj,Togaviridae,Alphavirus,Highlands J virus,Neoaves,Neoaves,0.960047905157676,True,False,True,True,True,True,species_overlap
+ICTV20125921,Alphavirus madariaga,Togaviridae,Alphavirus,Madariaga virus; eastern equine encephalitis virus South American,Rodent,Neoaves,0.9999306101694182,False,False,True,True,True,True,species_overlap
+ICTV19710079,Alphavirus mucambo,Togaviridae,Alphavirus,Mucambo virus; Venezuelan equine encephalitis virus IIIA,Rodent,Neoaves,0.7569086266879418,False,True,False,False,True,True,new_species_same_genus
+ICTV19991672,Alphavirus negro,Togaviridae,Alphavirus,Rio Negro virus; Venezuelan equine encephalitis virus VI,Rodent,Neoaves,0.8581958181681767,False,True,False,False,True,True,new_species_same_genus
+ICTV19710081,Alphavirus pixuna,Togaviridae,Alphavirus,Pixuna virus; Venezuelan equine encephalitis virus IV,Rodent,Rodent,0.4250537619516776,True,True,False,False,True,True,new_species_same_genus
+ICTV20074713,Alphavirus tonate,Togaviridae,Alphavirus,Tonate virus; Venezuelan equine encephalitis virus IIIB,Neoaves,Neoaves,0.885856686593855,True,True,False,False,True,True,new_species_same_genus
+ICTV19710086,Alphavirus venezuelan,Togaviridae,Alphavirus,Venezuelan equine encephalitis virus; Venezuelan equine encephalitis virus IAB,Rodent,Rodent,0.582651535271995,True,False,True,True,True,True,species_overlap
+ICTV19710088,Alphavirus whataroa,Togaviridae,Alphavirus,Whataroa virus,Neoaves,Neoaves,0.988554972499317,True,False,True,True,True,True,species_overlap
+ICTV19790887,Orthoflavivirus bagazaense,Flaviviridae,Orthoflavivirus,Bagaza virus,Galloanserae,Galloanserae,0.6985025626043023,True,False,True,True,True,True,species_overlap
+ICTV19990820,Orthoflavivirus denguei,Flaviviridae,Orthoflavivirus,dengue virus type 2,Primate,Primate,0.997859710949468,True,False,True,True,True,True,species_overlap
+ICTV19710125,Orthoflavivirus flavi,Flaviviridae,Orthoflavivirus,yellow fever virus,Primate,Primate,0.7586140437975109,True,False,True,True,True,True,species_overlap
+ICTV19710106,Orthoflavivirus kyasanurense,Flaviviridae,Orthoflavivirus,Kyasanur Forest disease virus,Primate,Primate,0.6326234348732811,True,False,True,True,True,True,species_overlap
+ICTV19990839,Orthoflavivirus murrayense,Flaviviridae,Orthoflavivirus,Murray Valley encephalitis virus,Neoaves,Neoaves,0.8893296383310436,True,False,True,True,True,True,species_overlap
+ICTV19990858,Orthoflavivirus nilense,Flaviviridae,Orthoflavivirus,West Nile virus,Neoaves,Neoaves,0.9988308215562588,True,False,True,True,True,True,species_overlap
+ICTV19760635,Orthoflavivirus tyuleniyense,Flaviviridae,Orthoflavivirus,Tyuleniy virus,Neoaves,Neoaves,0.845228052233352,True,False,True,True,True,True,species_overlap
+ICTV19710120,Orthoflavivirus ugandaense,Flaviviridae,Orthoflavivirus,Uganda S virus,Rodent,Primate,0.5883340878249851,False,True,False,False,True,True,new_species_same_genus
+ICTV19910774,Orthohepacivirus hominis,Hepaciviridae,Orthohepacivirus,hepatitis C virus genotype 1a,Primate,Primate,0.8524039773915064,True,False,True,True,True,True,species_overlap
+ICTV20165301,Pegivirus columbiaense,Hepaciviridae,Pegivirus,human pegivirus 2; human hepegivirus,Primate,Primate,0.8655246516222541,True,False,True,True,True,True,species_overlap
+ICTV20165296,Pegivirus hominis,Hepaciviridae,Pegivirus,human pegivirus 1 genotype 2,Primate,Primate,0.9455600263037054,True,False,True,True,True,True,species_overlap
+ICTV19910248,Metaavulavirus delawarense,Paramyxoviridae,Metaavulavirus,avian paramyxovirus 8,Galloanserae,Galloanserae,0.7135619715951442,True,False,True,True,True,True,species_overlap
+ICTV20151030,Metaavulavirus falklandense,Paramyxoviridae,Metaavulavirus,avian paramyxovirus 10,Neoaves,Neoaves,0.779562704403392,True,False,True,True,True,True,species_overlap
+ICTV19910246,Metaavulavirus hongkongense,Paramyxoviridae,Metaavulavirus,avian paramyxovirus 6,Galloanserae,Galloanserae,0.8325677433529424,True,False,True,True,True,True,species_overlap
+ICTV19910245,Metaavulavirus kunitachiense,Paramyxoviridae,Metaavulavirus,avian paramyxovirus 5,Neoaves,Neoaves,0.7520215931899106,True,False,True,True,True,True,species_overlap
+ICTV19910247,Metaavulavirus tennessense,Paramyxoviridae,Metaavulavirus,avian paramyxovirus 7,Galloanserae,Galloanserae,0.7949337051172534,True,False,True,True,True,True,species_overlap
+ICTV19910244,Paraavulavirus hongkongense,Paramyxoviridae,Paraavulavirus,avian paramyxovirus 4,Galloanserae,Galloanserae,0.8422075205828532,True,False,True,True,True,True,species_overlap
+ICTV19710229,Respirovirus laryngotracheitidis,Paramyxoviridae,Respirovirus,human parainfluenza virus 1,Primate,Primate,0.8137855668009963,True,False,True,True,True,True,species_overlap
+ICTV19710231,Respirovirus pneumoniae,Paramyxoviridae,Respirovirus,human parainfluenza virus 3,Primate,Primate,0.8285580907866218,True,False,True,True,True,True,species_overlap
+ICTV19750163,Morbillivirus hominis,Paramyxoviridae,Morbillivirus,measles virus,Primate,Primate,0.7363752569236135,True,False,True,True,True,True,species_overlap
+ICTV19990434,Orthorubulavirus hominis,Paramyxoviridae,Orthorubulavirus,human parainfluenza virus 4a,Primate,Primate,0.4717343678909936,True,True,False,False,True,True,new_species_same_genus
+ICTV19950309,Orthorubulavirus laryngotracheitidis,Paramyxoviridae,Orthorubulavirus,human parainfluenza virus 2,Primate,Primate,0.9868022899009958,True,False,True,True,True,True,species_overlap
+ICTV19710227,Orthorubulavirus parotitidis,Paramyxoviridae,Orthorubulavirus,mumps virus,Primate,Primate,0.8702691157900897,True,False,True,True,True,True,species_overlap
+ICTV19910259,Metapneumovirus avis,Pneumoviridae,Metapneumovirus,avian metapneumovirus,Galloanserae,Rodent,0.8142811111964849,False,False,True,True,True,True,species_overlap
+ICTV20073072,Metapneumovirus hominis,Pneumoviridae,Metapneumovirus,human metapneumovirus,Primate,Primate,0.6159122870205198,True,False,True,True,True,True,species_overlap
+ICTV20165153,Ledantevirus kern,Rhabdoviridae,Ledantevirus,Kern Canyon virus,Vespbat,Pterobat,0.3518954271268206,False,True,False,False,True,True,new_species_same_genus
+ICTV20165154,Ledantevirus keuraliba,Rhabdoviridae,Ledantevirus,Keuraliba virus,Rodent,Pterobat,0.4043448146911055,False,True,False,False,True,True,new_species_same_genus
+ICTV19710311,Lyssavirus rabies,Rhabdoviridae,Lyssavirus,rabies virus,Vespbat,Carnivore,0.9996864394262248,False,False,True,True,True,True,species_overlap
+ICTV19990659,Orthohantavirus bayoui,Hantaviridae,Orthohantavirus,bayou virus,Rodent,Rodent,0.9772202791798612,True,True,False,False,True,True,new_species_same_genus
+ICTV19990663,Orthohantavirus carrizalense,Hantaviridae,Orthohantavirus,Carrizal virus,Rodent,Rodent,0.9937004945091984,True,True,False,False,True,True,new_species_same_genus
+ICTV20164779,Orthohantavirus chocloense,Hantaviridae,Orthohantavirus,Choclo virus,Rodent,Rodent,0.9992800522803568,True,True,False,False,True,True,new_species_same_genus
+ICTV19990661,Orthohantavirus delgaditoense,Hantaviridae,Orthohantavirus,Caño Delgadito virus,Rodent,Rodent,0.9998791250375731,True,True,False,False,True,True,new_species_same_genus
+ICTV19990666,Orthohantavirus khabarovskense,Hantaviridae,Orthohantavirus,Khabarovsk virus,Rodent,Rodent,0.9979494359034804,True,True,False,False,True,True,new_species_same_genus
+ICTV19950725,Orthohantavirus thailandense,Hantaviridae,Orthohantavirus,Anjozorobe virus,Rodent,Rodent,0.9996664477286084,True,True,False,False,True,True,new_species_same_genus
+ICTV19990627,Orthobunyavirus caraparuense,Peribunyaviridae,Orthobunyavirus,Caraparú virus,Primate,Artiodactyl,0.6910593552637715,False,True,False,False,True,True,new_species_same_genus
+ICTV19990647,Orthobunyavirus schmallenbergense,Peribunyaviridae,Orthobunyavirus,Schmallenberg virus,Artiodactyl,Rodent,0.4313046300155694,False,True,False,False,True,True,new_species_same_genus
+ICTV19990655,Orthobunyavirus turlockense,Peribunyaviridae,Orthobunyavirus,Turlock virus,Neoaves,Primate,0.387524785890311,False,True,False,False,True,True,new_species_same_genus
+ICTV20164804,Orthonairovirus kasokeroense,Nairoviridae,Orthonairovirus,Kasokero virus,Pterobat,Pterobat,0.4609255607162192,True,True,False,False,True,True,new_species_same_genus
+ICTV19710224,Betainfluenzavirus influenzae,Orthomyxoviridae,Betainfluenzavirus,influenza B virus,Primate,Primate,0.8235270401028187,True,True,False,False,False,False,unseen_family
+ICTV19870699,Gammainfluenzavirus influenzae,Orthomyxoviridae,Gammainfluenzavirus,influenza C virus,Primate,Primate,0.4462708498497654,True,True,False,False,False,False,unseen_family
+ICTV19952311,Betaarterivirus europensis,Arteriviridae,Betaarterivirus,porcine reproductive and respiratory syndrome virus 1,Artiodactyl,Rodent,0.407217962771217,False,True,False,False,False,False,unseen_family
+ICTV19952309,Gammaarterivirus lacdeh,Arteriviridae,Gammaarterivirus,lactate dehydrogenase-elevating virus,Rodent,Rodent,0.6677216442578118,True,True,False,False,False,False,unseen_family
+ICTV19950874,Alphacoronavirus chicagoense,Coronaviridae,Alphacoronavirus,human coronavirus 229E,Primate,Primate,0.6300816346921513,True,False,True,True,True,True,species_overlap
+ICTV20083207,Alphacoronavirus amsterdamense,Coronaviridae,Alphacoronavirus,human coronavirus NL63,Primate,Primate,0.8229991643944441,True,False,True,True,True,True,species_overlap
+ICTV20093523,Betacoronavirus gravedinis,Coronaviridae,Betacoronavirus,human coronavirus OC43,Primate,Primate,0.6097999783472298,True,False,True,True,True,True,species_overlap
+ICTV20083206,Betacoronavirus hongkongense,Coronaviridae,Betacoronavirus,human coronavirus HKU1,Primate,Primate,0.9257444579700124,True,False,True,True,True,True,species_overlap
+ICTV20093530,Gammacoronavirus galli,Coronaviridae,Gammacoronavirus,infectious bronchitis virus,Galloanserae,Galloanserae,0.9178768422164426,True,False,True,True,True,True,species_overlap
+ICTV19950817,Norovirus norwalkense,Caliciviridae,Norovirus,Norwalk virus,Primate,Primate,0.983591370530018,True,False,True,True,True,True,species_overlap
+ICTV19981213,Sapovirus sapporoense,Caliciviridae,Sapovirus,Sapporo virus,Primate,Primate,0.9292202585234146,True,False,True,True,True,True,species_overlap
+ICTV19951533,Cardiovirus rueckerti,Picornaviridae,Cardiovirus,cardiovirus A1; encephalomyocarditis virus 1,Rodent,Carnivore,0.650937559437776,False,True,False,False,False,True,unseen_genus_same_family
+ICTV19991245,Cardiovirus theileri,Picornaviridae,Cardiovirus,cardiovirus B1; Theiler's murine encephalomyeltits virus,Rodent,Galloanserae,0.619450459664198,False,True,False,False,False,True,unseen_genus_same_family
+ICTV20125892,Cosavirus asiani,Picornaviridae,Cosavirus,cosavirus A1,Primate,Pterobat,0.4648209359625319,False,True,False,False,False,True,unseen_genus_same_family
+ICTV19991260,Teschovirus asilesi,Picornaviridae,Teschovirus,teschovirus A1; porcine teschovirus 1,Artiodactyl,Artiodactyl,0.621805762062373,True,True,False,False,False,True,unseen_genus_same_family
+ICTV19991248,Enterovirus betacoxsackie,Picornaviridae,Enterovirus,coxsackievirus B3,Primate,Primate,0.9842507511793578,True,False,True,True,True,True,species_overlap
+ICTV19991257,Enterovirus betarhino,Picornaviridae,Enterovirus,rhinovirus B3,Primate,Primate,0.9715134523629968,True,False,True,True,True,True,species_overlap
+ICTV20094354,Enterovirus cerhino,Picornaviridae,Enterovirus,rhinovirus C1,Primate,Primate,0.9077961583568132,True,False,True,True,True,True,species_overlap
+ICTV20083305,Enterovirus coxsackiepol,Picornaviridae,Enterovirus,poliovirus 1,Primate,Primate,0.9944981722426396,True,False,True,True,True,True,species_overlap
+ICTV19991250,Enterovirus deconjuncti,Picornaviridae,Enterovirus,enterovirus D68,Primate,Primate,0.9887031434777628,True,True,False,False,True,True,new_species_same_genus
+ICTV19991246,Enterovirus eibovi,Picornaviridae,Enterovirus,enterovirus E1; bovine enterovirus 1,Artiodactyl,Artiodactyl,0.5672435945688709,True,True,False,False,True,True,new_species_same_genus
+ICTV19991253,Enterovirus geswini,Picornaviridae,Enterovirus,enterovirus G1; porcine enterovirus 9,Artiodactyl,Galloanserae,0.4838844130988101,False,True,False,False,True,True,new_species_same_genus
+ICTV20041611,Enterovirus hesimi,Picornaviridae,Enterovirus,enterovirus H1; simian enterovirus,Primate,Primate,0.9171818970879204,True,True,False,False,True,True,new_species_same_genus
+ICTV19790566,Sapelovirus anglia,Picornaviridae,Sapelovirus,porcine sapelovirus,Artiodactyl,Primate,0.6902633248475006,False,True,False,False,False,True,unseen_genus_same_family
+ICTV19991254,Hepatovirus ahepa,Picornaviridae,Hepatovirus,hepatovirus A1; hepatitis A virus,Primate,Vespbat,0.3860637572654119,False,True,False,False,True,True,new_species_same_genus
+ICTV20094368,Tremovirus aetremori,Picornaviridae,Tremovirus,tremovirus A1; avian encephalomyelitis virus,Galloanserae,Galloanserae,0.7142071417833931,True,False,True,True,True,True,species_overlap
+ICTV19991258,Kobuvirus aichi,Picornaviridae,Kobuvirus,aichivirus A1; Aichi virus 1,Primate,Carnivore,0.9622990779849828,False,False,True,True,True,True,species_overlap
+ICTV20130687,Oscivirus ahokorobi,Picornaviridae,Oscivirus,oscivirus A1; turdivirus 2,Neoaves,Neoaves,0.7946098098759613,True,False,True,True,True,True,species_overlap
+ICTV20125909,Salivirus aklasse,Picornaviridae,Salivirus,salivirus A1,Primate,Primate,0.7078399935380568,True,False,True,True,True,True,species_overlap
+ICTV20141041,Sicinivirus ahiberni,Picornaviridae,Sicinivirus,sicinivirus A1,Galloanserae,Galloanserae,0.9348829720685052,True,False,True,True,True,True,species_overlap
+ICTV20094344,Avihepatovirus ahepati,Picornaviridae,Avihepatovirus,avihepatovirus A1; duck hepatitis A virus 1,Galloanserae,Galloanserae,0.9821825851324488,True,False,True,True,True,True,species_overlap
+ICTV20165188,Avisivirus begallu,Picornaviridae,Avisivirus,avisivirus B1; chicken picornavirus 2,Galloanserae,Galloanserae,0.7549903054778697,True,False,True,True,True,True,species_overlap
+ICTV20165189,Avisivirus cechici,Picornaviridae,Avisivirus,avisivirus C1; chicken picornavirus 3,Galloanserae,Galloanserae,0.9868473021727776,True,False,True,True,True,True,species_overlap
+ICTV19991255,Parechovirus ahumpari,Picornaviridae,Parechovirus,parechovirus A1; human parechovirus 1,Primate,Galloanserae,0.6617030773414131,False,True,False,False,False,True,unseen_genus_same_family
+ICTV20021335,Parechovirus beljungani,Picornaviridae,Parechovirus,parechovirus B1; Ljunganvirus 1,Rodent,Galloanserae,0.514701882643655,False,True,False,False,False,True,unseen_genus_same_family
+ICTV19990554,Mamastrovirus hominis,Astroviridae,Mamastrovirus,mamastrovirus 1,Primate,Primate,0.9499310991137142,True,False,True,True,True,True,species_overlap
+ICTV20115650,Mamastrovirus homustovis,Astroviridae,Mamastrovirus,mamastrovirus 8,Primate,Primate,0.9915048835406968,True,True,False,False,True,True,new_species_same_genus
+ICTV20115648,Mamastrovirus melbournense,Astroviridae,Mamastrovirus,mamastrovirus 6,Primate,Primate,0.9723422948034534,True,False,True,True,True,True,species_overlap
+ICTV20115651,Mamastrovirus virginiaense,Astroviridae,Mamastrovirus,mamastrovirus 9,Primate,Primate,0.999682468227497,True,False,True,True,True,True,species_overlap

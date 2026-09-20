@@ -1,0 +1,48 @@
+check,status,detail
+original_cohort_counts,PASS,"{'primary_training': 437, 'orphan_prediction': 69, 'rare_host_prediction': 28, 'missing_label': 2}"
+benchmark_total_437,PASS,437
+taxonomy_eligible_370,PASS,370
+genus_holdout_no_group_leakage,PASS,max folds/genus=1
+family_holdout_no_group_leakage,PASS,max folds/family=1
+random_fold_has_five_folds,PASS,"[1, 2, 3, 4, 5]"
+genus_fold_has_five_folds,PASS,"[1, 2, 3, 4, 5]"
+family_fold_has_five_folds,PASS,"[1, 2, 3, 4, 5]"
+modern_accepted_92,PASS,92
+strict_exact_species_holdout_36,PASS,36
+orphan_audit_69,PASS,69
+orphan_audit_complete,PASS,blank eligibility rows=0
+hpc_completed_runs_263,PASS,263
+hpc_retained_runs_73,PASS,73
+hpc_top_quartile_cutoff,PASS,0.646153846154
+hpc_test_prediction_files_263,PASS,263
+retained_modern_predictions_present,PASS,[]
+esm2_model_identity,PASS,facebook/esm2_t12_35M_UR50D 6fbf070e65b0b7291e7bbcd451118c216cff79d8
+headline_2mer_16_matched_random_370,PASS,BA=0.531540
+headline_2mer_16_genus_holdout_370,PASS,BA=0.173984
+headline_2mer_16_family_holdout_370,PASS,BA=0.112839
+headline_4mer_256_matched_random_370,PASS,BA=0.575002
+headline_4mer_256_genus_holdout_370,PASS,BA=0.179928
+headline_4mer_256_family_holdout_370,PASS,BA=0.125074
+headline_esm2_480_matched_random_370,PASS,BA=0.589383
+headline_esm2_480_genus_holdout_370,PASS,BA=0.223764
+headline_esm2_480_family_holdout_370,PASS,BA=0.131918
+headline_phylogenetic_neighborhood_matched_random_370,PASS,BA=0.612039
+headline_phylogenetic_neighborhood_genus_holdout_370,PASS,BA=0.243996
+headline_phylogenetic_neighborhood_family_holdout_370,PASS,BA=0.097643
+modern_bps_n_92,PASS,92
+novelty_strata_counts,PASS,"{'species_overlap': 56, 'new_species_same_genus': 25, 'unseen_genus_same_family': 7, 'unseen_family': 4}"
+frozen_bps_thresholds,PASS,"[0.8, 0.9]"
+bps_correctness_auroc,PASS,0.763917
+adaptive_policy_n_437,PASS,437
+adaptive_counts_0.80,PASS,"fine=233, adaptive=359"
+adaptive_counts_0.90,PASS,"fine=181, adaptive=321"
+prediction_blind_temporal_in_scope_n_7,PASS,7
+prediction_blind_out_of_scope_n_2,PASS,2
+temporal_predictions_available_7_of_7,PASS,7
+temporal_raw_fine_correct_4_of_7,PASS,4
+temporal_adaptive_0.80_7_of_7,PASS,"accepted=7, correct=7"
+out_of_scope_0.80_behavior_recorded,PASS,abstained=0/2; both backed off to broad Mammal
+temporal_adaptive_0.90_7_of_7,PASS,"accepted=7, correct=7"
+out_of_scope_0.90_behavior_recorded,PASS,abstained=0/2; both backed off to broad Mammal
+adaptive_seed_and_bootstrap_frozen,PASS,SEED=20260913; N_BOOT=5000; thresholds=.80/.90
+robustness_seed_and_bootstrap_frozen,PASS,SEED=20260920; N_BOOT=5000; thresholds=.80/.90
