@@ -851,32 +851,54 @@ def main():
         all_predictions
     )
 
-    summary = (
-        metrics.groupby(
-            "evaluation",
-            sort=False,
-        )
-        .agg(
-            n_test_total=(
-                "n_test",
-                "sum",
-            ),
-            accuracy=(
-                "accuracy",
-                "mean",
-            ),
-            balanced_accuracy=(
-                "balanced_accuracy",
-                "mean",
-            ),
-            macro_f1=(
-                "macro_f1",
-                "mean",
-            ),
-        )
-        .reset_index()
-    )
+    summary_rows = []
 
+    for evaluation in [
+        "random",
+        "matched_random",
+        "genus_holdout",
+        "family_holdout",
+    ]:
+        subset = predictions[
+            predictions["evaluation"] == evaluation
+        ]
+
+        y_true = (
+            subset["true_reservoir"]
+            .astype(str)
+            .to_numpy()
+        )
+
+        y_pred = (
+            subset["predicted_reservoir"]
+            .astype(str)
+            .to_numpy()
+        )
+
+        summary_rows.append(
+            {
+                "evaluation": evaluation,
+                "n_test_total": len(subset),
+                "accuracy": accuracy_score(
+                    y_true,
+                    y_pred,
+                ),
+                "balanced_accuracy":
+                    safe_balanced_accuracy(
+                        y_true,
+                        y_pred,
+                    ),
+                "macro_f1": f1_score(
+                    y_true,
+                    y_pred,
+                    average="macro",
+                    zero_division=0,
+                ),
+            }
+        )
+
+    summary = pd.DataFrame(summary_rows)
+    
     OUTPUT_DIR.mkdir(
         parents=True,
         exist_ok=True,
