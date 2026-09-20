@@ -1,0 +1,438 @@
+virus_name,fine_truth,broad_truth,viral_group,held_out_runs,bagged_runs,fine_prediction,fine_bps,fine_correct,broad_prediction,broad_bps,broad_correct
+Allpahuayo virus,Rodent,Mammal,Arenavirus,40,17,Rodent,0.9999254152052008,True,Mammal,0.9999850337510745,True
+Amapari virus,Rodent,Mammal,Arenavirus,40,15,Rodent,0.9958313362499577,True,Mammal,0.9994657169426052,True
+Arenavirus H0030026,Rodent,Mammal,Arenavirus,46,14,Rodent,0.999879927600009,True,Mammal,0.9999142831272869,True
+Bear canyon virus,Rodent,Mammal,Arenavirus,38,12,Rodent,0.9980465016705605,True,Mammal,0.9999417770938569,True
+Big brushy tank virus,Rodent,Mammal,Arenavirus,35,13,Rodent,0.9983927586241444,True,Mammal,0.9999505526239032,True
+Cardamones virus,Rodent,Mammal,Arenavirus,39,10,Rodent,0.9999947076831919,True,Mammal,0.9999985444215913,True
+Catarina virus,Rodent,Mammal,Arenavirus,39,10,Rodent,0.9979059351008457,True,Mammal,0.9992502055440755,True
+Chapare virus,Rodent,Mammal,Arenavirus,30,11,Rodent,0.9999767336992286,True,Mammal,0.9999928565571807,True
+Cupixi virus,Rodent,Mammal,Arenavirus,32,9,Rodent,0.9999492725812466,True,Mammal,0.9999882329211016,True
+Dandenong virus,Rodent,Mammal,Arenavirus,34,10,Rodent,0.9999951592036267,True,Mammal,0.9999999677636183,True
+Flexal virus,Rodent,Mammal,Arenavirus,46,12,Rodent,0.9999999335746796,True,Mammal,0.9999999914095705,True
+Gairo virus,Rodent,Mammal,Arenavirus,42,14,Rodent,0.9998289145575315,True,Mammal,0.9999368663393989,True
+Gbagroube virus,Rodent,Mammal,Arenavirus,43,13,Rodent,0.9995415606799651,True,Mammal,0.999960512151468,True
+Guanarito virus,Rodent,Mammal,Arenavirus,34,10,Rodent,0.9998904683382334,True,Mammal,0.9999962113714406,True
+Ippy virus,Rodent,Mammal,Arenavirus,51,13,Rodent,0.999863669593322,True,Mammal,0.9999866042687151,True
+Junin arenavirus,Rodent,Mammal,Arenavirus,43,11,Rodent,0.9993625666541521,True,Mammal,0.9999991065134906,True
+Lassa virus,Rodent,Mammal,Arenavirus,34,9,Rodent,0.9999991832665803,True,Mammal,0.9999998308313705,True
+Latino virus,Rodent,Mammal,Arenavirus,47,13,Rodent,0.9999953842577951,True,Mammal,0.9999986880743315,True
+Loie River virus,Rodent,Mammal,Arenavirus,30,11,Rodent,0.9999954517134618,True,Mammal,0.9999979409876822,True
+Lujo virus,Rodent,Mammal,Arenavirus,38,11,Rodent,0.9979438373164659,True,Mammal,0.9998452373221762,True
+Luna virus,Rodent,Mammal,Arenavirus,45,12,Rodent,0.999998855180302,True,Mammal,0.9999997879292983,True
+Lunk virus NKS-1,Rodent,Mammal,Arenavirus,49,20,Rodent,0.9999742271412846,True,Mammal,0.9999917938375124,True
+Lymphocytic choriomeningitis virus,Rodent,Mammal,Arenavirus,48,13,Rodent,0.9999508845730672,True,Mammal,0.9999982760016268,True
+Machupo virus,Rodent,Mammal,Arenavirus,36,9,Rodent,0.9999797348948416,True,Mammal,0.9999999300956572,True
+Menekre virus,Rodent,Mammal,Arenavirus,34,13,Rodent,0.9985449403576212,True,Mammal,0.999963428870871,True
+Merino Walk virus,Rodent,Mammal,Arenavirus,41,13,Rodent,0.9999836273114718,True,Mammal,0.9999951410442869,True
+Mobala virus,Rodent,Mammal,Arenavirus,31,9,Rodent,0.9999925343865494,True,Mammal,0.9999966836702895,True
+Mopeia virus,Rodent,Mammal,Arenavirus,41,13,Rodent,0.9999804863870149,True,Mammal,0.9999960448717586,True
+Morogoro virus,Rodent,Mammal,Arenavirus,35,9,Rodent,0.9999819537491028,True,Mammal,0.9999994504250105,True
+Ocozocoautla de Espinosa virus,Rodent,Mammal,Arenavirus,35,9,Rodent,0.935913228620522,True,Mammal,0.9990096743895122,True
+Oliveros virus,Rodent,Mammal,Arenavirus,37,10,Rodent,0.9999894955877349,True,Mammal,0.9999985873335538,True
+Parana virus,Rodent,Mammal,Arenavirus,36,9,Rodent,0.9999997261260728,True,Mammal,0.999999973432085,True
+Pichinde arenavirus,Rodent,Mammal,Arenavirus,36,10,Rodent,0.9999955170302485,True,Mammal,0.9999999461444183,True
+Pirital virus,Rodent,Mammal,Arenavirus,36,9,Rodent,0.9999832634869082,True,Mammal,0.9999943921672749,True
+Sabia virus,Rodent,Mammal,Arenavirus,26,7,Rodent,0.9999521977584027,True,Mammal,0.9999776044834513,True
+Skinner Tank virus,Rodent,Mammal,Arenavirus,38,10,Rodent,0.9999681277496265,True,Mammal,0.9999931482412698,True
+Tacaribe virus,Vespbat,Mammal,Arenavirus,37,10,Rodent,0.9999907006215558,False,Mammal,0.9999954708032595,True
+Tamiami virus,Rodent,Mammal,Arenavirus,43,15,Rodent,0.9985759813033027,True,Mammal,0.9997084762801075,True
+Tonto creek virus,Rodent,Mammal,Arenavirus,33,9,Rodent,0.9999688604074785,True,Mammal,0.9999800786861978,True
+Wenzhou virus,Rodent,Mammal,Arenavirus,43,13,Rodent,0.9999949693466176,True,Mammal,0.9999994015036132,True
+Whitewater arroyo virus,Rodent,Mammal,Arenavirus,45,15,Rodent,0.9997647624221753,True,Mammal,0.9999573229718057,True
+Andes virus,Rodent,Mammal,Bunyavirus,47,12,Rodent,0.9996862035713625,True,Mammal,0.9999622879789083,True
+Dobrava-Belgrade virus,Rodent,Mammal,Bunyavirus,35,16,Rodent,0.9999412159102234,True,Mammal,0.9999887614264465,True
+Hantaan virus,Rodent,Mammal,Bunyavirus,42,15,Rodent,0.9999365859836801,True,Mammal,0.9999969634875051,True
+Puumala virus,Rodent,Mammal,Bunyavirus,30,9,Rodent,0.9948690586763593,True,Mammal,0.9997578669896718,True
+Seoul virus,Rodent,Mammal,Bunyavirus,41,13,Rodent,0.9999956464147355,True,Mammal,0.9999994384072322,True
+Sin Nombre virus,Rodent,Mammal,Bunyavirus,42,13,Rodent,0.8986949935724318,True,Mammal,0.9894209547036332,True
+Tula virus,Rodent,Mammal,Bunyavirus,47,16,Rodent,0.9999752559351668,True,Mammal,0.9999866608154513,True
+Dugbe virus,Artiodactyl,Mammal,Bunyavirus,35,10,Rodent,0.7362352497462448,False,Mammal,0.9992661333724997,True
+Leopards Hill virus,Pterobat,Mammal,Bunyavirus,41,19,Rodent,0.5093179185992449,False,Mammal,0.9953095453897614,True
+Akabane virus,Artiodactyl,Mammal,Bunyavirus,49,14,Rodent,0.5245431629438122,False,Mammal,0.6185151667566655,True
+La Crosse Virus,Rodent,Mammal,Bunyavirus,45,12,Artiodactyl,0.7477008456818327,False,Mammal,0.8436838489744144,True
+Rift Valley fever virus,Artiodactyl,Mammal,Bunyavirus,42,11,Primate,0.5018157840672127,False,Mammal,0.9822195785454079,True
+Arumowot virus,Rodent,Mammal,Bunyavirus,32,10,Primate,0.7471104406905769,False,Mammal,0.992111488143531,True
+Sandfly fever Sicilian virus,Primate,Mammal,Bunyavirus,45,13,Rodent,0.9199678307068896,False,Mammal,0.99396499784226,True
+Bean necrotic mosaic virus,Plant,Plant,Bunyavirus,37,13,Plant,0.9989856596475877,True,Plant,0.9989856596475877,True
+Capsicum chlorosis virus,Plant,Plant,Bunyavirus,38,12,Plant,0.9998930824057203,True,Plant,0.9998930824057203,True
+Groundnut bud necrosis virus,Plant,Plant,Bunyavirus,23,6,Plant,0.9999992106779919,True,Plant,0.9999992106779919,True
+Impatiens necrotic spot virus,Plant,Plant,Bunyavirus,47,14,Plant,0.9999850427140389,True,Plant,0.9999850427140389,True
+Melon yellow spot virus,Plant,Plant,Bunyavirus,37,12,Plant,0.998684058777701,True,Plant,0.998684058777701,True
+Tomato spotted wilt virus,Plant,Plant,Bunyavirus,33,11,Plant,0.799654880254991,True,Plant,0.799654880254991,True
+Tomato zonate spot virus,Plant,Plant,Bunyavirus,35,10,Plant,0.9994907913414787,True,Plant,0.9994907913414787,True
+Watermelon silver mottle virus,Plant,Plant,Bunyavirus,34,12,Plant,0.9999820277199718,True,Plant,0.9999820277199718,True
+Mulberry vein banding virus,Plant,Plant,Bunyavirus,42,11,Plant,0.9968081623807387,True,Plant,0.9968081623807387,True
+Malsoor virus,Pterobat,Mammal,Bunyavirus,32,10,Rodent,0.9308369194077016,False,Mammal,0.9470803544300694,True
+Ferak virus,Insect,Insect,Bunyavirus,40,10,Plant,0.5467130035021234,False,Plant,0.5467130035021234,False
+Gouleako virus,Insect,Insect,Bunyavirus,35,9,Rodent,0.7344864159678155,False,Mammal,0.9969751785393983,False
+Herbert virus,Insect,Insect,Bunyavirus,48,12,Plant,0.5430474478749735,False,Plant,0.5430474478749735,False
+Jonchet virus,Insect,Insect,Bunyavirus,43,13,Primate,0.7470567575135671,False,Mammal,0.9145971953116755,False
+Bat sapovirus TLC58 HK,Pterobat,Mammal,Calicivirus,34,10,Artiodactyl,0.6805653741488348,False,Mammal,0.9954486270324054,True
+Calicivirus isolate TCG,Artiodactyl,Mammal,Calicivirus,47,13,Artiodactyl,0.7289027072852445,True,Mammal,0.9850726984468124,True
+Norovirus GIII,Artiodactyl,Mammal,Calicivirus,44,13,Artiodactyl,0.4182157893316949,True,Mammal,0.9682887505759851,True
+Newbury-1 virus,Artiodactyl,Mammal,Calicivirus,42,15,Artiodactyl,0.8400560514922245,True,Mammal,0.999412541454793,True
+San Miguel sea lion virus 1,Carnivore,Mammal,Calicivirus,41,14,Carnivore,0.9717281558844498,True,Mammal,0.9992333970466434,True
+Canine calicivirus,Carnivore,Mammal,Calicivirus,35,9,Carnivore,0.8509932245833844,True,Mammal,0.998847295808555,True
+Walrus calicivirus,Carnivore,Mammal,Calicivirus,34,11,Carnivore,0.9383661504855675,True,Mammal,0.9992240574907392,True
+Mink calicivirus,Carnivore,Mammal,Calicivirus,39,13,Carnivore,0.7328035539107578,True,Mammal,0.9973713436537144,True
+Steller sea lion vesivirus,Carnivore,Mammal,Calicivirus,33,13,Carnivore,0.9177859666465014,True,Mammal,0.9999157988767099,True
+Norovirus GIV.1,Carnivore,Mammal,Calicivirus,34,11,Primate,0.7679885899205972,False,Mammal,0.9952035551528857,True
+San Miguel sea lion virus 8,Carnivore,Mammal,Calicivirus,39,11,Carnivore,0.9682591202565388,True,Mammal,0.96973265784961,True
+Vesivirus ferret badger,Carnivore,Mammal,Calicivirus,42,11,Carnivore,0.9837055419848567,True,Mammal,0.9993452442938275,True
+Feline calicivirus,Carnivore,Mammal,Calicivirus,39,14,Carnivore,0.5360998910775943,True,Mammal,0.9473381722558335,True
+Norovirus GIV.2,Carnivore,Mammal,Calicivirus,45,13,Artiodactyl,0.5806255708112039,False,Mammal,0.9683198821996664,True
+Atlantic salmon calicivirus,Fish,Fish,Calicivirus,42,13,Fish,0.36769281121721087,True,Fish,0.36769281121721087,True
+Turkey calicivirus,Galloanserae,Bird,Calicivirus,37,15,Galloanserae,0.7901859120702529,True,Bird,0.791221185239371,True
+Chicken calicivirus,Galloanserae,Bird,Calicivirus,34,10,Galloanserae,0.6009346492466288,True,Bird,0.6009716571301876,True
+Goose calicivirus,Galloanserae,Bird,Calicivirus,36,9,Galloanserae,0.7771765978212701,True,Bird,0.777270603615701,True
+Norwalk virus,Primate,Mammal,Calicivirus,40,10,Primate,0.9689322298179281,True,Mammal,0.9978761076989889,True
+Norovirus GI,Primate,Mammal,Calicivirus,19,8,Primate,0.9900323896973315,True,Mammal,0.9959004733223913,True
+Norovirus GII,Primate,Mammal,Calicivirus,31,8,Primate,0.9741514772847656,True,Mammal,0.9999135255497502,True
+Tulane virus,Primate,Mammal,Calicivirus,48,12,Artiodactyl,0.5211529507516092,False,Mammal,0.9884348857486043,True
+Sapovirus GII,Primate,Mammal,Calicivirus,26,7,Primate,0.9643310716864605,True,Mammal,0.9939824684114201,True
+Sapovirus GIV,Primate,Mammal,Calicivirus,36,9,Primate,0.8474420907941569,True,Mammal,0.9960896451875523,True
+Sapovirus GV,Primate,Mammal,Calicivirus,38,10,Primate,0.6300842688365029,True,Mammal,0.952385836014616,True
+Murine norovirus,Rodent,Mammal,Calicivirus,30,8,Rodent,0.7484540447172949,True,Mammal,0.7891764915677654,True
+Norovirus GV,Rodent,Mammal,Calicivirus,48,18,Rodent,0.9601341114453841,True,Mammal,0.9987210569551157,True
+Vesicular exanthema of swine virus,Artiodactyl,Mammal,Calicivirus,35,9,Carnivore,0.9999894945448394,False,Mammal,0.9999962947283784,True
+Porcine enteric calicivirus,Artiodactyl,Mammal,Calicivirus,44,11,Artiodactyl,0.6487737203803492,True,Mammal,0.9976232992739369,True
+Calicivirus pig AB90,Artiodactyl,Mammal,Calicivirus,53,21,Artiodactyl,0.8871959380332726,True,Mammal,0.8987904232359152,True
+St. Valerien swine virus,Artiodactyl,Mammal,Calicivirus,37,10,Artiodactyl,0.8351600683097624,True,Mammal,0.9264444873837897,True
+Human SARS coronavirus,Pterobat,Mammal,Coronavirus,44,14,Pterobat,0.4767139171173423,True,Mammal,0.9572129064380654,True
+Bat coronavirus 133,Vespbat,Mammal,Coronavirus,43,12,Vespbat,0.8581716861955638,True,Mammal,0.9759520720014291,True
+Bat coronavirus 1A,Vespbat,Mammal,Coronavirus,46,14,Vespbat,0.8371446670601536,True,Mammal,0.9969085626067573,True
+Bat coronavirus 1B,Vespbat,Mammal,Coronavirus,40,13,Vespbat,0.9159731629578716,True,Mammal,0.9952500528152682,True
+Rhinolophus bat coronavirus HKU2,Pterobat,Mammal,Coronavirus,43,11,Vespbat,0.4042647640801668,False,Mammal,0.999653594393709,True
+Bat coronavirus 512,Vespbat,Mammal,Coronavirus,44,14,Vespbat,0.4878942915218742,True,Mammal,0.9923629945970969,True
+Miniopterus bat coronavirus HKU8,Vespbat,Mammal,Coronavirus,48,18,Pterobat,0.5210163256894356,False,Mammal,0.946928482372789,True
+Bat coronavirus HKU9,Pterobat,Mammal,Coronavirus,35,10,Artiodactyl,0.8126984290043635,False,Mammal,0.9814761508388069,True
+Bat coronavirus HKU4,Vespbat,Mammal,Coronavirus,32,9,Vespbat,0.9476963091125877,True,Mammal,0.9772387404410622,True
+Bat coronavirus HKU5,Vespbat,Mammal,Coronavirus,36,10,Artiodactyl,0.42707879234239465,False,Mammal,0.8836278692368738,True
+Bat coronavirus BM48-31,Pterobat,Mammal,Coronavirus,34,10,Pterobat,0.3084198556442822,True,Mammal,0.9843862588835129,True
+Bat coronavirus HKU10,Pterobat,Mammal,Coronavirus,27,7,Artiodactyl,0.4319223756479757,False,Mammal,0.9995895577300197,True
+Bat coronavirus CDPHE15,Vespbat,Mammal,Coronavirus,44,12,Artiodactyl,0.6380319054113793,False,Mammal,0.905765535925983,True
+Bovine enteritic coronavirus,Artiodactyl,Mammal,Coronavirus,30,13,Artiodactyl,0.9313205812357,True,Mammal,0.9994499234198002,True
+Breda virus,Artiodactyl,Mammal,Coronavirus,55,18,Artiodactyl,0.8334215517750077,True,Mammal,0.9429523902232757,True
+Bovine respiratory coronavirus AH187,Artiodactyl,Mammal,Coronavirus,34,12,Artiodactyl,0.8452944380975459,True,Mammal,0.9996606522691778,True
+Canine coronavirus,Carnivore,Mammal,Coronavirus,29,8,Carnivore,0.5196217207436804,True,Mammal,0.9834872519178345,True
+Alphacoronavirus 2,Carnivore,Mammal,Coronavirus,49,17,Vespbat,0.7312122678781982,False,Mammal,0.9926911897791537,True
+Feline coronavirus,Carnivore,Mammal,Coronavirus,35,9,Artiodactyl,0.5170664622490918,False,Mammal,0.9749406313862953,True
+White bream virus,Fish,Fish,Coronavirus,47,12,Fish,0.5925586097176714,True,Fish,0.5925586097176714,True
+Infectious bronchitis virus,Galloanserae,Bird,Coronavirus,45,17,Galloanserae,0.5841292669678539,True,Bird,0.5870447935241427,True
+Turkey enteric coronavirus,Galloanserae,Bird,Coronavirus,30,9,Galloanserae,0.5978680323829574,True,Bird,0.602077071892261,True
+Wigeon coronavirus HKU20,Galloanserae,Bird,Coronavirus,27,8,Neoaves,0.894313355511023,False,Bird,0.8976804808714404,True
+Common-moorhen coronavirus HKU21,Neoaves,Bird,Coronavirus,27,9,Neoaves,0.6784613935387168,True,Bird,0.7656077732598878,True
+Magpie-robin coronavirus HKU18,Neoaves,Bird,Coronavirus,44,16,Neoaves,0.9368100830950644,True,Bird,0.9394811081724437,True
+Night-heron coronavirus HKU19,Neoaves,Bird,Coronavirus,41,13,Neoaves,0.5886050764098467,True,Bird,0.6702060134777892,True
+Sparrow coronavirus HKU17,Neoaves,Bird,Coronavirus,41,18,Artiodactyl,0.7771873610447481,False,Mammal,0.7812030891315329,False
+White-eye coronavirus HKU16,Neoaves,Bird,Coronavirus,43,11,Neoaves,0.8356593027049903,True,Bird,0.9055759853368791,True
+Munia coronavirus HKU13,Neoaves,Bird,Coronavirus,47,14,Neoaves,0.8781175716125977,True,Bird,0.9105872348858745,True
+Thrush coronavirus HKU12,Neoaves,Bird,Coronavirus,40,13,Neoaves,0.8789766695078226,True,Bird,0.8978492684593287,True
+Human coronavirus 229E,Primate,Mammal,Coronavirus,43,12,Artiodactyl,0.9470781664419424,False,Mammal,0.9993834529227028,True
+Human coronavirus OC43,Primate,Mammal,Coronavirus,38,11,Artiodactyl,0.994956944021315,False,Mammal,0.9998312841290717,True
+Human coronavirus NL63,Primate,Mammal,Coronavirus,35,9,Pterobat,0.4623876649293033,False,Mammal,0.9656907612737502,True
+Human coronavirus HKU1,Primate,Mammal,Coronavirus,42,12,Primate,0.5763758979956595,True,Mammal,0.9499684281371853,True
+Murine hepatitis virus,Rodent,Mammal,Coronavirus,42,14,Rodent,0.9942671334049598,True,Mammal,0.9999126211560392,True
+Rat coronavirus,Rodent,Mammal,Coronavirus,40,13,Rodent,0.9876021097740951,True,Mammal,0.9993024875556373,True
+Betacoronavirus HKU24,Rodent,Mammal,Coronavirus,42,13,Rodent,0.9128276648130069,True,Mammal,0.9848050192630596,True
+Porcine epidemic diarrhea virus,Artiodactyl,Mammal,Coronavirus,44,14,Vespbat,0.6458827541670497,False,Mammal,0.8538246140983203,True
+Porcine hemagglutinating encephalomyelitis virus,Artiodactyl,Mammal,Coronavirus,53,18,Artiodactyl,0.7363402947995099,True,Mammal,0.999870593669476,True
+Porcine torovirus,Artiodactyl,Mammal,Coronavirus,44,13,Artiodactyl,0.6106458975084499,True,Mammal,0.8475925253808024,True
+Porcine coronavirus HKU15,Artiodactyl,Mammal,Coronavirus,41,11,Neoaves,0.971902758605459,False,Bird,0.9751527960507071,False
+Marburg marburgvirus,Pterobat,Mammal,Filovirus,44,12,Pterobat,0.5859053522218741,True,Mammal,0.7943066495276441,True
+Zaire ebolavirus,Pterobat,Mammal,Filovirus,33,12,Galloanserae,0.4199565824679863,False,Mammal,0.5619571758528794,True
+Lloviu cuevavirus,Vespbat,Mammal,Filovirus,35,11,Pterobat,0.29876259574798325,False,Mammal,0.7764739793471344,True
+Pronghorn antelope pestivirus,Artiodactyl,Mammal,Flavivirus,39,10,Artiodactyl,0.9890034416013653,True,Mammal,0.9990198007806804,True
+Entebbe bat virus,Vespbat,Mammal,Flavivirus,35,12,Vespbat,0.22285381841524984,True,Mammal,0.7718108318651615,True
+Sokoluk virus,Vespbat,Mammal,Flavivirus,42,13,Vespbat,0.3307979159318192,True,Mammal,0.9010355457033618,True
+Yokose virus,Vespbat,Mammal,Flavivirus,41,13,Vespbat,0.43651806344065164,True,Mammal,0.9651091021554294,True
+Montana myotis leukoencephalitis virus,Vespbat,Mammal,Flavivirus,36,10,Rodent,0.7181720687488656,False,Mammal,0.9997080288481155,True
+Rio Bravo virus,Vespbat,Mammal,Flavivirus,44,11,Rodent,0.5729802791496331,False,Mammal,0.9941574999551275,True
+Tamana bat virus,Vespbat,Mammal,Flavivirus,35,12,Artiodactyl,0.26084726569292654,False,Mammal,0.9416373760491147,True
+Pestivirus Burdur,Artiodactyl,Mammal,Flavivirus,40,13,Artiodactyl,0.999957786320022,True,Mammal,0.9999873434545582,True
+Sepik virus,Artiodactyl,Mammal,Flavivirus,33,9,Vespbat,0.7568569313163,False,Mammal,0.8996457672804095,True
+Louping ill virus,Artiodactyl,Mammal,Flavivirus,44,11,Rodent,0.6727271453832487,False,Mammal,0.9693242075708902,True
+Border disease virus,Artiodactyl,Mammal,Flavivirus,35,11,Artiodactyl,0.9999875656056745,True,Mammal,0.9999950338829909,True
+Bovine hepacivirus,Artiodactyl,Mammal,Flavivirus,38,12,Primate,0.4999965606909114,False,Mammal,0.9001455207937583,True
+Bovine viral diarrhea virus 1,Artiodactyl,Mammal,Flavivirus,35,10,Artiodactyl,0.999807642208497,True,Mammal,0.999953966393128,True
+Bovine viral diarrhea virus 2,Artiodactyl,Mammal,Flavivirus,43,12,Artiodactyl,0.9997903129607787,True,Mammal,0.9999939047575153,True
+Bovine viral diarrhea virus 3,Artiodactyl,Mammal,Flavivirus,46,16,Artiodactyl,0.9998049681528205,True,Mammal,0.9999693310585832,True
+Pestivirus strain Aydin/04-TR,Artiodactyl,Mammal,Flavivirus,44,13,Artiodactyl,0.9998068166199078,True,Mammal,0.9999506330800803,True
+Bagaza virus,Galloanserae,Bird,Flavivirus,43,11,Neoaves,0.8351725411324139,False,Bird,0.8352383212019983,True
+Pestivirus Giraffe-1,Artiodactyl,Mammal,Flavivirus,42,11,Artiodactyl,0.9997958613982658,True,Mammal,0.9999697036931101,True
+Aedes flavivirus,Insect,Insect,Flavivirus,37,10,Insect,0.956770224364629,True,Insect,0.956770224364629,True
+Cell fusing agent virus,Insect,Insect,Flavivirus,42,14,Insect,0.9986464538920591,True,Insect,0.9986464538920591,True
+Chaoyang virus,Insect,Insect,Flavivirus,48,12,Insect,0.6358339691280095,True,Insect,0.6358339691280095,True
+Culex flavivirus,Insect,Insect,Flavivirus,45,14,Insect,0.9968156575035322,True,Insect,0.9968156575035322,True
+Donggang virus,Insect,Insect,Flavivirus,40,11,Insect,0.703158124253018,True,Insect,0.703158124253018,True
+Kamiti River virus,Insect,Insect,Flavivirus,36,10,Insect,0.971945154936012,True,Insect,0.971945154936012,True
+Mercadeo virus,Insect,Insect,Flavivirus,26,9,Insect,0.9924766293340981,True,Insect,0.9924766293340981,True
+Mosquito flavivirus,Insect,Insect,Flavivirus,34,9,Insect,0.9960637648820858,True,Insect,0.9960637648820858,True
+Parramatta River virus,Insect,Insect,Flavivirus,35,9,Insect,0.9917509775732868,True,Insect,0.9917509775732868,True
+Quang Binh virus,Insect,Insect,Flavivirus,39,15,Insect,0.9997306746505987,True,Insect,0.9997306746505987,True
+Paraiso Escondido virus,Insect,Insect,Flavivirus,45,13,Insect,0.598742386379155,True,Insect,0.598742386379155,True
+Ilheus virus,Neoaves,Bird,Flavivirus,50,13,Neoaves,0.8523855645361625,True,Bird,0.8602498121093375,True
+Japanese encephalitis virus,Neoaves,Bird,Flavivirus,34,9,Neoaves,0.8840936531911009,True,Bird,0.8844128155557709,True
+Murray Valley encephalitis virus,Neoaves,Bird,Flavivirus,34,9,Neoaves,0.7910519397037513,True,Bird,0.7943159117888708,True
+St. Louis encephalitis virus,Neoaves,Bird,Flavivirus,54,14,Neoaves,0.5713722762326419,True,Bird,0.9716218193660142,True
+Usutu virus,Neoaves,Bird,Flavivirus,42,13,Neoaves,0.9315482869829403,True,Bird,0.9317802841671972,True
+West Nile virus,Neoaves,Bird,Flavivirus,40,11,Neoaves,0.9874596014159653,True,Bird,0.9874885641845803,True
+Kama virus,Neoaves,Bird,Flavivirus,31,10,Primate,0.4034999113581511,False,Mammal,0.7874097036214128,False
+Tyuleniy virus,Neoaves,Bird,Flavivirus,43,14,Rodent,0.41428343923724104,False,Mammal,0.8005022476163941,False
+Dengue virus 1,Primate,Mammal,Flavivirus,48,12,Primate,0.9901561794673617,True,Mammal,0.9972266509348787,True
+Dengue virus 2,Primate,Mammal,Flavivirus,46,12,Primate,0.9875772530144094,True,Mammal,0.990619088330028,True
+Dengue virus 3,Primate,Mammal,Flavivirus,35,15,Primate,0.9781619570513533,True,Mammal,0.9808820020301345,True
+Dengue virus 4,Primate,Mammal,Flavivirus,42,14,Primate,0.9807295549676432,True,Mammal,0.9969469264680595,True
+Yellow fever virus,Primate,Mammal,Flavivirus,36,13,Rodent,0.7561509075698575,False,Mammal,0.9837292765942163,True
+Kyasanur forest disease virus,Primate,Mammal,Flavivirus,33,9,Rodent,0.880129821220727,False,Mammal,0.9111306947724,True
+GB virus C,Primate,Mammal,Flavivirus,38,13,Primate,0.6620469750432364,True,Mammal,0.9829126399603784,True
+Hepatitis C virus,Primate,Mammal,Flavivirus,32,8,Rodent,0.6457468850259425,False,Mammal,0.9621755615417182,True
+Human pegivirus 2,Primate,Mammal,Flavivirus,41,11,Rodent,0.5585871478232323,False,Mammal,0.9678582173090008,True
+Pegivirus A,Primate,Mammal,Flavivirus,32,8,Primate,0.811238570554269,True,Mammal,0.9996721540425215,True
+Simian pegivirus,Primate,Mammal,Flavivirus,39,15,Primate,0.8383097590012358,True,Mammal,0.9888239373926706,True
+Aroa virus,Rodent,Mammal,Flavivirus,39,10,Primate,0.7670676579368627,False,Mammal,0.8859226119305356,True
+Omsk hemorrhagic fever virus,Rodent,Mammal,Flavivirus,38,11,Rodent,0.7279405021708786,True,Mammal,0.8226839984264861,True
+Powassan virus,Rodent,Mammal,Flavivirus,42,11,Rodent,0.4705419624990629,True,Mammal,0.582755801424296,True
+Tick-borne encephalitis virus,Rodent,Mammal,Flavivirus,31,11,Artiodactyl,0.43984361166928104,False,Mammal,0.9606042821690125,True
+Apoi virus,Rodent,Mammal,Flavivirus,40,13,Rodent,0.4852324459381847,True,Mammal,0.8513232207794509,True
+Jutiapa virus,Rodent,Mammal,Flavivirus,36,10,Vespbat,0.49614930741138885,False,Mammal,0.9763716101405855,True
+Modoc virus,Rodent,Mammal,Flavivirus,41,11,Vespbat,0.7366528423671305,False,Mammal,0.9986944116079741,True
+Norway rat hepacivirus 1,Rodent,Mammal,Flavivirus,32,8,Rodent,0.8805318960338664,True,Mammal,0.9987007138889431,True
+Norway rat hepacivirus 2,Rodent,Mammal,Flavivirus,38,13,Rodent,0.8112564475210652,True,Mammal,0.9968204337072178,True
+Norway rat pegivirus,Rodent,Mammal,Flavivirus,29,9,Rodent,0.9072040157631432,True,Mammal,0.9995713627732393,True
+Norway rat pestivirus,Rodent,Mammal,Flavivirus,36,10,Artiodactyl,0.9532791593255736,False,Mammal,0.9999853647094005,True
+Rodent hepacivirus,Rodent,Mammal,Flavivirus,39,11,Primate,0.5156556044955491,False,Mammal,0.9874400357234797,True
+Rodent pegivirus,Rodent,Mammal,Flavivirus,35,9,Primate,0.7537696714525616,False,Mammal,0.9826688497415257,True
+Classical swine fever virus,Artiodactyl,Mammal,Flavivirus,50,16,Artiodactyl,0.9994235707549842,True,Mammal,0.9999504754422235,True
+"Hepatitis E virus, GT4",Artiodactyl,Mammal,Hepevirus,38,11,Artiodactyl,0.6412299979424082,True,Mammal,0.9819559481394906,True
+"Hepatitis E virus, GT3",Artiodactyl,Mammal,Hepevirus,43,13,Primate,0.41640610606800976,False,Mammal,0.9530939470771603,True
+"Hepatitis E virus, GT1",Primate,Mammal,Hepevirus,36,13,Artiodactyl,0.8051300426373842,False,Mammal,0.9984807510991326,True
+"Hepatitis E virus, GT2",Primate,Mammal,Hepevirus,42,14,Artiodactyl,0.6381765403625431,False,Mammal,0.9899790751637401,True
+Avian hepatitis E virus,Galloanserae,Bird,Hepevirus,46,17,Artiodactyl,0.44748254870661297,False,Mammal,0.9941760050045086,False
+Cutthroat trout virus,Fish,Fish,Hepevirus,48,13,Primate,0.6288895726272922,False,Mammal,0.7468872112892897,False
+Bat hepevirus,Vespbat,Mammal,Hepevirus,33,10,Primate,0.3650244646474031,False,Mammal,0.9757966103249069,True
+Achimota virus 1,Pterobat,Mammal,Paramyxovirus,37,11,Pterobat,0.998417418779033,True,Mammal,0.9993902487513836,True
+Achimota virus 2,Pterobat,Mammal,Paramyxovirus,40,11,Pterobat,0.9783531562847197,True,Mammal,0.9869825692622657,True
+Bat Paramyxovirus Eid_hel,Pterobat,Mammal,Paramyxovirus,42,14,Pterobat,0.8066517838839512,True,Mammal,0.9936897991341085,True
+Cedar virus,Pterobat,Mammal,Paramyxovirus,51,15,Artiodactyl,0.8710609600287947,False,Mammal,0.9898220309231159,True
+Hendra virus,Pterobat,Mammal,Paramyxovirus,39,12,Pterobat,0.728641883490508,True,Mammal,0.9905956198994671,True
+Mapuera virus,Vespbat,Mammal,Paramyxovirus,31,9,Pterobat,0.6473666971927945,False,Mammal,0.7577844706188687,True
+Menangle virus,Pterobat,Mammal,Paramyxovirus,45,14,Pterobat,0.8978809760467605,True,Mammal,0.9614266619646452,True
+Nipah virus,Pterobat,Mammal,Paramyxovirus,35,9,Pterobat,0.7244206710496256,True,Mammal,0.9829493370598104,True
+Sosuga virus,Pterobat,Mammal,Paramyxovirus,47,15,Pterobat,0.7682709775259114,True,Mammal,0.9963256106955722,True
+Tioman virus,Pterobat,Mammal,Paramyxovirus,42,17,Pterobat,0.7117074598089446,True,Mammal,0.872393981126229,True
+Tuhoko virus 1,Pterobat,Mammal,Paramyxovirus,36,9,Pterobat,0.9996977398592998,True,Mammal,0.9998092924917553,True
+Tuhoko virus 2,Pterobat,Mammal,Paramyxovirus,38,14,Pterobat,0.9864298098769677,True,Mammal,0.9908744499117618,True
+Tuhoko virus 3,Pterobat,Mammal,Paramyxovirus,45,13,Pterobat,0.9920227660765992,True,Mammal,0.9986453416593054,True
+Bovine parainfluenza virus 3,Artiodactyl,Mammal,Paramyxovirus,37,12,Primate,0.6483853799718555,False,Mammal,0.7739969040302728,True
+Bovine respiratory syncytial virus,Artiodactyl,Mammal,Paramyxovirus,41,14,Primate,0.7666605045989187,False,Mammal,0.9952206514649719,True
+Peste-des-petits-ruminants virus,Artiodactyl,Mammal,Paramyxovirus,40,11,Carnivore,0.31452583562042064,False,Mammal,0.8922089736327428,True
+Rinderpest virus,Artiodactyl,Mammal,Paramyxovirus,49,14,Rodent,0.5024843071413667,False,Mammal,0.9531513300948798,True
+Canine distemper virus,Carnivore,Mammal,Paramyxovirus,38,10,Pterobat,0.39031072509364806,False,Mammal,0.9844562483437131,True
+Canine pneumovirus,Carnivore,Mammal,Paramyxovirus,27,8,Rodent,0.8906964091652219,False,Mammal,0.9936058386682298,True
+Parainfluenza virus 5,Carnivore,Mammal,Paramyxovirus,24,8,Galloanserae,0.36269057054163206,False,Bird,0.4955593526804678,False
+Phocine distemper virus,Carnivore,Mammal,Paramyxovirus,46,13,Carnivore,0.3344520477412786,True,Mammal,0.9699833798935584,True
+Feline morbillivirus,Carnivore,Mammal,Paramyxovirus,35,10,Artiodactyl,0.569419363389684,False,Mammal,0.9808810491331716,True
+Atlantic salmon paramyxovirus,Fish,Fish,Paramyxovirus,42,11,Fish,0.5020306271361178,True,Fish,0.5020306271361178,True
+Avian metapneumovirus,Galloanserae,Bird,Paramyxovirus,46,14,Primate,0.5129477107462154,False,Mammal,0.9036394103271232,False
+Avian paramyxovirus 12,Galloanserae,Bird,Paramyxovirus,45,14,Galloanserae,0.8028095953657272,True,Bird,0.9301171582385207,True
+Avian paramyxovirus 3,Galloanserae,Bird,Paramyxovirus,42,12,Neoaves,0.7657479254084292,False,Bird,0.9477250214315979,True
+Avian paramyxovirus 4,Galloanserae,Bird,Paramyxovirus,34,9,Primate,0.4403067492537185,False,Mammal,0.5984281746313677,False
+Avian paramyxovirus 6,Galloanserae,Bird,Paramyxovirus,43,13,Galloanserae,0.5339925042642766,True,Bird,0.6564889874651535,True
+Avian paramyxovirus 7,Galloanserae,Bird,Paramyxovirus,47,16,Neoaves,0.4867977467165886,False,Bird,0.7357441336066979,True
+Avian paramyxovirus 8,Galloanserae,Bird,Paramyxovirus,41,12,Neoaves,0.7060348365576692,False,Bird,0.787258262246997,True
+Avian paramyxovirus 9,Galloanserae,Bird,Paramyxovirus,38,13,Galloanserae,0.966251744601865,True,Bird,0.9749946302709415,True
+Goose paramyxovirus SF02,Galloanserae,Bird,Paramyxovirus,47,12,Neoaves,0.4985228237530192,False,Bird,0.861573234244492,True
+Avian paramyxovirus 11,Neoaves,Bird,Paramyxovirus,45,16,Galloanserae,0.7312162696297816,False,Bird,0.7404103395818039,True
+Avian paramyxovirus 5,Neoaves,Bird,Paramyxovirus,42,15,Pterobat,0.6390675375738589,False,Mammal,0.7143652256153145,False
+Avian paramyxovirus penguin,Neoaves,Bird,Paramyxovirus,34,11,Galloanserae,0.6539746906122409,False,Bird,0.6541555506145873,True
+Newcastle disease virus,Neoaves,Bird,Paramyxovirus,40,10,Galloanserae,0.8549219183640444,False,Bird,0.8612319458265086,True
+Human metapneumovirus,Primate,Mammal,Paramyxovirus,45,15,Primate,0.5684353670357185,True,Mammal,0.9758913238387206,True
+Human parainfluenza virus 1,Primate,Mammal,Paramyxovirus,37,10,Artiodactyl,0.497577573667295,False,Mammal,0.9505269629705023,True
+Human parainfluenza virus 2,Primate,Mammal,Paramyxovirus,35,9,Primate,0.9248833793129909,True,Mammal,0.9788567277127243,True
+Human parainfluenza virus 3,Primate,Mammal,Paramyxovirus,29,10,Artiodactyl,0.7906517423347497,False,Mammal,0.9440854275371944,True
+Human respiratory syncytial virus,Primate,Mammal,Paramyxovirus,39,12,Artiodactyl,0.8425555069097651,False,Mammal,0.9942214218326502,True
+Measles virus,Primate,Mammal,Paramyxovirus,49,15,Carnivore,0.5119376049861476,False,Mammal,0.9568612358993839,True
+Mumps virus,Primate,Mammal,Paramyxovirus,40,10,Primate,0.47373301135855606,True,Mammal,0.7486069530938482,True
+Simian virus 41,Primate,Mammal,Paramyxovirus,40,11,Primate,0.6158055265160518,True,Mammal,0.6415705708358627,True
+Beilong virus,Rodent,Mammal,Paramyxovirus,30,9,Rodent,0.8660970542616978,True,Mammal,0.9936509548700154,True
+J-virus,Rodent,Mammal,Paramyxovirus,39,11,Rodent,0.9614831333025005,True,Mammal,0.9859853695356418,True
+Mojiang virus,Rodent,Mammal,Paramyxovirus,41,14,Pterobat,0.5957273039856731,False,Mammal,0.9768596430421813,True
+Mossman virus,Rodent,Mammal,Paramyxovirus,32,10,Primate,0.9128809232300293,False,Mammal,0.9996411435310095,True
+Murine pneumonia virus,Rodent,Mammal,Paramyxovirus,29,10,Carnivore,0.7579884109417558,False,Mammal,0.9768032551252714,True
+Nariva virus,Rodent,Mammal,Paramyxovirus,49,15,Rodent,0.7323273810604686,True,Mammal,0.8883151328661758,True
+Sendai virus,Rodent,Mammal,Paramyxovirus,40,11,Artiodactyl,0.711209246312042,False,Mammal,0.7261824790179474,True
+Tailam virus,Rodent,Mammal,Paramyxovirus,26,9,Rodent,0.7015941693388057,True,Mammal,0.9548489037955755,True
+Porcine parainfluenza virus 1,Artiodactyl,Mammal,Paramyxovirus,38,10,Primate,0.5776831051988357,False,Mammal,0.995544119632965,True
+Porcine rubulavirus,Artiodactyl,Mammal,Paramyxovirus,39,17,Galloanserae,0.29464444267341566,False,Mammal,0.5969348240641997,True
+African bat icavirus A,Pterobat,Mammal,Picornavirus,32,8,Galloanserae,0.5387228848890445,False,Bird,0.5477736422288283,False
+Bat hepatovirus,Vespbat,Mammal,Picornavirus,45,14,Carnivore,0.5494419828462294,False,Mammal,0.7045205479302084,True
+Bat picornavirus 1,Vespbat,Mammal,Picornavirus,42,13,Galloanserae,0.5495202952761572,False,Bird,0.55226625841583,False
+Bat picornavirus 2,Vespbat,Mammal,Picornavirus,35,9,Primate,0.574957421921807,False,Mammal,0.9704407402541597,True
+Bat picornavirus 3,Pterobat,Mammal,Picornavirus,45,14,Carnivore,0.6951250719250239,False,Mammal,0.9982639363112773,True
+Ia io picornavirus 1,Vespbat,Mammal,Picornavirus,37,10,Galloanserae,0.6899962846918773,False,Bird,0.6900517258454587,False
+Miniopterus schreibersii picornavirus 1,Vespbat,Mammal,Picornavirus,49,13,Carnivore,0.6300998496842308,False,Mammal,0.7892901290435996,True
+Foot-and-mouth disease virus - type A,Artiodactyl,Mammal,Picornavirus,28,8,Neoaves,0.606709380797052,False,Bird,0.6103283938274852,False
+Canine kobuvirus 1,Carnivore,Mammal,Picornavirus,37,10,Carnivore,0.95382156863684,True,Mammal,0.9549358078454587,True
+Ferret kobuvirus,Carnivore,Mammal,Picornavirus,33,10,Carnivore,0.6863625277372627,True,Mammal,0.9708877944227666,True
+Phopivirus,Carnivore,Mammal,Picornavirus,50,14,Vespbat,0.6282088046314065,False,Mammal,0.8463788388940416,True
+Seal picornavirus type 1,Carnivore,Mammal,Picornavirus,39,11,Galloanserae,0.5389389982938539,False,Bird,0.5608230410136896,False
+Feline kobuvirus,Carnivore,Mammal,Picornavirus,35,9,Carnivore,0.8606567686108859,True,Mammal,0.9289842549019479,True
+Feline picornavirus,Carnivore,Mammal,Picornavirus,21,7,Artiodactyl,0.5568562369590508,False,Mammal,0.9913230572144983,True
+Feline sakobuvirus A,Carnivore,Mammal,Picornavirus,33,10,Galloanserae,0.5837208442904928,False,Bird,0.5837812142869612,False
+Fathead minnow picornavirus,Fish,Fish,Picornavirus,54,17,Rodent,0.3011783765679734,False,Mammal,0.8224994570770942,False
+Avian encephalomyelitis virus,Galloanserae,Bird,Picornavirus,43,12,Rodent,0.7209370614375948,False,Mammal,0.9496921168582314,False
+Avisivirus Pf-CHK1/AsV,Galloanserae,Bird,Picornavirus,47,12,Galloanserae,0.6302409362725973,True,Bird,0.6311667890876806,True
+Chicken gallivirus 1,Galloanserae,Bird,Picornavirus,36,10,Galloanserae,0.9986021688977484,True,Bird,0.9988496759621363,True
+Chicken megrivirus,Galloanserae,Bird,Picornavirus,52,15,Galloanserae,0.9994358264841188,True,Bird,0.9994663951247451,True
+Chicken orivirus 1,Galloanserae,Bird,Picornavirus,33,10,Artiodactyl,0.5808944532825474,False,Mammal,0.8607898935272918,False
+Chicken picornavirus 1,Galloanserae,Bird,Picornavirus,36,12,Galloanserae,0.8527319181055755,True,Bird,0.8531656301252778,True
+Chicken picornavirus 2,Galloanserae,Bird,Picornavirus,37,11,Rodent,0.45402694258120546,False,Mammal,0.9846641647015668,False
+Chicken picornavirus 3,Galloanserae,Bird,Picornavirus,37,10,Galloanserae,0.9746892567511427,True,Bird,0.9746943888146798,True
+Chicken picornavirus 4,Galloanserae,Bird,Picornavirus,39,12,Galloanserae,0.9999851400420149,True,Bird,0.9999872268841995,True
+Chicken picornavirus 5,Galloanserae,Bird,Picornavirus,35,9,Galloanserae,0.9999890818943372,True,Bird,0.9999901400118261,True
+Chicken proventriculitis virus,Galloanserae,Bird,Picornavirus,35,9,Galloanserae,0.9999799506843902,True,Bird,0.9999804130211238,True
+Chicken sicinivirus JSY,Galloanserae,Bird,Picornavirus,37,12,Galloanserae,0.5118199134838769,True,Bird,0.5119453186390038,True
+Duck hepatitis A virus,Galloanserae,Bird,Picornavirus,48,18,Galloanserae,0.9347280925398146,True,Bird,0.9353946162184795,True
+Duck megrivirus,Galloanserae,Bird,Picornavirus,48,19,Vespbat,0.517315190574594,False,Mammal,0.6763124801204508,False
+Duck picornavirus GL/12,Galloanserae,Bird,Picornavirus,23,7,Neoaves,0.506216775553104,False,Bird,0.9328716308968665,True
+Gallivirus Pf-CHK1/GV,Galloanserae,Bird,Picornavirus,44,14,Galloanserae,0.9985794101331296,True,Bird,0.9985976210278775,True
+Phacovirus Pf-CHK1/PhV,Galloanserae,Bird,Picornavirus,39,10,Galloanserae,0.9252545044828124,True,Bird,0.9254942839554291,True
+Sicinivirus A,Galloanserae,Bird,Picornavirus,45,16,Galloanserae,0.7812532784355591,True,Bird,0.7812611070523284,True
+Lesavirus 1,Primate,Mammal,Picornavirus,41,16,Primate,0.5709550217916225,True,Mammal,0.8345072416473247,True
+Lesavirus 2,Primate,Mammal,Picornavirus,40,11,Primate,0.9547890611959741,True,Mammal,0.9707333478712558,True
+Falcovirus A1,Neoaves,Bird,Picornavirus,35,9,Galloanserae,0.8109822304023043,False,Bird,0.8109847484038729,True
+Oscivirus A1,Neoaves,Bird,Picornavirus,37,16,Primate,0.3376908965698737,False,Mammal,0.7963359465694518,False
+Enterovirus A71,Primate,Mammal,Picornavirus,49,15,Primate,0.7645600302689078,True,Mammal,0.9752876539686123,True
+Human enterovirus 107,Primate,Mammal,Picornavirus,40,11,Primate,0.6011244949305931,True,Mammal,0.8988544390369081,True
+Human poliovirus 2,Primate,Mammal,Picornavirus,31,8,Primate,0.9930883600835853,True,Mammal,0.996493508937838,True
+Human rhinovirus B52,Primate,Mammal,Picornavirus,38,14,Primate,0.8720375154939568,True,Mammal,0.9845844109939142,True
+Rhinovirus A,Primate,Mammal,Picornavirus,46,13,Primate,0.7899341051592994,True,Mammal,0.9935594383672142,True
+Rhinovirus C,Primate,Mammal,Picornavirus,29,9,Primate,0.9149203599713237,True,Mammal,0.9754381629116984,True
+Salivirus CH,Primate,Mammal,Picornavirus,38,11,Carnivore,0.8846100191268694,False,Mammal,0.9036906246818571,True
+American bat vesiculovirus TFFN-2013,Vespbat,Mammal,Rhabdovirus,44,14,Pterobat,0.29692168832582716,False,Mammal,0.8185029620877933,True
+Lagos bat virus,Pterobat,Mammal,Rhabdovirus,31,10,Vespbat,0.49071598272170763,False,Mammal,0.9650316966735327,True
+Duvenhage virus,Vespbat,Mammal,Rhabdovirus,46,12,Vespbat,0.6078960272908143,True,Mammal,0.9984717687411293,True
+European bat lyssavirus 1,Vespbat,Mammal,Rhabdovirus,46,13,Vespbat,0.9852865411702367,True,Mammal,0.9987508395056199,True
+European bat lyssavirus 2,Vespbat,Mammal,Rhabdovirus,45,15,Vespbat,0.860198258167801,True,Mammal,0.999517658930422,True
+Aravan virus,Vespbat,Mammal,Rhabdovirus,45,19,Vespbat,0.9958120736070093,True,Mammal,0.9991892022039517,True
+Khujand virus,Vespbat,Mammal,Rhabdovirus,42,12,Vespbat,0.7001966237937709,True,Mammal,0.9825438561290443,True
+Irkut virus,Vespbat,Mammal,Rhabdovirus,38,10,Vespbat,0.7621750222716486,True,Mammal,0.9928729691105745,True
+West Caucasian bat virus,Vespbat,Mammal,Rhabdovirus,57,18,Carnivore,0.6161119641968149,False,Mammal,0.9939895061736067,True
+Shimoni bat virus,Pterobat,Mammal,Rhabdovirus,48,14,Vespbat,0.5228918807679658,False,Mammal,0.9956437601984055,True
+Bokeloh bat lyssavirus,Vespbat,Mammal,Rhabdovirus,42,12,Vespbat,0.8162632803849088,True,Mammal,0.9997023974588454,True
+Fikirini bat rhabdovirus,Pterobat,Mammal,Rhabdovirus,32,8,Rodent,0.2947292980533419,False,Mammal,0.7182193172688485,True
+Tibrogargan virus,Artiodactyl,Mammal,Rhabdovirus,34,10,Artiodactyl,0.8313537684593552,True,Mammal,0.9184624051480894,True
+Coastal Plains virus,Artiodactyl,Mammal,Rhabdovirus,53,20,Artiodactyl,0.9403124497667068,True,Mammal,0.9968117918617208,True
+Bovine ephemeral fever virus,Artiodactyl,Mammal,Rhabdovirus,37,12,Artiodactyl,0.9973066586324076,True,Mammal,0.9993376379274044,True
+Kimberley virus,Artiodactyl,Mammal,Rhabdovirus,45,18,Artiodactyl,0.9992940931513551,True,Mammal,0.9999542483146993,True
+Vesicular stomatitis Indiana virus,Artiodactyl,Mammal,Rhabdovirus,33,9,Artiodactyl,0.7494947348603097,True,Mammal,0.9982356001024789,True
+Vesicular stomatitis New Jersey virus,Artiodactyl,Mammal,Rhabdovirus,46,17,Artiodactyl,0.7799511570379353,True,Mammal,0.8631075088796045,True
+Vesicular stomatitis Alagoas virus,Artiodactyl,Mammal,Rhabdovirus,35,9,Artiodactyl,0.8075557623225937,True,Mammal,0.880803032145312,True
+Berrimah virus,Artiodactyl,Mammal,Rhabdovirus,38,14,Artiodactyl,0.9992320899409612,True,Mammal,0.9997694915487825,True
+"Rabies virus isolate RAC, complete genome.",Carnivore,Mammal,Rhabdovirus,35,9,Carnivore,0.9975409980707247,True,Mammal,0.9999942968261593,True
+"Rabies virus isolate NC1234, complete genome.",Carnivore,Mammal,Rhabdovirus,32,10,Carnivore,0.9998812001293178,True,Mammal,0.9999998380384189,True
+"Rabies virus isolate A10-0512, complete genome.",Carnivore,Mammal,Rhabdovirus,50,16,Carnivore,0.9763918094936814,True,Mammal,0.999951502607206,True
+"Rabies virus isolate CASK2, complete genome.",Carnivore,Mammal,Rhabdovirus,35,11,Carnivore,0.9952914683739308,True,Mammal,0.9999562013804212,True
+"Rabies virus isolate RV437, complete genome.",Carnivore,Mammal,Rhabdovirus,46,18,Carnivore,0.9977927532327229,True,Mammal,0.9999919671173005,True
+"Rabies virus isolate RV2772, complete genome.",Carnivore,Mammal,Rhabdovirus,39,12,Carnivore,0.9982616146612083,True,Mammal,0.999956788501866,True
+"Rabies virus isolate R2013-01, complete genome.",Carnivore,Mammal,Rhabdovirus,38,10,Carnivore,0.8020998976001161,True,Mammal,0.9999233117996804,True
+"Rabies virus isolate IP 7841/09, complete genome.",Carnivore,Mammal,Rhabdovirus,31,10,Carnivore,0.9979196979174587,True,Mammal,0.9998860008716269,True
+"Rabies virus strain 148/lib01041, complete genome",Carnivore,Mammal,Rhabdovirus,31,9,Carnivore,0.9262602917893733,True,Mammal,0.9999552889142909,True
+"Rabies virus isolate 13N0473AFX, complete genome.",Carnivore,Mammal,Rhabdovirus,33,10,Carnivore,0.9999603586464803,True,Mammal,0.9999990966821868,True
+Viral hemorrhagic septicemia virus,Fish,Fish,Rhabdovirus,44,14,Fish,0.9921255895820853,True,Fish,0.9921255895820853,True
+Infectious hematopoietic necrosis virus,Fish,Fish,Rhabdovirus,35,12,Fish,0.9990151485795874,True,Fish,0.9990151485795874,True
+Hirame rhabdovirus,Fish,Fish,Rhabdovirus,43,12,Fish,0.9992559097184679,True,Fish,0.9992559097184679,True
+Snakehead virus,Fish,Fish,Rhabdovirus,37,11,Fish,0.9865061876618224,True,Fish,0.9865061876618224,True
+Pike fry rhabdovirus,Fish,Fish,Rhabdovirus,37,11,Fish,0.9998627977987414,True,Fish,0.9998627977987414,True
+Siniperca chuatsi rhabdovirus,Fish,Fish,Rhabdovirus,40,13,Fish,0.9880429297044132,True,Fish,0.9880429297044132,True
+Eel virus European X,Fish,Fish,Rhabdovirus,33,9,Fish,0.9016424850547138,True,Fish,0.9016424850547138,True
+Spring viraemia of carp virus,Fish,Fish,Rhabdovirus,36,10,Fish,0.9962198877673811,True,Fish,0.9962198877673811,True
+Scophthalmus maximus rhabdovirus,Fish,Fish,Rhabdovirus,39,11,Fish,0.19575154373846837,True,Mammal,0.49123320589446456,False
+Perch rhabdovirus,Fish,Fish,Rhabdovirus,42,17,Fish,0.9224520312309208,True,Fish,0.9224520312309208,True
+Tench rhabdovirus S64,Fish,Fish,Rhabdovirus,52,17,Fish,0.9743121289660839,True,Fish,0.9743121289660839,True
+Grass carp rhabdovirus V76,Fish,Fish,Rhabdovirus,41,11,Fish,0.9975989736233722,True,Fish,0.9975989736233722,True
+Hybrid snakehead virus,Fish,Fish,Rhabdovirus,41,11,Fish,0.829732016096758,True,Fish,0.829732016096758,True
+Sunguru virus,Galloanserae,Bird,Rhabdovirus,32,8,Vespbat,0.5065690304007848,False,Mammal,0.9421874172366238,False
+Drosophila obscura sigmavirus,Insect,Insect,Rhabdovirus,38,13,Artiodactyl,0.5429607838718569,False,Mammal,0.8756280189802008,False
+Drosophila melanogaster sigmavirus,Insect,Insect,Rhabdovirus,55,17,Carnivore,0.3066729620007267,False,Mammal,0.5849996431926827,False
+Spodoptera frugiperda rhabdovirus,Insect,Insect,Rhabdovirus,39,11,Vespbat,0.5860993545353814,False,Mammal,0.9984299488192959,False
+Culex tritaeniorhynchus rhabdovirus,Insect,Insect,Rhabdovirus,25,7,Carnivore,0.42748157270339265,False,Mammal,0.5614771571249476,False
+Farmington virus,Neoaves,Bird,Rhabdovirus,51,14,Insect,0.7481044523602378,False,Insect,0.7481044523602378,False
+Sonchus yellow net virus,Plant,Plant,Rhabdovirus,42,14,Plant,0.9945022328267866,True,Plant,0.9945022328267866,True
+Lettuce necrotic yellows virus,Plant,Plant,Rhabdovirus,42,12,Plant,0.7997005061374377,True,Plant,0.7997005061374377,True
+Rice yellow stunt virus,Plant,Plant,Rhabdovirus,49,16,Plant,0.7804672575421236,True,Plant,0.7804672575421236,True
+Potato yellow dwarf virus,Plant,Plant,Rhabdovirus,33,9,Plant,0.7836185462872156,True,Plant,0.7836185462872156,True
+Maize fine streak virus,Plant,Plant,Rhabdovirus,38,11,Plant,0.81995796130566,True,Plant,0.81995796130566,True
+Eggplant mottled dwarf virus,Plant,Plant,Rhabdovirus,24,7,Plant,0.9998869146203333,True,Plant,0.9998869146203333,True
+Northern cereal mosaic virus,Plant,Plant,Rhabdovirus,38,12,Fish,0.3434377848346067,False,Mammal,0.4744111169717896,False
+Maize mosaic virus,Plant,Plant,Rhabdovirus,44,11,Plant,0.9174147221832655,True,Plant,0.9174147221832655,True
+Maize Iranian mosaic virus,Plant,Plant,Rhabdovirus,35,12,Plant,0.9920820980881682,True,Plant,0.9920820980881682,True
+Taro vein chlorosis virus,Plant,Plant,Rhabdovirus,34,11,Plant,0.9849752494017042,True,Plant,0.9849752494017042,True
+Lettuce yellow mottle virus,Plant,Plant,Rhabdovirus,38,16,Plant,0.7928522017765258,True,Plant,0.7928522017765258,True
+Persimmon virus A,Plant,Plant,Rhabdovirus,46,12,Plant,0.9054623890112382,True,Plant,0.9054623890112382,True
+Isfahan virus,Rodent,Mammal,Rhabdovirus,30,8,Artiodactyl,0.6609309187829729,False,Mammal,0.7950986891061105,True
+Sagiyama virus,Artiodactyl,Mammal,Togavirus,44,12,Neoaves,0.42689581809559485,False,Mammal,0.49503495544968995,True
+Southern elephant seal virus,Carnivore,Mammal,Togavirus,33,10,Neoaves,0.8899652990244293,False,Bird,0.9070939292152026,False
+Salmon pancreas disease virus,Fish,Fish,Togavirus,36,11,Neoaves,0.7895489382792686,False,Bird,0.7939947079855445,False
+Eilat virus,Insect,Insect,Togavirus,39,15,Neoaves,0.33554707446345927,False,Mammal,0.5513126167511114,False
+Babanki virus,Neoaves,Bird,Togavirus,43,13,Neoaves,0.9986085920422916,True,Bird,0.9986432147162697,True
+Eastern equine encephalitis virus,Neoaves,Bird,Togavirus,35,9,Neoaves,0.9998733731624184,True,Bird,0.9998766848906245,True
+Highlands J virus,Neoaves,Bird,Togavirus,35,9,Neoaves,0.8966067168633294,True,Bird,0.901804775023499,True
+Madariaga virus,Neoaves,Bird,Togavirus,35,14,Neoaves,0.9998537593970324,True,Bird,0.9998546036774641,True
+Ockelbo virus,Neoaves,Bird,Togavirus,35,14,Neoaves,0.9997623675683293,True,Bird,0.9997735221941728,True
+Semliki Forest virus,Neoaves,Bird,Togavirus,45,14,Neoaves,0.34320458153376737,True,Bird,0.3440783180142809,True
+Sindbis virus,Neoaves,Bird,Togavirus,40,11,Neoaves,0.9999623034190536,True,Bird,0.9999629770915096,True
+Western equine encephalitis virus,Neoaves,Bird,Togavirus,30,10,Neoaves,0.9978878203088015,True,Bird,0.9978884765987995,True
+Whataroa virus,Neoaves,Bird,Togavirus,35,11,Neoaves,0.9927779942903997,True,Bird,0.9929446099126463,True
+Buggy Creek virus,Neoaves,Bird,Togavirus,41,11,Neoaves,0.9981168431890267,True,Bird,0.9982732960639822,True
+Fort Morgan virus,Neoaves,Bird,Togavirus,46,16,Neoaves,0.9977527156725368,True,Bird,0.9977777052609111,True
+Rubella virus,Primate,Mammal,Togavirus,38,11,Primate,0.45387737764268876,True,Mammal,0.8375232830342977,True
+Chikungunya virus,Primate,Mammal,Togavirus,44,12,Neoaves,0.7335767261859066,False,Bird,0.7339079746279057,False
+Una virus,Primate,Mammal,Togavirus,47,14,Neoaves,0.3581412945255284,False,Mammal,0.46624025673647973,True
+Venezuelan equine encephalitis virus,Rodent,Mammal,Togavirus,37,10,Neoaves,0.9013124985901511,False,Bird,0.9014934095062074,False
+Dromedary camel enterovirus,Artiodactyl,Mammal,Picornavirus,39,13,Artiodactyl,0.7262206885296293,True,Mammal,0.775298473710115,True
+Hepatitis E virus,Artiodactyl,Mammal,Hepevirus,32,9,Artiodactyl,0.5748984704532627,True,Mammal,0.9995546887316261,True
+Alpaca respiratory coronavirus,Artiodactyl,Mammal,Coronavirus,46,14,Artiodactyl,0.8471696986688048,True,Mammal,0.999990418941916,True
+Dromedary camel coronavirus HKU23,Artiodactyl,Mammal,Coronavirus,39,10,Artiodactyl,0.9015476744719573,True,Mammal,0.9994166731332513,True
+Camel alphacoronavirus,Artiodactyl,Mammal,Coronavirus,41,16,Artiodactyl,0.852246933727473,True,Mammal,0.9991003089948884,True
+Hepatitis E virus rat,Rodent,Mammal,Hepevirus,34,11,Artiodactyl,0.4686680609897472,False,Mammal,0.7938843430409909,True
+Ferret hepatitis E virus,Carnivore,Mammal,Hepevirus,33,12,Artiodactyl,0.6018616948142772,False,Mammal,0.8635311432437601,True
+Bovine astrovirus B170/HK,Artiodactyl,Mammal,Astrovirus,41,13,Artiodactyl,0.9843253022288022,True,Mammal,0.9899871521075703,True
+Bovine astrovirus B18/HK,Artiodactyl,Mammal,Astrovirus,43,16,Artiodactyl,0.8869402334132455,True,Mammal,0.9521022248942416,True
+Bovine astrovirus B76/HK,Artiodactyl,Mammal,Astrovirus,42,14,Artiodactyl,0.9797888125797173,True,Mammal,0.9931976596800471,True
+Bovine astrovirus CH13,Artiodactyl,Mammal,Astrovirus,52,14,Artiodactyl,0.888566140300851,True,Mammal,0.9995618216219303,True
+Mamastrovirus 13,Artiodactyl,Mammal,Astrovirus,50,14,Artiodactyl,0.45041187001121213,True,Mammal,0.955607491472573,True
+Dromedary astrovirus,Artiodactyl,Mammal,Astrovirus,30,9,Artiodactyl,0.6147122543713536,True,Mammal,0.9739162591729423,True
+California sea lion astrovirus 2,Carnivore,Mammal,Astrovirus,51,13,Carnivore,0.49771366041866816,True,Mammal,0.8144467876837979,True
+Canine astrovirus,Carnivore,Mammal,Astrovirus,38,14,Primate,0.49121820034755015,False,Mammal,0.9175598135179373,True
+Feline astrovirus 2,Carnivore,Mammal,Astrovirus,38,13,Carnivore,0.7059886755054229,True,Mammal,0.9780602974782516,True
+Feline astrovirus D1,Carnivore,Mammal,Astrovirus,33,10,Primate,0.4645764519180296,False,Mammal,0.9962020098296654,True
+Mamastrovirus 10,Carnivore,Mammal,Astrovirus,29,10,Artiodactyl,0.9647080184752728,False,Mammal,0.9984301902168697,True
+Mamastrovirus 2,Carnivore,Mammal,Astrovirus,41,12,Artiodactyl,0.5929567174471605,False,Mammal,0.9956841357556043,True
+Avastrovirus 1,Galloanserae,Bird,Astrovirus,39,13,Galloanserae,0.5961507616090229,True,Bird,0.5965965456142739,True
+Avastrovirus 3,Galloanserae,Bird,Astrovirus,39,11,Artiodactyl,0.5735313481883787,False,Mammal,0.6301566275586842,False
+Chicken astrovirus,Galloanserae,Bird,Astrovirus,38,13,Artiodactyl,0.9707742781713302,False,Mammal,0.9973038551820962,False
+Goose astrovirus,Galloanserae,Bird,Astrovirus,35,12,Galloanserae,0.6588547828031338,True,Bird,0.6591488728353576,True
+Astrovirus MLB1,Primate,Mammal,Astrovirus,28,10,Primate,0.9224960318323406,True,Mammal,0.9903587712208279,True
+Astrovirus MLB2,Primate,Mammal,Astrovirus,39,11,Primate,0.9394155756936166,True,Mammal,0.9981756842935475,True
+Astrovirus MLB3,Primate,Mammal,Astrovirus,42,11,Primate,0.9931454396223386,True,Mammal,0.9949322289705673,True
+Astrovirus VA1,Primate,Mammal,Astrovirus,36,12,Primate,0.9987664549228931,True,Mammal,0.9998374659799985,True
+Astrovirus VA3,Primate,Mammal,Astrovirus,39,12,Primate,0.9973426503540734,True,Mammal,0.9973980495064901,True
+Astrovirus VA4,Primate,Mammal,Astrovirus,38,10,Primate,0.9897879493701183,True,Mammal,0.9999528736737586,True
+Bastrovirus 7,Primate,Mammal,Astrovirus,28,8,Artiodactyl,0.6696878025231743,False,Mammal,0.9712600623389557,True
+Burkina Faso astrovirus,Primate,Mammal,Astrovirus,39,12,Primate,0.8297173471399817,True,Mammal,0.9994708837328121,True
+HMO Astrovirus A,Primate,Mammal,Astrovirus,40,10,Primate,0.9729105916103856,True,Mammal,0.9810936339572492,True
+Mamastrovirus 1,Primate,Mammal,Astrovirus,39,11,Primate,0.9140317780790668,True,Mammal,0.9772017635167903,True
+Bastrovirus BAS-3,Rodent,Mammal,Astrovirus,33,9,Artiodactyl,0.8477175181200688,False,Mammal,0.9289876030721504,True
+Mouse astrovirus M-52/USA/2008,Rodent,Mammal,Astrovirus,38,15,Primate,0.4133369096897576,False,Mammal,0.9002202431473264,True
+Murine astrovirus,Rodent,Mammal,Astrovirus,35,12,Rodent,0.6817539056468432,True,Mammal,0.8265145304227705,True
+Qinghai Himalayan marmot astrovirus 1,Rodent,Mammal,Astrovirus,40,12,Primate,0.5337221836608791,False,Mammal,0.9298304667801509,True
+Qinghai Himalayan marmot astrovirus 2,Rodent,Mammal,Astrovirus,35,13,Rodent,0.4607094368110497,True,Mammal,0.7932336386480081,True
+Astrovirus wild boar/WBAstV-1/2011/HUN,Artiodactyl,Mammal,Astrovirus,44,12,Artiodactyl,0.6068218140286258,True,Mammal,0.827406479538062,True
+Mamastrovirus 3,Artiodactyl,Mammal,Astrovirus,38,10,Artiodactyl,0.9586379282306691,True,Mammal,0.997164956720956,True
+Porcine astrovirus 2,Artiodactyl,Mammal,Astrovirus,50,13,Artiodactyl,0.5124424950194992,True,Mammal,0.9887673251560116,True
+Porcine astrovirus 3,Artiodactyl,Mammal,Astrovirus,31,8,Carnivore,0.5133840763497888,False,Mammal,0.9751850184812797,True
+Porcine astrovirus 4,Artiodactyl,Mammal,Astrovirus,44,14,Artiodactyl,0.6160311765868965,True,Mammal,0.6758094800448696,True
+Porcine astrovirus 5,Artiodactyl,Mammal,Astrovirus,32,10,Artiodactyl,0.5065322363735946,True,Mammal,0.9935100270071383,True

@@ -1,0 +1,40 @@
+check,status,detail
+original cohort counts,PASS,"{'primary_training': 437, 'orphan_prediction': 69, 'rare_host_prediction': 28, 'missing_label': 2}"
+benchmark n=437,PASS,437
+taxonomy-eligible n=370,PASS,370
+no genus leakage,PASS,max folds/genus=1
+no family leakage,PASS,max folds/family=1
+modern accepted n=92,PASS,92
+strict species holdout n=36,PASS,36
+Orphan audit n=69,PASS,69
+Orphan audit complete,PASS,"{'exclude_still_unresolved': 58, 'exclude_insufficient_reservoir_evidence': 6, 'exclude_pre2018_known': 4, 'exclude_pre2018_host_evidence': 1}"
+no post-2018 Orphan cases forced into validation,PASS,0 additional cases
+HPC completed runs n=263,PASS,263
+BPS global top-quartile cutoff,PASS,0.646153846154
+BPS retained runs n=73,PASS,73
+all retained modern files present,PASS,[]
+4mer matched_random_370,PASS,BA=0.575
+4mer genus_holdout_370,PASS,BA=0.180
+4mer family_holdout_370,PASS,BA=0.125
+esm matched_random,PASS,BA=0.589
+esm genus_holdout,PASS,BA=0.224
+esm family_holdout,PASS,BA=0.132
+pn matched_random,PASS,BA=0.612
+pn genus_holdout,PASS,BA=0.244
+pn family_holdout,PASS,BA=0.098
+2mer matched_random_370,PASS,BA=0.532
+2mer genus_holdout_370,PASS,BA=0.174
+2mer family_holdout_370,PASS,BA=0.113
+BPS thresholds frozen at 0.80 and 0.90,PASS,"[0.8, 0.9]"
+BPS correctness AUROC,PASS,0.764
+novelty strata,PASS,"{'species_overlap': 56, 'new_species_same_genus': 25, 'unseen_genus_same_family': 7, 'unseen_family': 4}"
+adaptive counts at 0.80,PASS,"fine=233, adaptive=359"
+adaptive counts at 0.90,PASS,"fine=181, adaptive=321"
+prediction-blind temporal n=7,PASS,7
+raw fine temporal accuracy 4/7,PASS,4/7
+temporal adaptive 0.80: 7/7,PASS,"accepted=7, correct=7"
+temporal adaptive 0.90: 7/7,PASS,"accepted=7, correct=7"
+out-of-label-space n=2,PASS,2
+out-of-scope behavior recorded at 0.80,PASS,0/2 abstained; both returned broad Mammal
+out-of-scope behavior recorded at 0.90,PASS,0/2 abstained; both returned broad Mammal
+ESM-2 model identity,PASS,6fbf070e65b0b7291e7bbcd451118c216cff79d8
