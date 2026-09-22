@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Evaluate pooled ESM-2 representations on frozen reservoir benchmarks."""
 
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -25,28 +26,30 @@ BENCHMARK = (
     / "data/metadata/modeling/reservoir_benchmark_folds.csv"
 )
 
-PROTEIN_EMBEDDINGS = (
-    PROJECT
-    / "data/processed/modeling/"
-    "babayan_esm2_t12_35m_protein_embeddings.npz"
-)
+MODEL_CONFIGS = {
+    "35m": {"tag": "t12_35m", "dim": 480, "result_dir": "reservoir_esm2_baseline"},
+    "650m": {"tag": "t33_650m", "dim": 1280, "result_dir": "reservoir_esm2_650m_sensitivity"},
+}
 
-PROTEIN_INDEX = (
-    PROJECT
-    / "data/metadata/modeling/"
-    "babayan_esm2_t12_35m_embedding_index.csv"
-)
+MODEL_KEY = "35m"
+EXPECTED_DIM = 480
+PROTEIN_EMBEDDINGS = PROJECT / "data/processed/modeling/babayan_esm2_t12_35m_protein_embeddings.npz"
+PROTEIN_INDEX = PROJECT / "data/metadata/modeling/babayan_esm2_t12_35m_embedding_index.csv"
+VIRUS_EMBEDDINGS = PROJECT / "data/processed/modeling/babayan_esm2_t12_35m_virus_embeddings.csv"
+OUTPUT_DIR = PROJECT / "results/reservoir_esm2_baseline"
 
-VIRUS_EMBEDDINGS = (
-    PROJECT
-    / "data/processed/modeling/"
-    "babayan_esm2_t12_35m_virus_embeddings.csv"
-)
 
-OUTPUT_DIR = (
-    PROJECT
-    / "results/reservoir_esm2_baseline"
-)
+def configure_model(key):
+    global MODEL_KEY, EXPECTED_DIM, PROTEIN_EMBEDDINGS, PROTEIN_INDEX, VIRUS_EMBEDDINGS, OUTPUT_DIR
+    cfg = MODEL_CONFIGS[key]
+    MODEL_KEY = key
+    EXPECTED_DIM = cfg["dim"]
+    tag = cfg["tag"]
+    PROTEIN_EMBEDDINGS = PROJECT / f"data/processed/modeling/babayan_esm2_{tag}_protein_embeddings.npz"
+    PROTEIN_INDEX = PROJECT / f"data/metadata/modeling/babayan_esm2_{tag}_embedding_index.csv"
+    VIRUS_EMBEDDINGS = PROJECT / f"data/processed/modeling/babayan_esm2_{tag}_virus_embeddings.csv"
+    OUTPUT_DIR = PROJECT / "results" / cfg["result_dir"]
+
 
 SEED = 20260828
 N_OUTER_FOLDS = 5
@@ -192,7 +195,7 @@ def load_virus_embeddings():
 
     if embeddings.shape != (
         len(protein_index),
-        480,
+        EXPECTED_DIM,
     ):
         raise ValueError(
             "Unexpected protein embedding shape: "
@@ -348,7 +351,7 @@ def load_virus_embeddings():
         feature_columns
     ].to_numpy(dtype=float)
 
-    if X.shape != (437, 480):
+    if X.shape != (437, EXPECTED_DIM):
         raise ValueError(
             "Unexpected virus embedding shape: "
             f"{X.shape}"
@@ -757,6 +760,14 @@ def evaluate_scheme(
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--model", choices=sorted(MODEL_CONFIGS), default="35m",
+        help="ESM-2 size; default preserves the frozen 35M baseline.",
+    )
+    args = parser.parse_args()
+    configure_model(args.model)
+
     for path in (
         BENCHMARK,
         PROTEIN_EMBEDDINGS,
@@ -801,13 +812,13 @@ def main():
     all_predictions = []
 
     print(
-        "Evaluating ESM-2 reservoir baseline."
+        f"Evaluating ESM-2 {MODEL_KEY} reservoir baseline."
     )
     print(
         "Viruses: 437"
     )
     print(
-        "ESM-2 features: 480"
+        f"ESM-2 features: {EXPECTED_DIM}"
     )
 
     for (
@@ -945,14 +956,11 @@ def main():
 
     print()
     print(
-        "Saved: "
-        "data/processed/modeling/"
-        "babayan_esm2_t12_35m_virus_embeddings.csv"
+        f"Saved: {VIRUS_EMBEDDINGS.relative_to(PROJECT)}"
     )
 
     print(
-        "Saved: "
-        "results/reservoir_esm2_baseline/"
+        f"Saved: {OUTPUT_DIR.relative_to(PROJECT)}/"
     )
 
 

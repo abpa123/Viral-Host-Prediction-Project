@@ -32,28 +32,39 @@ PROTEIN_INVENTORY = (
     / "data/metadata/modeling/babayan_protein_inventory.csv"
 )
 
-OUTPUT = (
-    PROJECT
-    / "data/processed/modeling/"
-    "babayan_esm2_t12_35m_protein_embeddings.npz"
-)
+MODEL_CONFIGS = {
+    "35m": {
+        "name": "facebook/esm2_t12_35M_UR50D",
+        "tag": "t12_35m",
+        "dim": 480,
+    },
+    "650m": {
+        "name": "facebook/esm2_t33_650M_UR50D",
+        "tag": "t33_650m",
+        "dim": 1280,
+    },
+}
 
-OUTPUT_INDEX = (
-    PROJECT
-    / "data/metadata/modeling/"
-    "babayan_esm2_t12_35m_embedding_index.csv"
-)
-
-OUTPUT_RUN = (
-    PROJECT
-    / "data/metadata/modeling/"
-    "babayan_esm2_t12_35m_run.csv"
-)
-
-MODEL_NAME = "facebook/esm2_t12_35M_UR50D"
 MODEL_REVISION = "main"
-EXPECTED_DIM = 480
 MAX_RESIDUES = 1022
+
+# Set by configure_model() in main; defaults preserve historical 35M behavior.
+MODEL_NAME = MODEL_CONFIGS["35m"]["name"]
+EXPECTED_DIM = MODEL_CONFIGS["35m"]["dim"]
+OUTPUT = PROJECT / "data/processed/modeling/babayan_esm2_t12_35m_protein_embeddings.npz"
+OUTPUT_INDEX = PROJECT / "data/metadata/modeling/babayan_esm2_t12_35m_embedding_index.csv"
+OUTPUT_RUN = PROJECT / "data/metadata/modeling/babayan_esm2_t12_35m_run.csv"
+
+
+def configure_model(key):
+    global MODEL_NAME, EXPECTED_DIM, OUTPUT, OUTPUT_INDEX, OUTPUT_RUN
+    cfg = MODEL_CONFIGS[key]
+    MODEL_NAME = cfg["name"]
+    EXPECTED_DIM = cfg["dim"]
+    tag = cfg["tag"]
+    OUTPUT = PROJECT / f"data/processed/modeling/babayan_esm2_{tag}_protein_embeddings.npz"
+    OUTPUT_INDEX = PROJECT / f"data/metadata/modeling/babayan_esm2_{tag}_embedding_index.csv"
+    OUTPUT_RUN = PROJECT / f"data/metadata/modeling/babayan_esm2_{tag}_run.csv"
 
 
 def sha256_file(path):
@@ -532,6 +543,13 @@ def main():
     parser = argparse.ArgumentParser()
 
     parser.add_argument(
+        "--model",
+        choices=sorted(MODEL_CONFIGS),
+        default="35m",
+        help="ESM-2 size; default preserves the frozen 35M baseline.",
+    )
+
+    parser.add_argument(
         "--batch-size",
         type=int,
         default=4,
@@ -544,6 +562,7 @@ def main():
     )
 
     args = parser.parse_args()
+    configure_model(args.model)
 
     if args.batch_size < 1:
         raise ValueError(
