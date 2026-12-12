@@ -19,6 +19,7 @@ results/*
 !results/.gitkeep
 # Local research notes; never commit
 **/INTERNAL_PROGRESS.md
+/docs/Instructions.md
 
 # Temporary sensitivity copies superseded by parameterized scripts
 src/esm2_650m_generate_sensitivity.py
@@ -29,3 +30,4 @@ src/esm2_650m_evaluate_sensitivity.py
 results/modern_esm2_*_external/modern_virus_embeddings.csv
 results/modern_continuous_novelty_20260921/*.fasta
 results/modern_continuous_novelty_20260921/*_blast.tsv.gz
+results/figures/

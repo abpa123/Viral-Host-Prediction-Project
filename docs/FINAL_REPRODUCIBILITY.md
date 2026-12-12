@@ -1,6 +1,6 @@
 # Final reservoir-predictability analyses
 
-This document records the frozen analysis path for the paper. It is intended for the repository. Internal planning notes such as `INTERNAL_PROGRESS.md` are intentionally excluded and must not be committed.
+This document records the frozen analysis and the result tables included in this repository.
 
 ## Frozen scientific question
 
@@ -78,15 +78,3 @@ Compact paper-facing tables are stored in `results/final_evolutionary_predictabi
 - the directional effect weakens at unseen-family novelty as coherent informative local neighborhoods disappear.
 
 Do not use causal language such as "the model memorizes phylogeny" or treat true-reservoir support as a prospective confidence score.
-
-## Repository hygiene
-
-Do not commit:
-
-- `INTERNAL_PROGRESS.md` or other internal planning notes;
-- temporary duplicated 650M sensitivity scripts;
-- downloaded Hugging Face model caches;
-- local ZIP archives;
-- heavyweight transient modern ESM embedding matrices unless deliberately released through an appropriate large-file/release mechanism.
-
-The compact frozen result CSVs and the parameterized source scripts are the intended reproducibility artifacts.

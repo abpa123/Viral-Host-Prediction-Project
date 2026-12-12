@@ -2,7 +2,6 @@
   "completed_runs": 263,
   "git_head_before_closeout_commit": "716257a43183ab0a9d916fbb303a808af5f6f1fd",
   "held_out_test_prediction_files": 263,
-  "hpc_directory": "/Users/adityabanwasi/Downloads/hpc_reservoir_model",
   "missing_retained_modern_prediction_runs": [],
   "note": "Raw HPC prediction files remain external to Git. This package archives their run selection, SHA-256 hashes, and the compact derived per-virus/result tables needed to reproduce manuscript statistics.",
   "numpy_version": "2.5.1",
