@@ -57,6 +57,7 @@ ID_COLUMNS = (
     "selected_accessions retrieval_date"
 ).split()
 REQUIRED_R_PACKAGES = ("h2o", "plyr", "dplyr", "reshape2", "matrixStats")
+# Rscript -e 'packages <- c("h2o","plyr","dplyr","reshape2","matrixStats"); print(sapply(packages, packageVersion))'
 
 
 class RunInterrupted(RuntimeError):
