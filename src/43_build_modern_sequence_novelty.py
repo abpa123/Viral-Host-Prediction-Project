@@ -275,7 +275,6 @@ def main() -> None:
     self_hits["query_id"] = self_hits.query_id.astype(str).map(normalize_id)
     self_hits["subject_accession"] = self_hits.subject_accession.astype(str).map(normalize_id)
 
-    # Preserve raw outputs for reproducibility.
     with gzip.open(outdir / "modern_vs_babayan_blast.tsv.gz", "wt", encoding="utf-8") as handle:
         hist_hits.to_csv(handle, sep="\t", index=False)
     with gzip.open(outdir / "modern_self_blast.tsv.gz", "wt", encoding="utf-8") as handle:
@@ -296,7 +295,6 @@ def main() -> None:
     hit["coverage_adjusted_similarity"] = (hit.percent_identity / 100.0) * hit.alignment_coverage
     hit["self_normalized_bit_score"] = np.minimum(1.0, hit.bit_score / hit.self_bit_score)
 
-    # Attach historical taxonomy for interpretability of the nearest match.
     hist_meta = bench[[
         "genbank_accession", "virus_name", "reservoir", "virus_family", "virus_genus", "virus_species"
     ]].rename(
@@ -348,7 +346,6 @@ def main() -> None:
     virus = virus.drop(columns=["self_normalized_bit_score"]).merge(max_bit, on="ictv_id", how="left", validate="one_to_one")
     virus["n_selected_segments"] = segment.groupby("ictv_id").size().reindex(virus.ictv_id).to_numpy()
 
-    # Add the pre-existing novelty flags from the accepted validation table.
     flags = accepted[[
         "ictv_id", "training_species_overlap_any", "training_genus_overlap", "training_family_overlap",
         "eligible_exact_species_holdout", "eligible_genus_holdout", "eligible_family_holdout",

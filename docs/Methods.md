@@ -53,8 +53,8 @@ Repeated model runs are used to:
 
 ## External Validation
 
-Modern predictions are compared with independently supported reservoir labels when available.
+Validation labels came from a later curated reservoir database. Inclusion required a citation other than Babayan et al. (2018) and a unique mapped class. Primary-source verification of natural reservoir maintenance is incomplete.
 
 Viruses overlapping the original training species are excluded from the main external test.
 
-Additional genus- and family-level holdouts are used to examine how well the model generalizes to taxonomically novel viruses.
+Genus and family holdouts measure performance at greater taxonomic distance. The family holdout contains four records from two families, all labeled Mammal at broad resolution. It therefore cannot test discrimination between broad host classes.

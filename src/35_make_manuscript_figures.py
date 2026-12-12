@@ -37,9 +37,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-# ============================================================
 # Figure 1: Evolutionary novelty and model generalization
-# ============================================================
 
 kmer = read_csv(
     "results/reservoir_baseline_nested_tuning/evaluation_summary.csv"
@@ -111,9 +109,7 @@ ax.grid(axis="y", alpha=0.2)
 save(fig, "figure1_evolutionary_generalization")
 
 
-# ============================================================
 # Figure 2: Modern BPS reliability
-# ============================================================
 
 bps = read_csv(
     "results/modern_bps_reliability/modern_bps_summary.csv"
@@ -179,9 +175,7 @@ ax.grid(axis="y", alpha=0.2)
 save(fig, "figure2_modern_bps_reliability")
 
 
-# ============================================================
 # Figure 3: Adaptive fine -> broad -> abstain policy
-# ============================================================
 
 adaptive = read_csv(
     "results/adaptive_reservoir_policy/adaptive_policy_summary.csv"
